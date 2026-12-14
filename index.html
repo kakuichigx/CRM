@@ -2,6 +2,8 @@
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
+<meta name="color-scheme" content="only light">
+<meta name="theme-color" content="#ffffff">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>GX×地方創生 チームCRM</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
@@ -780,304 +782,6 @@ body{font-family:Inter,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",M
 }
 
 
-/* Monochrome workspace surfaces and accessible labels. Applies in dialogs as well as the main view. */
-:root{
-  color-scheme:dark;
-  --ux-canvas:#101213;--ux-surface:#191c1e;--ux-ink:#f4f5f3;--ux-muted:#bac0bd;--ux-line:#393e40;
-  --ux-accent:#dbe5df;--ux-accent-dark:#f1f6f3;--ux-tint:#272d2b;
-  --ux-rail:#090b0c;--ux-rail-deep:#090b0c;--ux-rail-text:#d7dcda;--ux-active:#292d2f;--ux-rail-muted:#a7afab;--ux-signal:#e5eee9;
-  --bg:#101213;--card:#191c1e;--border:#393e40;--border-light:#2e3335;--text:#f4f5f3;--sub:#c0c6c3;--sub2:#a8b1ac;--gray:#c3c8c5;
-  --blue:#d7e3dc;--blue-dark:#edf4f0;--blue-light:#292e2c;
-  --green:#b5d2c3;--green-light:#23302a;--red:#ffc0b5;--red-light:#3a2827;
-  --amber:#e9d3a6;--amber-light:#323027;--teal:#c3dbd1;--teal-light:#25312c;
-  --purple:#d0cbd8;--purple-light:#2e2b32;--shadow-lg:0 18px 55px #0008;
-}
-html,body{background:#101213;color:#f4f5f3;scrollbar-color:#505658 #131516}
-.ux-sidebar{background:#090b0c;border-right:1px solid #2a2d2f}
-.ux-brand{color:#f6f7f5;border-bottom-color:#2d3031}
-.ux-brand small,.ux-nav-label{color:#a9b0ad}
-.ux-brand-mark,.ux-entry-brand .ux-brand-mark{color:#f3f5f1}
-.ux-nav-group+.ux-nav-group{border-top-color:#292d2e}
-.ux-sidebar .tb{color:#d1d4d2}
-.ux-sidebar .tb .ux-icon{color:#a2aba6}
-.ux-sidebar .tb:hover:not(.on){background:#1b1e1f;color:#fff}
-.ux-sidebar .tb.on{background:#292d2f;color:#fff}
-.ux-sidebar .tb.on .ux-icon,.ux-mobile-chevron{color:#f1f4f2}
-.ux-sidebar .tb.on::before{background:#e5eee9}
-#hdr{background:#101213;border-color:#303537}
-#hdr h1#crm-screen-title{color:#f7f8f6}
-.ux-heading time,#hdr .ux-sync,#hdr #sync-label{color:#b8c0bb}
-#hdr #gs,#hdr #gs:focus{background:#1b1e20;color:#f4f5f3;border-color:#414649}
-#hdr #gs:focus{outline:1px solid #d0dad3;box-shadow:none}
-#hdr #gs::placeholder{color:#b0b7b2}
-.ux-search-icon,#hdr #user-menu-btn .ux-icon,#hdr #gcal-btn .ux-icon{color:#c9d0cb}
-#hdr #user-menu-btn,#hdr #gcal-btn{color:#f1f3f0;border-left-color:#404547;background:transparent}
-#hdr #user-menu-btn:hover,#hdr #gcal-btn:hover{color:#fff;border-left-color:#74817a}
-#hdr #gcal-btn[style*="background"]{color:#e3eee6!important;border-color:#4f5953!important;background:#252a27!important}
-.ux-skip{background:#202425;color:#fff;border-color:#d2d8d4}
-#gs-dd{background:#1a1d1f;border-color:#404647;box-shadow:0 12px 36px #0006}
-.gs-item{color:#e9ece9;border-color:#333739}
-.gs-item:hover{background:#2a2f30}
-#wrap,#content.content{background:transparent;color:var(--ux-ink)}
-button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible,[role=button]:focus-visible,#content button:focus-visible{outline-color:#d7e9dc}
-::selection{background:#b5c9bb;color:#111714}
-
-/* Forms, data entry, panel and table primitives. */
-:where(input,select,textarea,option,optgroup){color-scheme:dark}
-input,textarea,select,option,optgroup,#content .ux-filters input,#content .ux-filters select,#content .weekly-toolbar select,#content .qt-filters select,.weekly-dialog input,.weekly-dialog textarea,.qt-dialog input,.qt-dialog select,.qt-dialog textarea{
-  background-color:#1f2224;color:#f3f5f2;border-color:#4a5052
-}
-input:focus,select:focus,textarea:focus{border-color:#bac7bd;box-shadow:0 0 0 2px #c2ddcc22}
-input::placeholder,textarea::placeholder{color:#aab1ad;opacity:1}
-input[type=checkbox],input[type=radio]{accent-color:#e0e8e2}
-.btn,.tag-opt,.weekly-chip{background:#212527;color:#eef1ee;border-color:#474e50;box-shadow:none}
-.btn:hover,.tag-opt:hover,.weekly-chip:hover{background:#303536;color:#fff;border-color:#69716e}
-.btn.btn-p{background:#333a36;color:#fff;border-color:#718075;box-shadow:none}
-.btn.btn-p:hover{background:#454e48;color:#fff;border-color:#969f97}
-.btn.btn-d{background:#342625;color:#ffc1b9;border-color:#704645}
-.btn.btn-d:hover{background:#45302f;color:#ffddd6}
-.btn.btn-g{background:transparent;color:var(--sub)}
-.btn:disabled{opacity:.55}
-.metric,.card,.kb-card,#content .weekly-empty,#content .qt-empty,.follow-source-notice{background:#191c1e;border-color:#393e40;color:#eef2ee;box-shadow:none}
-.card-head,.form-area,.kb-col,.file-item,.code-block{background:#1d2022;border-color:#3b4243;color:#eef1ee}
-.tag,.tag-opt.selected{background:#2a2d30;color:#e1e4e1;border-color:#505655}
-.bgy,.sw{background:#292d2e;color:#d2d7d4;border-color:#424849}
-#content .ux-table-frame,#content .qt-table,#content .weekly-list,.scr,table{background-color:#171a1b;color:#f0f2f0;border-color:#393e40}
-th,#content .ux-table-frame th,#content .qt-table th,#content .weekly-list th,.dx-period-table th{background:#212526;color:#d5dbd6;border-color:#404547}
-td,#content .ux-table-frame td,#content .qt-table td,#content .weekly-list td{border-color:#303536;color:var(--ux-ink)}
-#content .ux-table-frame tbody tr:nth-child(even)>td,#content .qt-table tbody tr:nth-child(even)>td,#content .weekly-list tbody tr:nth-child(even)>td{background:#191c1e}
-#content .ux-table-frame tr.row:hover>td,#content .qt-table tbody tr:hover>td,#content .weekly-list tbody tr:hover>td,tr.row:hover td,tr.sel td{background:#272d2b}
-#content .weekly-link,#content .qt-link{color:#f0f3ef}
-#content .weekly-chip[aria-pressed="true"]{background:#333a36;color:#f7f9f5;border-color:#88968b}
-#content .weekly-chip[aria-pressed="false"]{color:#d1d6d2}
-#content .qt-summary{background:#181b1c;border-color:#43494a}
-#content .qt-summary .metric,#content .qt-summary .metric:first-child{background:transparent;color:#f0f3ef;border-color:#343a3b}
-#content .qt-summary .metric strong,#content .qt-summary .metric:first-child strong{color:#f5f7f3}
-.weekly-date.late,.weekly-error,.qt-error{color:#ffc0b5}
-.weekly-date.soon{color:#e7d3aa}
-.weekly-date.unknown,.weekly-missing,.qt-muted{color:#b4bdb7}
-.weekly-dialog,.qt-dialog,#act-box,#act-box-head,#setup-box,#assignee-modal>div,#new-ppa-modal>div{background:#1a1d1f;color:#f4f5f3;border-color:#404648}
-.weekly-dialog::backdrop,.qt-dialog::backdrop{background:#08090bd1}
-#act-modal,#bd-modal,#new-case-modal,#new-city-modal,#new-ppa-modal,#assignee-modal,#setup-modal{background:rgb(2 3 4 / 79%)!important}
-#act-box-head,.step-desc code{background:#222628}
-#setup-box .step-num,.step-num{color:#f4f6f2;background:#3a433d}
-.toast{background:#222729;color:#f7faf6;border:1px solid #525a55}
-body .weekly-dialog label,.qt-edit label,.qt-note,.weekly-note{color:var(--sub)}
-#content .ux-table-frame tbody td:first-child button:hover,.qt-link:hover,.weekly-link:hover{text-decoration-color:#c9d9cf}
-/* Authentication and the original CRM's inline-rendered panels. */
-#login-gate{background:#0e1011!important}
-#login-gate .ux-entry{background:#191c1e;color:#f4f6f2;border-color:#424749;box-shadow:0 20px 68px #0007}
-.ux-entry-fields{background:#191c1e}
-#login-gate .ux-entry-fields h1{color:#f4f6f3!important}
-#login-gate .ux-entry-fields p{color:#bbc2bd!important}
-#login-gate #login-btn,#login-gate #login-btn:hover{background:#262b2c!important;color:#f4f5f3!important;border-color:#5e6862!important}
-#login-gate #login-btn:hover{background:#313634!important}
-#login-gate #login-err{background:#3b2928!important;color:#ffcac2!important}
-#gs-dd,.weekly-dialog,.qt-dialog,#bd-modal>div,#new-case-modal>div,#new-city-modal>div,#new-ppa-modal>div,#assignee-modal>div{background-color:#1a1d1f!important;color:#f2f5f1}
-#bd-modal>div>:first-child,#new-case-modal>div>:first-child,#new-city-modal>div>:first-child,#new-ppa-modal>div>:first-child,#assignee-modal>div>:first-child{background-color:#232729!important;border-color:#42484a!important}
-#act-modal input,#act-modal textarea,#act-modal select,#new-case-modal input,#new-city-modal input,#new-ppa-modal input,#new-case-modal textarea,#new-city-modal textarea,#new-ppa-modal textarea,#assignee-modal input,#setup-modal input,.weekly-dialog input,.weekly-dialog textarea,.qt-dialog input,.qt-dialog select,.qt-dialog textarea{background-color:#1d2022!important;border-color:#4a5152!important;color:#f4f5f3!important}
-#act-modal [style*="min-width:76px"][onclick]{background:#292d2f!important;border-color:#484f50!important;color:#d7dcd8!important}
-#act-modal [style*="min-width:76px"][onclick] :is(span,i){color:#d7dcd8!important}
-#act-modal [style*="min-width:76px"][onclick]:has([style*="font-weight:700"]){background:#3a423d!important;border-color:#b5c2b8!important}
-#act-modal [style*="min-width:76px"][onclick]:has([style*="font-weight:700"]) :is(span,i){color:#f7f9f6!important}
-#act-modal button[onclick^="updateCaseHeat"],#act-modal button[onclick^="updateCityHeat"]{color:#f4f6f3!important;background:#414943!important;border-color:#839087!important}
-#act-modal button[onclick^="updateCaseHeat"][style*="#f8f8f6"],#act-modal button[onclick^="updateCityHeat"][style*="#f8f8f6"]{background:#1b1e20!important;color:#bec7c0!important;border-color:#4a5150!important}
-#content tr.row[style*="background: rgb(254, 240, 138)"]>td,#content tr.row[style*="background:#fef08a"]>td{background:#39443c!important}
-#act-modal .act-edit-body,#act-modal .act-card,#act-box [style*="border-bottom:0.5px"]{border-color:#404749!important}
-#act-modal .act-edit-body{background:#292d2f!important}
-#content :is(span,small,i,b,div,button)[style*=";color:#"],#content :is(span,small,i,b,div,button)[style^="color:#"],
-:is(#bd-modal,#act-modal,#new-case-modal,#new-city-modal,#new-ppa-modal,#assignee-modal,#setup-modal,#gs-dd) :is(span,small,i,b,div,button,a,code)[style*=";color:#"],
-:is(#bd-modal,#act-modal,#new-case-modal,#new-city-modal,#new-ppa-modal,#assignee-modal,#setup-modal,#gs-dd) :is(span,small,i,b,div,button,a,code)[style^="color:#"]{color:#e5eae5!important}
-:is(#act-modal,#bd-modal,#content,#setup-modal) :is(button,div,span,i)[style*="color:#a32d2d"],
-:is(#act-modal,#bd-modal,#content,#setup-modal) :is(button,div,span,i)[style*="color:#dc2626"]{color:#ffbfb5!important}
-:is(#act-modal,#bd-modal,#content,#setup-modal) :is(button,div,span,i)[style*="color:#854f0b"]{color:#e7d3aa!important}
-#act-modal button[style*="background:var(--green)"]{background:#33433a!important;color:#f3f6f2!important}
-:is(#content,#act-modal,#bd-modal) [style*="color:#fff"][style*="width:"],
-:is(#content,#act-modal,#bd-modal) [style*="color:#fff"][style*="height:100%"]{background-color:#4d5651!important;color:#f6f8f5!important}
-@media(max-width:680px){
- #content .weekly-list,#content .qt-table,#content .weekly-list table,#content .qt-table table{background:transparent;border:0}
- #content .weekly-list tr,#content .qt-table tr{color:#f2f4f1;background:#1a1d1f;border-color:#3d4444}
- #content .weekly-list td,#content .qt-table td{background:transparent!important}
-}
-
-/* Pale colors written by legacy activity, status and report renderers (including CSSOM values). */
-:is(#gs-dd,#act-modal,#bd-modal,#setup-modal,#new-case-modal,#new-city-modal,#new-ppa-modal,#assignee-modal,#content) :is(
- [style*="background:#bae6fd" i],
- [style*="background-color:#bae6fd" i],
- [style*="background: rgb(186, 230, 253)" i],
- [style*="background-color: rgb(186, 230, 253)" i],
- [style*="background:#bfeec9" i],
- [style*="background-color:#bfeec9" i],
- [style*="background: rgb(191, 238, 201)" i],
- [style*="background-color: rgb(191, 238, 201)" i],
- [style*="background:#ddd" i],
- [style*="background-color:#ddd" i],
- [style*="background: rgb(221, 221, 221)" i],
- [style*="background-color: rgb(221, 221, 221)" i],
- [style*="background:#e0f2fe" i],
- [style*="background-color:#e0f2fe" i],
- [style*="background: rgb(224, 242, 254)" i],
- [style*="background-color: rgb(224, 242, 254)" i],
- [style*="background:#e2e8f0" i],
- [style*="background-color:#e2e8f0" i],
- [style*="background: rgb(226, 232, 240)" i],
- [style*="background-color: rgb(226, 232, 240)" i],
- [style*="background:#e5e7eb" i],
- [style*="background-color:#e5e7eb" i],
- [style*="background: rgb(229, 231, 235)" i],
- [style*="background-color: rgb(229, 231, 235)" i],
- [style*="background:#e6f1fb" i],
- [style*="background-color:#e6f1fb" i],
- [style*="background: rgb(230, 241, 251)" i],
- [style*="background-color: rgb(230, 241, 251)" i],
- [style*="background:#ecfdf5" i],
- [style*="background-color:#ecfdf5" i],
- [style*="background: rgb(236, 253, 245)" i],
- [style*="background-color: rgb(236, 253, 245)" i],
- [style*="background:#f0f0ee" i],
- [style*="background-color:#f0f0ee" i],
- [style*="background: rgb(240, 240, 238)" i],
- [style*="background-color: rgb(240, 240, 238)" i],
- [style*="background:#f0f4f8" i],
- [style*="background-color:#f0f4f8" i],
- [style*="background: rgb(240, 244, 248)" i],
- [style*="background-color: rgb(240, 244, 248)" i],
- [style*="background:#f0f7ff" i],
- [style*="background-color:#f0f7ff" i],
- [style*="background: rgb(240, 247, 255)" i],
- [style*="background-color: rgb(240, 247, 255)" i],
- [style*="background:#f0f9ff" i],
- [style*="background-color:#f0f9ff" i],
- [style*="background: rgb(240, 249, 255)" i],
- [style*="background-color: rgb(240, 249, 255)" i],
- [style*="background:#f8f8f6" i],
- [style*="background-color:#f8f8f6" i],
- [style*="background: rgb(248, 248, 246)" i],
- [style*="background-color: rgb(248, 248, 246)" i],
- [style*="background:#f8fafc" i],
- [style*="background-color:#f8fafc" i],
- [style*="background: rgb(248, 250, 252)" i],
- [style*="background-color: rgb(248, 250, 252)" i],
- [style*="background:#f9fafb" i],
- [style*="background-color:#f9fafb" i],
- [style*="background: rgb(249, 250, 251)" i],
- [style*="background-color: rgb(249, 250, 251)" i],
- [style*="background:#fafafa" i],
- [style*="background-color:#fafafa" i],
- [style*="background: rgb(250, 250, 250)" i],
- [style*="background-color: rgb(250, 250, 250)" i],
- [style*="background:#fafbf7" i],
- [style*="background-color:#fafbf7" i],
- [style*="background: rgb(250, 251, 247)" i],
- [style*="background-color: rgb(250, 251, 247)" i],
- [style*="background:#fce8e8" i],
- [style*="background-color:#fce8e8" i],
- [style*="background: rgb(252, 232, 232)" i],
- [style*="background-color: rgb(252, 232, 232)" i],
- [style*="background:#fcfcf9" i],
- [style*="background-color:#fcfcf9" i],
- [style*="background: rgb(252, 252, 249)" i],
- [style*="background-color: rgb(252, 252, 249)" i],
- [style*="background:#fef08a" i],
- [style*="background-color:#fef08a" i],
- [style*="background: rgb(254, 240, 138)" i],
- [style*="background-color: rgb(254, 240, 138)" i],
- [style*="background:#fef2f2" i],
- [style*="background-color:#fef2f2" i],
- [style*="background: rgb(254, 242, 242)" i],
- [style*="background-color: rgb(254, 242, 242)" i],
- [style*="background:#fefce8" i],
- [style*="background-color:#fefce8" i],
- [style*="background: rgb(254, 252, 232)" i],
- [style*="background-color: rgb(254, 252, 232)" i],
- [style*="background:#fff" i],
- [style*="background-color:#fff" i],
- [style*="background: rgb(255, 255, 255)" i],
- [style*="background-color: rgb(255, 255, 255)" i]
-):not(.rd-dashboard *){background-color:#25292b!important;border-color:#454b4d!important}
-:is(#content,#act-modal,#bd-modal,#new-case-modal,#new-city-modal,#new-ppa-modal,#assignee-modal,#setup-modal) button:is([style*="background:var(--blue)"],[style*="background:var(--green)"],[style*="background:var(--amber)"]){background:#323b36!important;border-color:#69776d!important;color:#f7f9f6!important}
-:is(#content,#act-modal,#bd-modal) button:is([style*="background:var(--blue)"],[style*="background:var(--green)"]):hover{background:#434e47!important}
-/* Monthly bar labels sit inside the bar; use dark fills for both periods. */
-:is(#content,#bd-modal) div[style*="height:100%"][style*="justify-content:flex-end"]{background-color:#4a5350!important}
-:is(#content,#bd-modal) div[style*="height:100%"][style*="justify-content:flex-end"][style*="background:var("]{background-color:#3d5b4b!important}
-:is(#content,#bd-modal) div[style*="height:100%"][style*="justify-content:flex-end"]>span{color:#fff!important}
-/* Give stage names and their totals a consistent readable surface. */
-#content .crm-stage-segment{background:#26302d!important;color:white}
-#content .crm-stage-segment:nth-child(even){background:#303b38!important}
-#content .crm-stage-segment>div{color:#f3f6f4!important}
-
-/* The dashboard uses a black canvas, white type, and a restrained mint progress indicator. */
-@media screen {
-  #content .rd-dashboard {
-    color-scheme:dark;
-    --rd-ink: #f6f7f6;
-    --rd-muted: #bdc1bf;
-    --rd-line: #3a3d3e;
-    --rd-green: #b5d8c7;
-    --dx-ink: var(--rd-ink);
-    --dx-muted: var(--rd-muted);
-    --dx-line: var(--rd-line);
-    --dx-accent: #dfebe4;
-    --dx-base: #121314;
-    --dx-tint: #252829;
-    color:var(--rd-ink);
-    background:transparent;
-  }
-  #content .rd-dashboard .rd-annual {
-    --dx-card-paper:#f7f8f7;
-    --dx-card-muted:#c2c7c4;
-    --dx-card-mark:#b6dac8;
-    --dx-card-alt:#81a697;
-    background-color:#181a1b;
-    background-image:none;
-    color:#f7f8f7;
-    box-shadow:inset 0 0 0 1px #343738;
-  }
-  #content .rd-dashboard .rd-annual .dx-target,#content .rd-dashboard .rd-annual .dx-annual-total>span,
-  #content .rd-dashboard .rd-annual .dx-progress-label,#content .rd-dashboard .rd-annual .dx-remaining,
-  #content .rd-dashboard .rd-breakdown small {color:#c3c7c5}
-  #content .rd-dashboard .rd-annual .dx-section-head h2,#content .rd-dashboard .rd-annual .dx-annual-total strong,
-  #content .rd-dashboard .rd-annual .dx-progress-label b,#content .rd-dashboard .rd-breakdown button>b,
-  #content .rd-dashboard .rd-breakdown button>span {color:#fafbfa}
-  #content .rd-dashboard .rd-breakdown button>span::after {color:#c2c7c4}
-  #content .rd-dashboard .rd-annual .dx-target input {background:transparent;border-color:#717674;color:#fff}
-  #content .rd-dashboard .rd-annual .dx-target input:hover {background:#2b2e2e}
-  #content .rd-dashboard .rd-annual .dx-progress {background:#474b4c}
-  #content .rd-dashboard .rd-annual .dx-progress>i:first-child,#content .rd-dashboard .rd-breakdown button>span i {background:#c1dfcf}
-  #content .rd-dashboard .rd-annual .dx-progress>i+i,#content .rd-dashboard .rd-breakdown button+button>span i {background:#83a597}
-  #content .rd-dashboard .rd-breakdown,#content .rd-dashboard .rd-breakdown>button+button {border-color:#424648}
-  #content .rd-dashboard .dx-period button,#content .rd-dashboard .dx-period>strong {color:#eff1ef}
-  #content .rd-dashboard .dx-period button:hover,#content .rd-dashboard .dx-period-choice:hover,
-  #content .rd-dashboard .dx-kpi>button:first-child:hover {background:#242728;color:#fff}
-  #content .rd-dashboard .dx-period button:disabled {opacity:.55}
-  #content .rd-dashboard .dx-text,#content .rd-dashboard .dx-goal,#content .rd-dashboard .dx-period-choice {color:#d9e1dc}
-  #content .rd-dashboard .dx-section-head h2,#content .rd-dashboard .dx-kpi strong,#content .rd-dashboard .dx-stages strong,
-  #content .rd-dashboard .dx-due-case>button,#content .rd-dashboard .dx-cities button,#content .rd-dashboard .dx-bars strong,
-  #content .rd-dashboard .dx-date>b {color:#f6f7f6}
-  #content .rd-dashboard .dx-range,#content .rd-dashboard .dx-sub,#content .rd-dashboard .dx-empty,
-  #content .rd-dashboard .dx-kpi button>span,#content .rd-dashboard .dx-kpi strong small,#content .rd-dashboard .dx-kpi button>small,
-  #content .rd-dashboard .dx-date,#content .rd-dashboard .dx-due-case>small,#content .rd-dashboard .dx-stages small,
-  #content .rd-dashboard .dx-cities small,#content .rd-dashboard .dx-bars li>div:first-child {color:#b8bfba}
-  #content .rd-dashboard .dx-date.dx-late,#content .rd-dashboard .dx-date.dx-late>b {color:#ffa898}
-  #content .rd-dashboard .dx-mini-track,#content .rd-dashboard .dx-bar-track {background:#383c3c}
-  #content .rd-dashboard .dx-mini-track>i {background:#b4d9c6}
-  #content .rd-dashboard .dx-bar-track>i {background:#bbbfbd}
-  #content .rd-dashboard .dx-done {background:transparent;color:#e2e5e2;border-color:#5c605e}
-  #content .rd-dashboard .dx-done:hover {color:#fff;background:#292d2d;border-color:#8b9790}
-  #content .rd-dashboard .dx-stages .badge,#content .rd-dashboard .dx-cities .badge {border:0;background:#2a2d2e;color:#e2e6e3}
-  #content .rd-dashboard .dx-stages .badge.bg {background:#263a31;color:#c5e6d4}
-  #content .rd-dashboard .dx-stages .badge.br,#content .rd-dashboard .dx-cities .badge.br {background:#3d2927;color:#ffc7ba}
-  #content .rd-dashboard .dx-stages .badge.ba,#content .rd-dashboard .dx-cities .badge.ba {background:#393228;color:#f2dbb7}
-  #content .rd-dashboard .dx-period-table {color:#edf0ed;background:transparent}
-  #content .rd-dashboard .dx-period-table th {background:#1c1e1f;color:#c2c7c4;border-color:#414547}
-  #content .rd-dashboard .dx-period-table td {color:#ebeeeb;background:transparent;border-color:#363a3a}
-  #content .rd-dashboard .dx-period-table tr.dx-period-on td {background:#252929}
-  #content .rd-dashboard .dx-period-table small {color:#c4c9c6}
-  #content .rd-dashboard button:focus-visible,#content .rd-dashboard input:focus-visible {outline:2px solid #d5f2e2;outline-offset:2px}
-}
-@media screen and (max-width:660px) {
-}
-
 </style>
 <style id="crm-compact-layout">
 #login-gate .ux-entry {
@@ -1111,7 +815,7 @@ body .weekly-dialog label,.qt-edit label,.qt-note,.weekly-note{color:var(--sub)}
   margin:0;
   padding:0 0 0 clamp(18px,2.3vw,32px);
   border:0;
-  border-left:1px solid #424648;
+  border-left:1px solid #c2c9cd;
 }
 #content .rd-dashboard .rd-annual-compact .rd-breakdown>button {
   gap:3px;
@@ -1131,11 +835,11 @@ body .weekly-dialog label,.qt-edit label,.qt-note,.weekly-note{color:var(--sub)}
   #content .rd-dashboard .rd-annual-compact .rd-breakdown {
     padding:15px 0 0;
     border-left:0;
-    border-top:1px solid #424648;
+    border-top:1px solid #c2c9cd;
   }
   #content .rd-dashboard .rd-annual-compact .rd-breakdown>button+button {
     padding-left:clamp(11px,2.3vw,20px);
-    border-left:1px solid #424648;
+    border-left:1px solid #c2c9cd;
   }
 }
 @media(max-width:660px) {
@@ -1144,6 +848,783 @@ body .weekly-dialog label,.qt-edit label,.qt-note,.weekly-note{color:var(--sub)}
 @media print {
   #content .rd-dashboard .rd-annual-compact .rd-breakdown {border-color:#bbb}
 }
+</style>
+<style id="crm-readable-shell">
+/* Keep body copy, common controls, and navigation readable at normal zoom. */
+:root {
+  --ux-sidebar-w:14rem;
+  --rs-paper:#ffffff;
+  --rs-stripe:#f8f9fa;
+  --rs-edge:#c2c9cd;
+  --rs-secondary:#46515a;
+}
+body {font-size:1rem;line-height:1.55}
+.ux-sidebar {padding-inline:.75rem}
+.ux-brand {min-height:5.15rem;font-size:1.05rem;letter-spacing:0}
+.ux-brand small,.ux-nav-label {font-size:.8125rem;letter-spacing:.025em;color:#46515a}
+.ux-sidebar .tab-bar {margin-top:1.3rem}
+.ux-sidebar .tb {min-height:2.8rem;margin:2px 0;padding:.55rem .75rem;gap:.7rem;font-size:1rem;font-weight:550;letter-spacing:0}
+.ux-sidebar .tb .ux-icon {width:1.2rem;height:1.2rem}
+.ux-sidebar .tb.on {background:#e2e7e9}
+.ux-sidebar .tb.on::before {inset:8px auto 8px 0;width:3px}
+#hdr h1#crm-screen-title {font-size:clamp(1.55rem,2vw,2.05rem);letter-spacing:-.025em}
+.ux-heading time {font-size:.8125rem;color:var(--rs-secondary)}
+#hdr #gs {height:2.65rem;font-size:.9375rem}
+#hdr .ux-sync,#hdr #user-menu-btn,#hdr #gcal-btn {font-size:.8125rem}
+#hdr #user-menu-btn,#hdr #gcal-btn {min-height:2.5rem}
+:is(#content,#hdr,#act-modal,#bd-modal,#setup-modal,#login-gate) :is(button,input,select,textarea,summary):focus-visible,
+.weekly-dialog :focus-visible,.qt-dialog :focus-visible,.ux-sidebar button:focus-visible {
+  outline:2px solid #225a86;outline-offset:2px;
+}
+#content .ux-filters {align-items:flex-end;gap:.7rem;margin-bottom:1rem}
+#content .ux-filters .sw-w {flex:1 1 12rem;min-width:min(100%,12rem)}
+#content .rs-filter {display:grid;gap:.25rem;min-width:0;flex:0 1 8rem}
+#content .rs-filter span,.qt-filters label,.weekly-toolbar label,.flabel,.dlabel {
+  font-size:.875rem;line-height:1.45;color:var(--rs-secondary);font-weight:600;letter-spacing:0;
+}
+#content .ux-filters :is(input,select),#content .weekly-toolbar select,#content .qt-filters select {
+  min-height:2.65rem;font-size:1rem;line-height:1.4;border-color:#858f95;
+}
+#content .ux-filters select {width:100%}
+#content .weekly-toolbar {margin-bottom:.8rem}
+#content .weekly-header span,#content .weekly-toolbar label,#content .qt-title p {font-size:.9375rem;color:#303942}
+#content .weekly-chip {min-height:2.45rem;font-size:.9375rem;padding:.35rem .7rem}
+#content .weekly-chip[aria-pressed="true"] {background:#e1e9e6;color:#151b19;border-color:#e1e9e6}
+#content .btn,.weekly-dialog .btn,.qt-dialog .btn {font-size:.9375rem;min-height:2.45rem;line-height:1.45}
+#content .ux-filters .btn-p,.weekly-footer .btn-p,.qt-actions .btn-p {
+  background:#e2ebe6;color:#142019;border-color:#e2ebe6;font-weight:700;
+}
+#content .ux-filters .btn-p:hover,.weekly-footer .btn-p:hover,.qt-actions .btn-p:hover {background:white;color:#101512}
+#content .ux-table-frame,#content .weekly-list,#content .qt-table {
+  max-width:100%;border:1px solid var(--rs-edge);border-radius:.45rem;
+}
+#content .ux-table-frame th,#content .weekly-list th,#content .qt-table th {
+  font-size:.875rem;line-height:1.45;font-weight:650;letter-spacing:0;background:#f1f3f4;color:#171b1e;padding:.7rem .75rem;
+}
+#content .ux-table-frame td,#content .weekly-list td,#content .qt-table td {
+  font-size:1rem;line-height:1.6;padding:.8rem .75rem;border-color:#c2c9cd;color:#171b1e;
+}
+#content :is(.ux-table-frame,.weekly-list,.qt-table) tbody tr:nth-child(odd)>td {background-color:var(--rs-paper)}
+#content :is(.ux-table-frame,.weekly-list,.qt-table) tbody tr:nth-child(even)>td {background-color:var(--rs-stripe)}
+#content :is(.ux-table-frame,.weekly-list,.qt-table) tbody tr:hover>td {background-color:#e7ebed}
+#content :is(.weekly-link,.qt-link,.rs-record-link) {
+  padding:0;background:transparent;border:0;color:#171b1e;cursor:pointer;
+  font:inherit;font-size:1.0625rem;font-weight:700;line-height:1.5;text-align:left;overflow-wrap:anywhere;
+}
+#content :is(.weekly-link,.qt-link,.rs-record-link):hover {text-decoration:underline;text-underline-offset:.18em}
+#content .rs-ledger :is(td.rs-name,td[data-label="顧客名"],td.rs-name [style*="max-width"]) {
+  max-width:21rem!important;white-space:normal!important;text-overflow:clip!important;overflow-wrap:anywhere;
+}
+#content .rs-ledger td.rs-name {min-width:10rem}
+#content .rs-ledger td[data-label="顧客名"] {min-width:7.5rem;color:#303942}
+#content .rs-ledger td:is([data-label="収益"],[data-label="契約総額"],[data-label="日付"],[data-label="容量"]) {white-space:nowrap}
+#content .rs-ledger td[data-label="次回アクション"] {min-width:7.5rem}
+#content .rs-ledger .rs-extra {display:none}
+#content .rs-ledger .badge,#content .qt-table .badge {padding:.15rem .5rem}
+#content .badge:not(.rd-dashboard *),#content .tag,.weekly-list small,.qt-table small,#content .qt-summary small,#content .qt-pages {
+  font-size:.8125rem;line-height:1.5;
+}
+#content .weekly-list :is(.weekly-date,small),#content .qt-table small {line-height:1.5}
+#content .weekly-list small,#content .qt-table small {display:block;margin-top:.2rem;font-size:.875rem;color:var(--rs-secondary)}
+#content .weekly-list .weekly-date.late,#content .weekly-list .weekly-date.late+small {color:#813928}
+#content .weekly-list .weekly-date.soon,#content .weekly-list .weekly-date.soon+small {color:#765016}
+#content .weekly-list td:first-child {min-width:10rem}
+#content .qt-table .qt-money {font-weight:650;white-space:nowrap}
+#content .qt-summary .metric {min-width:0}
+#content .qt-summary .metric>span {font-size:.9375rem;color:#303942;line-height:1.5}
+#content .qt-summary .metric strong {font-size:clamp(1.375rem,2vw,2rem);letter-spacing:-.025em}
+#content .qt-summary .metric small,.qt-note,.weekly-note {font-size:.875rem;color:var(--rs-secondary)}
+#content .ux-four-metrics .metric {min-width:0;overflow-wrap:anywhere}
+#content[data-view]:not([data-view="d"]) :is(div,td,span,b,small,button,label)[style*="font-size:10px"],
+#content[data-view]:not([data-view="d"]) :is(div,td,span,b,small,button,label)[style*="font-size:11px"],
+#content[data-view]:not([data-view="d"]) :is(div,td,span,b,small,button,label)[style*="font-size:12px"] {font-size:.875rem!important;line-height:1.5}
+#content .rs-ledger td[style*="font-size"],#content .rs-ledger td[data-label="次回アクション"]>span {font-size:.9375rem!important}
+#content .crm-stage-segment {min-width:max-content!important}
+#content div:has(>.crm-stage-segment) {overflow-x:auto!important}
+.rs-ledger {container:rs-records / inline-size}
+#login-gate .ux-entry {width:min(29rem,100%);border-color:#858f95;border-radius:.65rem}
+#login-gate .ux-entry-brand {font-size:1rem;color:#171b1e}
+#login-gate .ux-entry-fields p {font-size:1rem!important;line-height:1.65!important}
+#login-gate .ux-entry-fields p:last-child {font-size:.875rem!important}
+#login-gate #login-btn,#login-gate #login-btn:hover {
+  min-height:3.1rem;font-size:1rem!important;font-weight:700!important;color:#161c19!important;
+  background:#e8edea!important;border-color:#e8edea!important;
+}
+#login-gate #login-btn:hover {background:white!important}
+#login-gate #login-err,.gs-item {font-size:.9375rem!important}
+:is(.weekly-dialog,.qt-dialog) {padding:clamp(1rem,4vw,1.6rem)}
+:is(.weekly-dialog,.qt-edit) :is(label,summary),.dlabel,.flabel {font-size:.875rem}
+:is(.weekly-dialog,.qt-dialog,#act-modal,#bd-modal,#setup-modal,#new-case-modal,#new-city-modal,#new-ppa-modal,#assignee-modal) :is(input,select,textarea) {
+  font-size:1rem!important;line-height:1.45;min-height:2.65rem;
+}
+:is(.weekly-dialog,.qt-dialog,#act-modal,#bd-modal,#new-case-modal,#new-city-modal,#new-ppa-modal,#assignee-modal) input:is([type=checkbox],[type=radio]) {min-height:0}
+:is(#act-modal,#bd-modal,#setup-modal,#new-case-modal,#new-city-modal,#new-ppa-modal,#assignee-modal,#gs-dd)
+:is(div,span,label,small,button)[style*="font-size:1"]:is([style*="font-size:10px"],[style*="font-size:11px"],[style*="font-size:12px"]) {
+  font-size:.875rem!important;line-height:1.5;
+}
+.drow,.file-item,.weekly-case-title,.qt-info {font-size:1rem;line-height:1.6}
+.drow {padding:.55rem 0}
+.weekly-note,.weekly-error,.qt-note,.qt-error,.qt-edit details {font-size:.875rem;line-height:1.6}
+@media(min-width:781px) and (max-width:1100px) {
+  :root {--ux-sidebar-w:12rem}
+  #hdr #gs-wrap {min-width:8.5rem;max-width:13.5rem}
+  .ux-sidebar .tb {font-size:.9375rem}
+}
+@media(max-width:780px) {
+  #hdr {padding:.45rem .85rem .6rem;row-gap:.35rem}
+  #hdr h1#crm-screen-title {font-size:1.375rem;letter-spacing:-.01em}
+  #hdr .ux-heading {min-width:0}
+  #hdr .ux-heading-line {min-height:2.65rem}
+  #hdr .ux-heading time {display:none}
+  #hdr #gs {height:2.6rem;font-size:1rem}
+  #hdr .ux-sync {font-size:.75rem}
+  #hdr #user-menu-btn:not(:has(svg)) #user-email {display:block}
+  #content[data-view="s"]>div[style*="grid-template-columns:1fr 1fr"] {grid-template-columns:minmax(0,1fr)!important}
+  #wrap {padding:1rem .85rem 2rem}
+  #content .ux-filters .sw-w {min-width:100%;flex-basis:100%}
+  #content .rs-filter {flex:1 1 calc(50% - .7rem)}
+  #content .ux-filters .btn {margin-top:.12rem}
+  .weekly-dates {grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@container rs-records (max-width: 50rem) {
+  #content .rs-ledger table,#content .rs-ledger tbody {display:block;min-width:0;width:100%;background:transparent}
+  #content .rs-ledger table thead {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  #content .rs-ledger tr.row {
+    display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:.55rem 1rem;
+    padding:1rem;background:var(--rs-paper);border-bottom:2px solid var(--rs-edge);
+  }
+  #content .rs-ledger tr.row:last-child {border-bottom:0}
+  #content .rs-ledger tr.row td {
+    min-width:0;max-width:none!important;white-space:normal!important;background:transparent!important;border:0;
+    text-align:left!important;padding:0;overflow-wrap:anywhere;line-height:1.5;
+  }
+  #content .rs-ledger td[data-label]::before {
+    content:attr(data-label);display:block;color:var(--rs-secondary);font-size:.8125rem;font-weight:500;
+  }
+  #content .rs-ledger td.rs-name {grid-column:1 / -1;order:-2}
+  #content .rs-ledger td.rs-name::before {display:none}
+  #content .rs-ledger td:is([data-label="顧客名"],[data-label="内容"],[data-label="次回アクション"]) {grid-column:1 / -1}
+  #content .rs-ledger td[data-label="次回アクション"]>span>span {display:inline-block;white-space:nowrap}
+  #content .rs-ledger td.rs-secondary {display:none}
+  #content .rs-ledger tr.rs-expanded td.rs-secondary {display:block;order:1}
+  #content .rs-ledger td.rs-extra {display:block;order:2;grid-column:1 / -1}
+  #content .rs-row-toggle {
+    padding:.35rem 0;border:none;background:transparent;color:#225a86;font:inherit;font-size:.875rem;
+    text-decoration:underline;text-underline-offset:.2em;cursor:pointer;
+  }
+}
+@media(max-width:720px) {
+  #content .weekly-list,#content .qt-table {border:none;overflow:visible;background:transparent}
+  #content .weekly-list table,#content .weekly-list tbody,#content .qt-table table,#content .qt-table tbody {display:block;width:100%;min-width:0;background:transparent}
+  #content .weekly-list thead,#content .qt-table thead {display:none}
+  #content .weekly-list tr,#content .qt-table tr {
+    position:static;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem 1rem;
+    padding:1rem;margin-bottom:.8rem;background:var(--rs-paper);border:1px solid var(--rs-edge);border-radius:.5rem;
+  }
+  #content :is(.weekly-list,.qt-table) tr>td {
+    display:block;min-width:0;width:auto;padding:0;border:0;background:transparent!important;
+    font-size:1rem;line-height:1.5;overflow-wrap:anywhere;
+  }
+  #content :is(.weekly-list,.qt-table) td[data-label]::before {content:attr(data-label);display:block;color:var(--rs-secondary);font-size:.8125rem;margin-bottom:.12rem}
+  #content .weekly-list td:first-child,#content .qt-table .qt-case,#content .weekly-list .weekly-action {
+    grid-column:1 / -1;min-width:0;width:auto;padding:0;
+  }
+  #content .weekly-list td:first-child::before {display:none}
+  #content .weekly-list td:last-child,#content .qt-table .qt-action {position:static;grid-column:1 / -1;text-align:right}
+  #content .qt-table .qt-money {white-space:normal}
+  #content .qt-summary {grid-template-columns:repeat(2,minmax(0,1fr))}
+  #content .qt-summary .metric:nth-child(2) {order:-1;grid-column:1 / -1;border-left:0;border-bottom:1px solid var(--rs-edge)}
+  #content .qt-summary .metric,#content .qt-summary .metric:first-child {padding:.7rem .85rem}
+  #content .weekly-filters {gap:.45rem}
+}
+@media(max-width:420px) {
+  .fgrid,.fgrid3 {grid-template-columns:1fr}
+  #hdr #user-menu-btn,#hdr #gcal-btn {padding-left:.3rem}
+  #hdr {column-gap:.35rem}
+}
+
+</style>
+<style id="crm-readable-dashboard">
+#content .read-dashboard {
+  --read-surface:#ffffff;
+  --read-border:#c2c9cd;
+  --read-muted:#46515a;
+  gap:clamp(18px,2vw,28px);
+}
+#content .read-dashboard .read-overview,
+#content .read-dashboard .read-details {
+  display:grid;
+  grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);
+  gap:16px;
+  align-items:stretch;
+}
+#content .read-dashboard .dx-reminders,
+#content .read-dashboard .read-period-panel,
+#content .read-dashboard .read-details>.dx-panel {
+  min-width:0;
+  padding:clamp(18px,1.7vw,26px);
+  background:var(--read-surface);
+  border:1px solid var(--read-border);
+  border-radius:12px;
+}
+#content .read-dashboard .dx-section-head h2 {
+  font-size:clamp(18px,1.4vw,22px);
+  line-height:1.4;
+  letter-spacing:0;
+}
+#content .read-dashboard .dx-sub,
+#content .read-dashboard .dx-empty {
+  color:var(--read-muted);
+  font-size:14px;
+  line-height:1.55;
+}
+#content .read-dashboard .dx-reminders .dx-sub {margin:3px 0 8px}
+#content .read-dashboard .dx-reminders .dx-text,
+#content .read-dashboard .dx-done {
+  min-height:34px;
+  padding:5px 10px;
+  border:1px solid #858f95;
+  border-radius:6px;
+  background:transparent;
+  color:#171b1e;
+  font-size:13px!important;
+  line-height:1.4;
+  text-decoration:none;
+  white-space:nowrap;
+}
+#content .read-dashboard .dx-reminders .dx-text:hover,
+#content .read-dashboard .dx-done:hover {border-color:#4b565e;background:#e7ebed}
+#content .read-dashboard .dx-reminders .dx-due {padding-top:0!important}
+#content .read-dashboard .dx-due li {
+  grid-template-columns:70px minmax(0,1fr) auto;
+  gap:12px;
+  min-height:61px;
+  padding:8px 0;
+  border-color:var(--read-border);
+}
+#content .read-dashboard .dx-date {align-content:center;gap:2px}
+#content .read-dashboard .dx-date b {font-size:16px;line-height:1.25;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+#content .read-dashboard .dx-date span {font-size:12px;line-height:1.35}
+#content .read-dashboard .dx-date.read-today {color:#205846}
+#content .read-dashboard .dx-date.dx-late {color:#813928}
+#content .read-dashboard .dx-due-case {gap:3px}
+#content .read-dashboard .dx-due-case>button {font-size:15px;line-height:1.45}
+#content .read-dashboard .dx-due-case>small,
+#content .read-dashboard .dx-cities small {color:var(--read-muted);font-size:13px}
+
+#content .read-dashboard .read-period-panel {
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+  background:#ffffff;
+}
+#content .read-dashboard .dx-toolbar {
+  margin:0;
+  padding:0 0 10px;
+  border-bottom:1px solid #c2c9cd;
+  gap:8px;
+  flex-wrap:wrap;
+}
+#content .read-dashboard .dx-period button {width:32px;height:32px}
+#content .read-dashboard .dx-range {font-size:13px;letter-spacing:0;padding-left:9px}
+#content .read-dashboard .rd-annual.rd-annual-compact {
+  display:flex;
+  flex-direction:column;
+  align-items:stretch;
+  gap:15px;
+  border:0;
+  border-radius:0;
+  padding:0;
+  box-shadow:none;
+  overflow:visible;
+  background:transparent;
+}
+#content .read-dashboard .rd-annual .dx-target {
+  gap:4px;
+  color:#303942;
+  font-size:13px;
+}
+#content .read-dashboard .rd-annual .dx-target input {
+  width:clamp(68px,5.5vw,82px);
+  padding:4px;
+  border:1px solid #858f95;
+  border-radius:4px;
+  color:white;
+  font-size:14px;
+}
+#content .read-dashboard .rd-annual .dx-annual-total {margin:12px 0 13px;gap:4px}
+#content .read-dashboard .rd-annual .dx-annual-total>span,
+#content .read-dashboard .rd-annual .dx-progress-label {font-size:13px;color:#303942}
+#content .read-dashboard .rd-annual .dx-annual-total strong {
+  font-size:clamp(30px,2.7vw,43px);
+  font-weight:650;
+  line-height:1.18;
+  letter-spacing:-.025em;
+}
+#content .read-dashboard .read-exact {
+  display:block;
+  margin:2px 0 0;
+  color:var(--read-muted);
+  font:normal 12px/1.45 var(--ux-numerals,Arial,sans-serif);
+  letter-spacing:0;
+}
+#content .read-dashboard .rd-annual .dx-progress {height:6px;border-radius:4px}
+#content .read-dashboard .dx-progress-label {align-items:baseline;flex-wrap:wrap}
+#content .read-dashboard .rd-annual-compact .rd-breakdown {
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:12px;
+  margin:0;
+  padding:13px 0 0;
+  border:0;
+  border-top:1px solid #c2c9cd;
+}
+#content .read-dashboard .rd-annual-compact .rd-breakdown>button {gap:3px;padding:0;border:0}
+#content .read-dashboard .rd-annual-compact .rd-breakdown>button+button {border:0;padding:0}
+#content .read-dashboard .rd-annual-compact .rd-breakdown button>span {
+  font-size:14px;
+  text-decoration:underline;
+  text-decoration-color:#858f95;
+  text-underline-offset:4px;
+}
+#content .read-dashboard .rd-breakdown button>span::after {content:none}
+#content .read-dashboard .rd-annual-compact .rd-breakdown b {font-size:clamp(18px,1.45vw,23px);line-height:1.3}
+#content .read-dashboard .rd-breakdown small {font-size:12px;line-height:1.5;color:var(--read-muted)}
+
+#content .read-dashboard .dx-kpis {
+  display:grid;
+  grid-template-columns:repeat(5,minmax(0,1fr));
+  gap:0;
+  padding:0;
+  border:1px solid var(--read-border);
+  border-radius:10px;
+  background:#ffffff;
+}
+#content .read-dashboard .dx-kpi {
+  display:flex;
+  flex-direction:column;
+  border:0;
+  min-width:0;
+}
+#content .read-dashboard .dx-kpi+.dx-kpi {border-left:1px solid var(--read-border)}
+#content .read-dashboard .dx-kpi>button:first-child {
+  justify-content:flex-start;
+  gap:4px;
+  min-height:0;
+  height:auto;
+  padding:15px 14px 10px;
+  border-radius:6px;
+}
+#content .read-dashboard .dx-kpi button>span {
+  font-size:14px;
+  font-weight:650;
+  line-height:1.45;
+  color:#171b1e;
+  text-decoration:underline;
+  text-decoration-color:#858f95;
+  text-underline-offset:4px;
+}
+#content .read-dashboard .dx-kpi strong {font-size:clamp(23px,1.85vw,30px);line-height:1.3;margin:0}
+#content .read-dashboard .dx-kpi strong small {font-size:13px}
+#content .read-dashboard .dx-kpi button>small {font-size:12px;line-height:1.4;color:var(--read-muted)}
+#content .read-dashboard .dx-kpi .dx-goal {
+  position:static;
+  align-self:flex-start;
+  margin:-5px 0 8px 14px;
+  padding:3px 0;
+  font-size:12px!important;
+  text-decoration:underline;
+  text-underline-offset:3px;
+}
+#content .read-dashboard .dx-mini-track {width:100%;height:3px;margin:1px 0 0}
+
+#content .read-dashboard .read-details {
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  padding:0;
+  border:0;
+}
+#content .read-dashboard .dx-stages li {min-height:43px;gap:8px}
+#content .read-dashboard .dx-stages .badge,
+#content .read-dashboard .dx-cities .badge {font-size:13px;line-height:1.35}
+#content .read-dashboard .dx-stages small {font-size:12px}
+#content .read-dashboard .dx-cities button,
+#content .read-dashboard .dx-bars li>div:first-child,
+#content .read-dashboard .dx-bars strong {font-size:14px}
+#content .read-dashboard .dx-bars li>div:first-child {align-items:baseline}
+#content .read-dashboard .dx-period-table th {font-size:13px}
+#content .read-dashboard .dx-period-table td {font-size:14px}
+#content .read-dashboard .dx-period-choice {min-height:32px;font-size:14px}
+#content .read-dashboard .dx-period-table small {font-size:12px}
+
+@media (max-width:1100px) {
+  #content .read-dashboard .read-overview {grid-template-columns:minmax(0,1fr)}
+  #content .read-dashboard .rd-annual.rd-annual-compact {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:20px}
+  #content .read-dashboard .rd-annual-compact .rd-breakdown {align-self:center;padding:0 0 0 16px;border-top:0;border-left:1px solid #c2c9cd}
+}
+@media (max-width:780px) {
+  #content .read-dashboard .dx-kpis {grid-template-columns:repeat(3,minmax(0,1fr))}
+  #content .read-dashboard .dx-kpi:nth-child(4) {border-left:0}
+  #content .read-dashboard .dx-kpi:nth-child(n+4) {border-top:1px solid var(--read-border)}
+}
+@media (max-width:650px) {
+  #content .read-dashboard .read-details {grid-template-columns:minmax(0,1fr)}
+  #content .read-dashboard .rd-annual.rd-annual-compact {display:flex;gap:12px}
+  #content .read-dashboard .rd-annual-compact .rd-breakdown {align-self:stretch;padding:12px 0 0;border:0;border-top:1px solid #c2c9cd}
+  #content .read-dashboard .dx-reminders,
+  #content .read-dashboard .read-period-panel,
+  #content .read-dashboard .read-details>.dx-panel {padding:16px}
+  #content .read-dashboard .dx-due li {grid-template-columns:58px minmax(0,1fr) auto;gap:8px}
+  #content .read-dashboard .dx-done {padding:5px 8px}
+}
+@media (max-width:470px) {
+  #content .read-dashboard .rd-annual .dx-section-head {flex-wrap:wrap}
+  #content .read-dashboard .dx-kpis {grid-template-columns:repeat(2,minmax(0,1fr))}
+  #content .read-dashboard .dx-kpi:nth-child(n) {border-left:0}
+  #content .read-dashboard .dx-kpi:nth-child(even) {border-left:1px solid var(--read-border)}
+  #content .read-dashboard .dx-kpi:nth-child(n+3) {border-top:1px solid var(--read-border)}
+  #content .read-dashboard .dx-kpi:last-child {grid-column:1/-1}
+  #content .read-dashboard .dx-kpi:last-child>button {
+    display:grid;
+    grid-template-columns:minmax(0,1fr) auto;
+    width:100%;
+    align-items:baseline;
+  }
+}
+@media print {
+  #content .read-dashboard {--read-surface:white;--read-border:#bbb;--read-muted:#333}
+  #content .read-dashboard .dx-kpis,#content .read-dashboard .read-period-panel {background:white}
+  #content .read-dashboard .rd-annual .dx-section-head h2,#content .read-dashboard .rd-annual .dx-annual-total strong {color:#111}
+}
+</style>
+<style id="crm-momentum-ui">
+#content .read-dashboard .mm-kpis {
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  margin:0;
+  background:#ffffff;
+  overflow:hidden;
+}
+#content .read-dashboard .mm-kpis .dx-kpi:nth-child(n) {grid-column:auto;border:0}
+#content .read-dashboard .mm-kpis .dx-kpi+.dx-kpi {border-left:1px solid var(--read-border)}
+#content .read-dashboard .mm-kpis .dx-kpi>button:first-child {
+  display:flex;align-items:flex-start;justify-content:center;height:100%;min-height:106px;
+  padding:14px clamp(14px,2vw,26px);gap:3px;background:transparent;border-radius:0;
+}
+#content .read-dashboard .mm-kpis .dx-kpi:first-child>button {box-shadow:inset 3px 0 #315e49}
+#content .read-dashboard .mm-kpis .dx-kpi>button:hover {background:#e7ebed}
+#content .read-dashboard .mm-kpis .dx-kpi>button>span {font-size:1rem;text-decoration:none}
+#content .read-dashboard .mm-kpis .dx-kpi>button>small {font-size:.8125rem}
+#content .read-dashboard .mm-kpis .dx-kpi strong b {font:inherit}
+#content .read-dashboard .mm-kpis .dx-kpi strong small {margin-left:3px}
+#momentum-focus-panel [hidden] {display:none!important}
+.mm-switch {display:inline-flex;flex-wrap:wrap;gap:0;margin:12px 0 4px;padding:2px;border:1px solid #858f95;border-radius:7px;background:#f8f9fa}
+.mm-switch button {min-height:32px;padding:4px 12px;border:0;border-radius:4px;background:transparent;color:#303942;font:inherit;font-size:.875rem;cursor:pointer}
+.mm-switch button[aria-pressed="true"] {color:#17201d;background:#e2e7e9;font-weight:700}
+.mm-switch button:hover:not([aria-pressed="true"]) {background:#e7ebed;color:white}
+#content .read-dashboard #momentum-focus-panel .dx-sub {margin:3px 0 1px}
+.mm-priorities,.mm-detail-list {list-style:none;margin:0;padding:0}
+.mm-priorities li {padding:12px 0;display:grid;gap:5px}
+.mm-priorities li+li,.mm-detail-list li+li {border-top:1px solid #c2c9cd}
+.mm-case-head {display:flex;align-items:baseline;justify-content:space-between;gap:8px;min-width:0}
+.mm-case-name,.mm-plan {font:inherit;cursor:pointer}
+.mm-case-name {background:none;border:0;padding:0;color:#171b1e;text-decoration:underline;text-decoration-color:#858f95;text-underline-offset:3px;text-align:left;font-size:1rem;font-weight:660;line-height:1.5;overflow-wrap:anywhere}
+.mm-case-name:hover {text-decoration-color:currentColor}
+.mm-owner,.mm-detail-list time,.mm-detail-list small {color:#46515a;font-size:.8125rem;line-height:1.5}
+.mm-owner {flex-shrink:0;max-width:40%;text-align:right;overflow-wrap:anywhere}
+.mm-reason {font-size:.875rem;color:#263a32;line-height:1.5;font-weight:600;overflow-wrap:anywhere}
+.mm-action {display:flex;align-items:flex-end;justify-content:space-between;gap:8px}
+.mm-action p {min-width:0;margin:0;color:#171b1e;font-size:.875rem;line-height:1.55;overflow-wrap:anywhere}
+.mm-action p>span {margin-right:6px;color:#46515a;font-size:.8125rem}
+.mm-plan {min-height:34px;padding:5px 9px;border:1px solid #858f95;border-radius:5px;background:#f1f3f4;color:#171b1e;font-size:.8125rem;line-height:1.4;flex-shrink:0}
+.mm-plan:hover {background:#e7ebed;border-color:#4b565e}
+.mm-empty,.mm-definition,.mm-period {font-size:.9375rem;line-height:1.65;color:#303942}
+.mm-empty {padding:10px 0}
+.mm-summary {display:flex;gap:12px;align-items:baseline;flex-wrap:wrap;padding-bottom:10px;margin:16px 0 0;border-bottom:1px solid #c2c9cd;color:#171b1e;font-size:1.125rem;font-weight:650}
+.mm-summary span,.mm-period {font-size:.875rem;font-weight:400;color:#46515a}
+.mm-definition,.mm-period {margin:0 0 6px}
+.mm-subhead {margin:18px 0 0;font-size:1rem}
+.mm-detail-list li {padding:12px 0;display:grid;gap:4px}
+.mm-timeline {font-size:.9375rem;color:#46515a}
+.mm-timeline b {color:#263a32}
+.mm-timeline span+span {padding:0 4px}
+#bd-body [data-momentum-breakdown] details>summary,.mm-inventory>summary,.mm-quote-history>summary {font-size:.9375rem;cursor:pointer;color:#303942}
+.mm-inventory,.mm-quote-history {padding:10px 0;border-top:1px solid var(--read-border,#c2c9cd)}
+.mm-inventory>div,.mm-quote-history>div {display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.mm-inventory button,.mm-quote-history button {font:inherit;font-size:.875rem;min-height:34px;color:#171b1e;background:#f1f3f4;border:1px solid #858f95;border-radius:5px;padding:6px 10px;cursor:pointer}
+.mm-inventory button:hover,.mm-quote-history button:hover {border-color:#4b565e}
+.mm-inventory b {margin-left:8px}
+.mm-inventory small {margin-left:6px;color:#46515a}
+@media(max-width:650px) {
+  #content .read-dashboard .mm-kpis {grid-template-columns:repeat(2,minmax(0,1fr))}
+  #content .read-dashboard .mm-kpis .dx-kpi:nth-child(3) {grid-column:1/-1;border-left:0;border-top:1px solid var(--read-border)}
+  #content .read-dashboard .mm-kpis .dx-kpi:nth-child(3)>button {display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;min-height:0;gap:1px 10px}
+  #content .read-dashboard .mm-kpis .dx-kpi:nth-child(3)>button small {font-size:.8125rem}
+  #content .read-dashboard .mm-kpis .dx-kpi>button:first-child {min-height:90px;padding:11px 13px}
+  #content .read-dashboard .mm-kpis .dx-kpi>button>span {font-size:.9375rem}
+}
+@media(max-width:440px) {
+  .mm-action {display:block}
+  .mm-action .mm-plan {margin-top:6px}
+  .mm-case-head {flex-wrap:wrap}
+  .mm-owner {max-width:100%}
+  .mm-priorities li {padding:10px 0;gap:3px}
+}
+
+.mm-priorities .mm-overdue {color:#813928}
+
+</style>
+<style id="crm-light-palette">
+:root {
+  color-scheme:light;
+  --ux-canvas:#fff;--ux-surface:#fff;--ux-ink:#171b1e;--ux-muted:#46515a;
+  --ux-line:#c7cdd1;--ux-tint:#edf2ef;--ux-accent:#234d3d;--ux-accent-dark:#193b30;
+  --ux-rail:#fff;--ux-rail-deep:#fff;--ux-rail-text:var(--ux-ink);--ux-rail-muted:var(--ux-muted);
+  --ux-active:#edf1ef;--ux-signal:#274f3e;
+  --bg:#f7f8f9;--card:#fff;--border:var(--ux-line);--border-light:#dce1e4;
+  --text:var(--ux-ink);--sub:var(--ux-muted);--sub2:#505b62;--gray:#424d54;
+  --blue:#274f3e;--blue-dark:#193b30;--blue-light:#eef4f0;
+  --green:#285941;--green-light:#e9f3ec;--red:#8b302f;--red-light:#fcf0ef;
+  --amber:#734c12;--amber-light:#faf3e5;--teal:#285953;--teal-light:#eaf5f1;
+  --purple:#574367;--purple-light:#f1edf5;
+  --rs-paper:#fff;--rs-stripe:#f8f9fa;--rs-edge:var(--ux-line);--rs-secondary:var(--ux-muted);
+}
+html,body {background:#fff;color:var(--text);scrollbar-color:#929da3 #f5f6f6}
+::selection {background:#d6e9ff;color:#172530}
+.ux-sidebar {background:#fff;border-right:1px solid var(--border)}
+.ux-sidebar .ux-brand,#login-gate .ux-entry-brand {color:var(--text);border-color:var(--border)}
+.ux-brand-mark,.ux-entry-brand .ux-brand-mark {color:var(--ux-accent)}
+.ux-sidebar .ux-brand small,.ux-nav-label {color:var(--sub)}
+.ux-nav-group+.ux-nav-group {border-color:var(--border-light)}
+.ux-sidebar .tb,.ux-sidebar .tb .ux-icon {color:#303940}
+.ux-sidebar .tb:hover:not(.on) {background:#f2f4f4;color:#111}
+.ux-sidebar .tb.on,.ux-sidebar .tb.on .ux-icon {background:var(--ux-active);color:#171b1e}
+.ux-sidebar .tb.on::before {background:var(--ux-signal)}
+#hdr {background:#fff}
+#hdr #gs,#hdr #gs:focus {background:#fff;border-color:#859198}
+#hdr #gs::placeholder,input::placeholder,textarea::placeholder {color:#59646c;opacity:1}
+#hdr #user-menu-btn,#hdr #gcal-btn {color:#283138}
+#hdr .ux-search-icon,#hdr .ux-sync,#hdr #sync-label,#hdr .ux-heading time {color:var(--ux-muted)}
+#hdr #gcal-btn[style*="background"] {background:#edf4ef!important;border-color:#829b8d!important;color:#213d30!important}
+:is(input,textarea,select,option,optgroup) {color-scheme:light;color:var(--text);background-color:white}
+input[type=checkbox],input[type=radio] {accent-color:var(--ux-accent)}
+#gs-dd,.gs-item {color:var(--text);background:#fff}
+.gs-item:hover {background:#f1f4f3}
+#content,.weekly-dialog,.qt-dialog,#act-box,#act-box-head,#setup-box {color:var(--text)}
+.btn {background:#fff;color:var(--text);border-color:#99a3a8;box-shadow:none}
+.btn:hover,.tag-opt:hover {background:#edf0ef;color:#111}
+.btn.btn-p,#content .ux-filters .btn-p,.weekly-footer .btn-p,.qt-actions .btn-p {
+  background:#ecf2ee;color:#182c21;border-color:#718b7c;box-shadow:none;font-weight:700;
+}
+.btn.btn-p:hover,#content .ux-filters .btn-p:hover,.weekly-footer .btn-p:hover,.qt-actions .btn-p:hover {background:#dae6de;color:#132219}
+.btn.btn-d {background:#fff6f5;border-color:#cc9993;color:#822b29}
+.btn.btn-d:hover {background:#fae5e2}
+#content .weekly-chip[aria-pressed=true] {background:#e7eeea;color:#15271e;border-color:#567462;font-weight:700}
+#content .weekly-chip[aria-pressed=false] {background:#fff;color:var(--sub)}
+#content .weekly-chip:hover {border-color:#798b80;background:#eff3f1}
+#login-gate {background:#fff!important}
+#login-gate .ux-entry,#login-gate .ux-entry-fields {background:#fff;color:var(--text)}
+#login-gate .ux-entry {border:1px solid var(--border);box-shadow:0 8px 36px #13273512}
+#login-gate .ux-entry-fields h1 {color:var(--text)!important}
+#login-gate .ux-entry-fields p {color:var(--sub)!important}
+#login-gate #login-btn {background:#fff!important;color:#171b1e!important;border-color:#74818a!important}
+#login-gate #login-btn:hover {background:#f0f3f1!important}
+#login-gate #login-err {color:var(--red)!important}
+#content .read-dashboard {
+  --read-surface:#fff;--read-border:var(--ux-line);--read-muted:var(--sub);--rd-line:var(--ux-line);
+  --rd-ink:var(--text);--rd-muted:var(--sub);--rd-green:#325b45;
+}
+#content .read-dashboard .rd-annual {
+  --dx-card-paper:var(--text);--dx-card-muted:var(--sub);--dx-card-mark:#355946;--dx-card-alt:#76868b;
+  background:none;color:var(--text);
+}
+#content .read-dashboard .rd-annual :is(h2,.dx-annual-total strong,.dx-progress-label b),
+#content .read-dashboard .rd-breakdown button :is(b,span) {color:var(--text)}
+#content .read-dashboard .rd-annual .dx-target input {background:#fff;color:var(--text);border-color:#869097}
+#content .read-dashboard .rd-annual .dx-progress {background:#e4e8e6}
+#content .read-dashboard .rd-annual .dx-progress>i:first-child,#content .read-dashboard .rd-breakdown button>span i {background:#355946}
+#content .read-dashboard .rd-annual .dx-progress>i+i,#content .read-dashboard .rd-breakdown button+button>span i {background:#76868b}
+#content .read-dashboard .dx-date.dx-late,#content .read-dashboard .dx-date.dx-late b {color:var(--red)}
+#content .read-dashboard .dx-date.read-today,#content .read-dashboard .dx-date.read-today b {color:var(--green)}
+#content .read-dashboard .dx-period-table th {background:#f3f5f5;color:var(--sub)}
+#content .read-dashboard .mm-kpis .dx-kpi>button:first-child:hover {background:#edf1ee}
+.mm-switch button[aria-pressed=true] {background:#e2e9e5;color:#142319;box-shadow:inset 0 0 0 1px #8f9f94}
+.mm-switch button:hover:not([aria-pressed=true]) {background:#eef1ef;color:#111}
+.mm-plan:hover,.mm-inventory button:hover,.mm-quote-history button:hover {background:#e9f0eb;color:#15241d}
+#content .crm-stage-segment {background:#ecf1ee!important;border-right:1px solid #acbab1!important}
+#content .crm-stage-segment:nth-child(even) {background:#e1e9e5!important}
+#content .crm-stage-segment>div {color:#1c2720!important}
+:is(#content,#bd-modal) div[style*="height:100%"][style*="justify-content:flex-end"] {background-color:#dce2e4!important}
+:is(#content,#bd-modal) div[style*="height:100%"][style*="justify-content:flex-end"][style*="background:var("] {background-color:#c0d5c6!important}
+:is(#content,#bd-modal) div[style*="height:100%"][style*="justify-content:flex-end"]>span {color:#152219!important}
+#act-modal [style*="min-width:76px"][onclick] {background:#f8f9fa!important;border-color:#b5bec2!important}
+#act-modal [style*="min-width:76px"][onclick] :is(span,i) {color:#414a50!important}
+#act-modal [style*="min-width:76px"][onclick]:has([style*="font-weight:700"]) {background:#e0ece4!important;box-shadow:inset 0 -3px #31533f}
+#act-modal [style*="min-width:76px"][onclick]:has([style*="font-weight:700"]) :is(span,i) {color:#1f3828!important}
+:is(#content,#act-modal,#new-ppa-modal) :is(span,.badge,i,div)[style*="color:#0ea5e9"] {color:#225571!important}
+:is(#content,#act-modal,#new-ppa-modal) button[style*="background:#0ea5e9"] {background:#e6f1f6!important;color:#1c3949!important;border-color:#7894a1!important}
+:is(#act-modal,#bd-modal,#content) button[style*="color:#ccc"] {color:#505b62!important}
+:is(#act-modal,#bd-modal,#content) button[style*="color:#ccc"]:hover {color:var(--red)!important}
+#content tr.row[style*="background: rgb(254, 240, 138)"]>td,#content tr.row[style*="background:#fef08a"]>td {background:#fcf0cf!important}
+#content button:focus-visible,.ux-sidebar button:focus-visible,:is(input,textarea,button,select,a,summary,[role=button]):focus-visible {outline:2px solid #205d88;outline-offset:2px}
+#act-modal button:is([onclick^="updateCaseHeat"],[onclick^="updateCityHeat"]) {
+  background:#e0ece4!important;border-color:#597563!important;color:#1a3223!important;font-weight:700!important;
+}
+#act-modal button:is([onclick^="updateCaseHeat"],[onclick^="updateCityHeat"])[style*="#f8f8f6"] {
+  background:#fff!important;border-color:#b7c0c4!important;color:#46515a!important;font-weight:500!important;
+}
+:is(#act-modal,#content) button:is([style*="background:var(--green)"],[style*="background:var(--blue)"]) {
+  background:#e8f1eb!important;color:#1f3527!important;box-shadow:inset 0 0 0 1px #81978a;
+}
+.toast {background:#fff;color:#171b1e;border:1px solid #77838a;box-shadow:0 6px 22px #17251d29}
+.toast button {background:#edf3f0!important;color:#20372a!important;border:1px solid #82998c!important}
+#content[data-view="ppa"] .rs-ledger td[data-label="ステータス"] > span {
+  color:#232b30!important;
+}
+
+</style>
+<style id="crm-readable-activity-list">
+#content[data-view="a"] .activity-count {
+  margin:0 0 .6rem;font-size:.9375rem;font-weight:600;color:#343d47;
+}
+#content[data-view="a"] .activity-filters :is(input,select,.btn) {
+  color:#15191e;background:#fff;border:1px solid #929aa3;font-size:1rem;
+}
+#content[data-view="a"] .activity-filters input::placeholder {color:#535d67;opacity:1}
+#content[data-view="a"] .activity-filters .rs-filter>span {color:#35404a}
+#content[data-view="a"] .activity-filters .sw-w:before {color:#414a53}
+#content[data-view="a"] .activity-ledger {
+  width:100%;border:1px solid #cbd1d7;border-radius:.55rem;background:#fff;
+}
+#content[data-view="a"] .activity-ledger>table {
+  width:100%;min-width:0;table-layout:fixed;background:#fff;color:#15191d;
+}
+#content[data-view="a"] .activity-ledger th {
+  color:#24303a;background:#eef1f3;font-size:.9375rem;border-color:#cbd1d7;
+}
+#content[data-view="a"] .activity-ledger .ah-when-col {width:9rem}
+#content[data-view="a"] .activity-ledger .ah-labels-col {width:8.2rem}
+#content[data-view="a"] .activity-ledger .ah-next-col {width:9.5rem}
+#content[data-view="a"] .activity-ledger .row td {
+  vertical-align:top;padding:1rem .85rem;color:#171b21;background:#fff;border-color:#cbd1d7;
+}
+#content[data-view="a"] .activity-ledger tbody tr.row:nth-child(even)>td {background:#f8f9fa}
+#content[data-view="a"] .activity-ledger tbody tr.row:hover>td {background:#f0f3f5}
+#content[data-view="a"] .activity-ledger .ah-date {
+  display:block;color:#20262d;font-size:1rem;font-weight:650;font-variant-numeric:tabular-nums;
+}
+#content[data-view="a"] .activity-ledger .ah-who,
+#content[data-view="a"] .activity-ledger .ah-labels {font-size:.9375rem;color:#37424c;overflow-wrap:anywhere}
+#content[data-view="a"] .activity-ledger .ah-who {display:block;margin-top:.18rem}
+#content[data-view="a"] .activity-ledger .ah-title {display:flex;align-items:baseline;flex-wrap:wrap;gap:.45rem .65rem}
+#content[data-view="a"] .activity-ledger .rs-record-link {
+  max-width:100%;min-width:0;font-size:1.125rem;font-weight:700;line-height:1.5;
+  color:#15191e;white-space:normal;overflow-wrap:anywhere;text-align:left;
+}
+#content[data-view="a"] .activity-ledger .ah-action {
+  border:1px solid #a1adb5;border-radius:.3rem;padding:.04rem .45rem;color:#25313b;
+  background:#edf1f3;font-size:.9375rem;line-height:1.5;font-weight:650;overflow-wrap:anywhere;
+}
+#content[data-view="a"] .activity-ledger .ah-note {
+  font-size:1.0625rem;line-height:1.75;color:#171b20;margin:.4rem 0 0;
+  white-space:pre-wrap;overflow-wrap:anywhere;text-align:left;
+}
+#content[data-view="a"] .activity-ledger .ah-tags {
+  display:flex;flex-wrap:wrap;gap:.25rem;margin-top:.25rem;
+}
+#content[data-view="a"] .activity-ledger .ah-tag {
+  font-size:.875rem;line-height:1.45;border:1px solid #bac3cb;border-radius:.3rem;
+  padding:.04rem .4rem;color:#35404a;background:#fff;overflow-wrap:anywhere;
+}
+#content[data-view="a"] .activity-ledger .ah-reminder {display:flex;align-items:center;flex-wrap:wrap;gap:.3rem .45rem}
+#content[data-view="a"] .activity-ledger .ah-reminder .ah-due>span {
+  color:#303a44!important;background:transparent!important;font-size:.9375rem!important;font-weight:600;
+}
+#content[data-view="a"] .activity-ledger .ah-done {
+  padding:.25rem .5rem;border:1px solid #909ba4;border-radius:.3rem;color:#17212a;
+  background:#fff;font-size:.9375rem;line-height:1.45;cursor:pointer;
+}
+#content[data-view="a"] .activity-ledger .ah-done:hover {background:#e5ebef}
+#content[data-view="a"] .activity-ledger .rs-row-toggle {color:#253e50;font-size:.9375rem;min-height:2.5rem}
+#content[data-view="a"] :is(.activity-filters,.activity-ledger,.ah-more) :focus-visible {
+  outline:3px solid #155a86;outline-offset:2px;
+}
+#content[data-view="a"] .activity-ledger .ah-empty {padding:1.5rem;color:#303943;background:#fff}
+#content[data-view="a"] .ah-more {margin:1rem 0;text-align:center}
+@container rs-records (max-width:50rem) {
+  #content[data-view="a"] .activity-ledger tr.row {
+    display:grid;grid-template-columns:minmax(0,1fr);gap:.4rem;padding:1rem;background:#fff;border-color:#cbd1d7;
+  }
+  #content[data-view="a"] .activity-ledger tr.row:nth-child(even) {background:#f8f9fa}
+  #content[data-view="a"] .activity-ledger tr.row td {
+    background:transparent!important;padding:0;min-width:0;border:0;
+  }
+  #content[data-view="a"] .activity-ledger td[data-label]::before {color:#414c56;font-size:.875rem}
+  #content[data-view="a"] .activity-ledger .ah-when {
+    display:flex;align-items:baseline;flex-wrap:wrap;gap:.3rem .75rem;order:-2;
+  }
+  #content[data-view="a"] .activity-ledger .ah-who {margin:0}
+  #content[data-view="a"] .activity-ledger :is(.ah-when,.ah-body)::before {display:none}
+  #content[data-view="a"] .activity-ledger .ah-next {margin-top:.25rem}
+  #content[data-view="a"] .activity-ledger .ah-next-empty {display:none}
+}
+</style>
+<style id="case-history-legibility">
+#act-modal #act-box,#act-modal #act-box-head,#act-modal #act-box-body {background:#fff;color:#16191b}
+#act-modal #act-box-title,#act-modal #act-box-body {min-width:0;overflow-wrap:anywhere}
+#act-box-body .case-entry-form,#act-box-body .case-next-summary {background:#fff!important;color:#16191b!important;border:1px solid #b9bfc1!important;border-radius:8px}
+#act-box-body .case-entry-form {padding:clamp(12px,3vw,18px)}
+#act-box-body .case-entry-form .flabel {display:block;font-size:.9375rem;color:#292d30;font-weight:600;line-height:1.5}
+#act-box-body .case-form-heading,#act-box-body .case-next-summary {display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+#act-box-body .case-form-heading {font-size:1.0625rem;font-weight:700;margin:0 0 14px;color:#15181b}
+#act-box-body .case-sync-label {margin-inline-start:auto;color:#42484c;font-size:.875rem;font-weight:500}
+#act-box-body .case-next-summary {padding:12px 14px;margin:0 0 14px}
+#act-box-body .case-history h3,#act-box-body .case-status-history h3 {display:flex;align-items:center;gap:.6rem;color:#101417;font-size:1.125rem;font-weight:700;margin:0 0 .65rem;line-height:1.5}
+#act-box-body .case-history-count,#act-box-body .case-entry-action,#act-box-body .case-entry-tag {display:inline-flex;align-items:center;gap:.35rem;background:#f1f3f4;color:#15191b;border:1px solid #c6cbcd;border-radius:.4rem;padding:.15rem .55rem;max-width:100%;overflow-wrap:anywhere;font-size:.875rem;font-weight:600}
+#act-modal #act-box-body .case-entry {display:block;background:#fff!important;color:#15181b!important;border:1px solid #b8bec1!important;margin:0 0 .75rem;padding:clamp(.85rem,3vw,1.15rem);border-radius:8px;min-width:0}
+#act-box-body .case-entry-meta,#act-box-body .case-entry-tags,#act-box-body .case-entry-tools,#act-box-body .case-entry-next {display:flex;align-items:center;flex-wrap:wrap;gap:.4rem .75rem}
+#act-box-body .case-entry-meta {color:#353a3e;font-size:.9375rem;line-height:1.55}
+#act-box-body .case-entry-meta time,#act-box-body .case-entry-next time {font-variant-numeric:tabular-nums;font-weight:600;color:#1c2124}
+#act-box-body .case-entry-note {white-space:pre-wrap;overflow-wrap:anywhere;word-break:normal;color:#101417!important;font-size:1.0625rem;line-height:1.8;margin:.6rem 0;max-width:100%}
+#act-box-body .case-entry-tags {margin:0 0 .5rem}
+#act-box-body .case-entry-next {padding:.55rem 0;color:#252b2e;font-size:.9375rem}
+#act-modal #act-box-body :is(.case-entry-next,.case-next-summary) span[style] {color:#343a3e!important;font-size:.9375rem!important;font-weight:650}
+#act-modal #act-box-body :is(.rem-over,.rem-soon):is(.case-entry,.case-next-summary) {border-inline-start:4px solid #68727a!important}
+#act-box-body .case-entry-tools {justify-content:flex-end}
+#act-modal #act-box-body :is(.case-entry,.case-status-history) button {background:#fff!important;border:1px solid #a5adb1!important;color:#24292d!important;font-size:.9375rem!important;min-height:2.5rem;line-height:1.4;padding:.4rem .7rem;border-radius:6px}
+#act-modal #act-box-body :is(.case-entry,.case-status-history) button:hover {background:#eef1f2!important;border-color:#5d686e!important}
+#act-box-body .case-history-empty {color:#373d40;background:#fff;font-size:1rem;padding:.75rem 0;line-height:1.6}
+#act-box-body .case-status-history {margin-bottom:1rem}
+#act-box-body .case-status-history h3 {font-size:1rem}
+#act-box-body .case-status-history ul {list-style:none;margin:0;padding:0}
+#act-box-body .case-status-history li {background:#fff;color:#202427;display:flex;align-items:center;gap:.45rem .7rem;flex-wrap:wrap;line-height:1.5;border-bottom:1px solid #ccd1d3;font-size:.9375rem;padding:.45rem 0}
+#act-box-body .case-status-history button {margin-inline-start:auto}
+#act-modal #act-box-body .act-edit-body {display:grid;gap:.75rem;margin-top:1rem;background:#f6f7f8!important;color:#15191c!important;border:1px solid #b8bfc2!important;border-radius:6px;padding:clamp(.65rem,2vw,1rem)}
+#act-box-body .case-edit-dates {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.65rem}
+#act-box-body .act-edit-body label {display:grid;gap:.3rem;font-size:.9375rem;font-weight:600;color:#202528}
+#act-modal #act-box-body :is(.case-entry-form,.act-edit-body) :is(input,select,textarea) {background:#fff!important;color:#141719!important;border-color:#8e979c!important;font-weight:400;max-width:100%;min-width:0}
+#act-modal #act-box-body :is(.case-entry-form,.act-edit-body) textarea {min-height:6rem;line-height:1.6}
+#act-modal #act-box-body :is(.case-entry-form,.act-edit-body) ::placeholder {color:#51595d;opacity:1}
+@media(max-width:600px) {
+  #act-modal #act-box-body {padding:12px}
+  #act-modal #act-box-head {padding:10px 12px;gap:4px}
+  #act-box-body .case-edit-dates,#act-box-body .case-entry-form .fgrid3 {grid-template-columns:minmax(0,1fr)}
+  #act-box-body .case-entry-form .fgrid3>div {min-width:0}
+  #act-box-body .case-sync-label {margin-inline-start:0}
+  #act-box-body .case-entry-note {margin:.6rem 0}
+  #act-box-body .case-entry-tools {gap:.4rem}
+  #act-modal #act-box-body :is(.case-entry,.case-status-history) button {min-height:2.75rem}
+}
+</style>
+<style id="crm-white-canvas">
+/* Paint the workspace itself, including the areas around the dashboard cards. */
+:root { color-scheme: only light; }
+html, body, #wrap, #content.content, #hdr, .ux-sidebar {
+  background-color: #fff;
+}
+.ux-sidebar { color: var(--ux-ink); }
+:is(input, textarea, select, option, optgroup) { color-scheme: only light; }
+#monthly-sales-goal:not([hidden]){display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;max-width:1500px;margin:0 auto 1rem;color:var(--text);font-size:.9rem}
+#monthly-sales-goal label{font-weight:650}
+#monthly-sales-goal input{width:8rem;font:inherit;padding:.4rem .55rem;border:1px solid var(--border);border-radius:6px;background:#fff;color:inherit}
+@media print{#monthly-sales-goal{display:none!important}}
 </style>
 </head>
 <body>
@@ -1254,7 +1735,14 @@ body .weekly-dialog label,.qt-edit label,.qt-note,.weekly-note{color:var(--sub)}
   <button id="gcal-btn" type="button" onclick="gcalMenu()" title="Googleカレンダー連携" aria-label="Googleカレンダー連携" style="display:none"><svg class="ux-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M7 3v4m10-4v4M3 10h18m-13 5 2 2 5-5"/></svg><span id="gcal-label">カレンダー連携</span></button>
   <button id="user-menu-btn" type="button" onclick="doLogout()" title="ログアウト" aria-label="ログアウト"><span id="user-email"></span><svg class="ux-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 4H5v16h5m-1-8h12m-4-4 4 4-4 4"/></svg></button>
 </div>
-<main id="wrap"><div class="content" id="content"></div></main>
+<main id="wrap">
+  <form id="monthly-sales-goal" hidden onsubmit="event.preventDefault();saveMonthlySalesGoal(this.elements.goal)">
+    <label for="sales-goal-input">月次売上目標</label>
+    <input id="sales-goal-input" name="goal" type="number" min="0" step="0.0001" inputmode="decimal" placeholder="目標(万円)" oninput="this.dataset.edited='1'" onchange="saveMonthlySalesGoal(this)">
+    <span>万円</span><button class="btn btn-sm" type="submit">保存</button>
+  </form>
+  <div class="content" id="content"></div>
+</main>
 <div id="toast" class="toast"></div>
 
 <!-- NEW CITY MODAL -->
@@ -1414,11 +1902,11 @@ body .weekly-dialog label,.qt-edit label,.qt-note,.weekly-note{color:var(--sub)}
 </div>
 
 <!-- BREAKDOWN MODAL -->
-<div id="bd-modal" style="display:none;position:fixed;inset:0;background:rgba(17,24,39,.6);backdrop-filter:blur(4px);z-index:650;align-items:center;justify-content:center;padding:12px" onclick="if(event.target===this)closeBd()">
+<div id="bd-modal" role="dialog" aria-modal="true" aria-labelledby="bd-title" style="display:none;position:fixed;inset:0;background:rgba(17,24,39,.6);backdrop-filter:blur(4px);z-index:650;align-items:center;justify-content:center;padding:12px" onclick="if(event.target===this)closeBd()">
   <div style="background:#fff;border-radius:var(--radius-xl);width:100%;max-width:560px;max-height:85vh;overflow-y:auto;box-shadow:var(--shadow-lg)">
     <div style="padding:14px 18px;border-bottom:1px solid var(--border-light);display:flex;align-items:center;gap:10px;position:sticky;top:0;background:#fff;z-index:1">
       <div id="bd-title" style="flex:1;font-size:15px;font-weight:700"></div>
-      <button onclick="closeBd()" style="border:none;background:none;cursor:pointer;font-size:18px;color:var(--sub);padding:2px">✕</button>
+      <button type="button" aria-label="内訳を閉じる" onclick="closeBd()" style="border:none;background:none;cursor:pointer;font-size:18px;color:var(--sub);padding:2px">✕</button>
     </div>
     <div id="bd-body" style="padding:16px 18px"></div>
   </div>
@@ -1457,8 +1945,10 @@ let userBankCases=[];
 function getAllBankCases(){return[...BANKP,...userBankCases].filter(x=>!deletedIds.has(x.id));}
 let userPPACases=[];
 function getAllPPACases(){
-  const tagged=[...getAllCases(),...getAllBankCases()].filter(p=>(p.tags||[]).includes("PPA")&&!userPPACases.some(x=>x.id===p.id));
-  return[...userPPACases.filter(x=>!deletedIds.has(x.id)),...tagged];
+  const originals=[...getAllCases(),...getAllBankCases()];
+  const originalIds=new Set(originals.map(p=>p.id));
+  return [...userPPACases.filter(p=>!deletedIds.has(p.id)&&!originalIds.has(p.id)),
+    ...originals.filter(p=>(p.tags||[]).includes("PPA"))];
 }
 let ppaQ="",ppaSt="すべて",ppaAssignee="すべて";
 let newPPAForm={name:"",customer:"",assignee:"",status:"初期商談",contractYears:15,capacityKw:0,annualRevenue:0,irr:0,sites:1,unitPrice:0,investAmount:0,note:"",tags:[]};
@@ -1604,7 +2094,11 @@ function toastUndo(msg, undoFn){
   window._toastT=setTimeout(()=>{t.classList.remove("show");_undoData=null;},6000);
 }
 async function doUndo(){
-  if(_undoData){const fn=_undoData;_undoData=null;document.getElementById("toast").classList.remove("show");await fn();}
+  if(!_undoData)return;
+  const undo=_undoData;
+  _undoData=null;
+  document.getElementById("toast").classList.remove("show");
+  if(await undo()===false&&!_undoData)toastUndo("復元できませんでした。もう一度試してください",undo);
 }
 function actCount(k){return(acts[k]||[]).length;}
 function daysDiff(s){if(!s)return null;const d=new Date(s),n=new Date();n.setHours(0,0,0,0);return Math.floor((d-n)/86400000);}
@@ -1707,6 +2201,7 @@ function saveConfig(){
   initFirebase(cfg);
 }
 function skipSetup(){
+  stopMomentumListeners();
   localMode=true;
   localStorage.setItem("crm_local_mode","1");
   loadLocal();
@@ -1754,6 +2249,7 @@ function startListeners(){
   crmSourceReads.clear();
   startWeeklyListeners();
   startQuoteListeners();
+  startMomentumListeners();
   db.ref("crm/attachments").on("value",snap=>{
     attachments=snap.val()||{};
     render();
@@ -1771,7 +2267,7 @@ function startListeners(){
   });
   db.ref("crm/settings").on("value",snap=>{
     const s=snap.val()||{};
-    if(s.salesGoal!==undefined)salesGoal=s.salesGoal;
+    salesGoal=s.salesGoal??0;
     if(s.annualGoalOrder!==undefined)annualGoalOrder=s.annualGoalOrder;
     if(s.annualGoalPPA!==undefined)annualGoalPPA=s.annualGoalPPA;
     if(s.mitsumoriGoal!==undefined)mitsumoriGoal=s.mitsumoriGoal;
@@ -1830,29 +2326,47 @@ function startListeners(){
 function loadLocal(){try{const s=localStorage.getItem("crm_acts_v3");if(s)acts=Object.fromEntries(Object.entries(JSON.parse(s)).map(([key,value])=>[key,crmActivityList(value)]));}catch(e){acts={};}}
 
 
-async function setDb(path, val){
+async function setDb(path, val, failureMessage="⚠ 保存エラー。再試行してください"){
   if(db){
     try{ await db.ref(path).set(val); return true; }
-    catch(e){ console.error("setDb error:",path,e); toast("⚠ 保存エラー。再試行してください"); return false; }
+    catch(e){ console.error("setDb error:",path,e); toast(failureMessage); return false; }
   } else { toast("この操作にはデータベースへの接続が必要です");return false; }
 }
 
-function editMitsumoriGoal(){
+async function editMitsumoriGoal(){
   const cur=mitsumoriGoal||20;
   const v=prompt("見積件数の月次目標を入力してください（件）",cur);
   if(v===null)return;
   const n=parseInt(v,10);
   if(isNaN(n)||n<1){toast("1以上の数字を入力してください");return;}
+  if(!await setDb("crm/settings/mitsumoriGoal",n))return;
   mitsumoriGoal=n;
-  saveSettings();
   toast("✓ 見積目標を "+n+"件 に変更しました");
   render();
 }
-async function saveSettings(){
-  await setDb("crm/settings",{salesGoal,annualGoalOrder,annualGoalPPA,mitsumoriGoal});
+async function saveAnnualOrderGoal(input){
+  if(!input.reportValidity())return;
+  const value=Number(input.value||0)*1e8;
+  if(await setDb("crm/settings/annualGoalOrder",value))annualGoalOrder=value;
+  render();
+}
+async function saveMonthlySalesGoal(input){
+  if(input.disabled||!input.dataset.edited||!input.reportValidity())return;
+  const amount=Math.round(Number(input.value)*10000);
+  if(!Number.isSafeInteger(amount)||amount<0){toast("売上目標の金額を確認してください");return;}
+  input.disabled=true;
+  try{
+    if(!await setDb("crm/settings/salesGoal",amount))return;
+    salesGoal=amount;
+    delete input.dataset.edited;
+    toast("売上目標を保存しました");
+  }finally{
+    input.disabled=false;
+    render();
+  }
 }
 // ── Unified case save (atomic) ──
-async function saveCase(p){
+async function saveCase(p, previousStatus, statusOnly=false){
   if(!p||!p.id)return false;
   if(!db){toast("案件の変更にはオンライン接続が必要です");return false;}
   const id=p.id;
@@ -1862,9 +2376,11 @@ async function saveCase(p){
   const updates={};
   if(p.isUser){
     const path=isCHcase?"crm/user_cities/":isPPAcase?"crm/user_ppa_cases/":isBankCase?"crm/user_bank_cases/":"crm/user_cases/";
-    updates[path+id]={...p};
+    if(statusOnly)updates[path+id+"/status"]=p.status;
+    else updates[path+id]={...p};
   }
-  if(!isCHcase){
+  if(statusOnly){updates["crm/case_extra/"+id+"/status"]=p.status;}
+  else if(!isCHcase){
     const extra={...caseExtra[id]};
     ["status","tags","heat","orderAmount","estimate","closeDate","investAmount","annualRevenue","contractYears","capacityKw","unitPrice","sites","irr","links","customer","assignee","note","name"]
       .forEach(f=>{if(p[f]!==undefined)extra[f]=p[f];});
@@ -1876,8 +2392,18 @@ async function saveCase(p){
     }
     updates["crm/city_extra/"+id]=extra;
   }
+  const statusChanged=!isCHcase && typeof previousStatus==="string" && previousStatus !== p.status;
+  if(statusChanged && momentumStatusWrites.has(id)){
+    toast("この案件のステータスを保存中です。");return false;
+  }
+  if(statusChanged){
+    const ts=Date.now();
+    const key=db.ref("crm/status_history/"+id).push().key;
+    updates["crm/status_history/"+id+"/"+key]={from:previousStatus,to:p.status,date:weeklyToday(new Date(ts)),ts};
+    momentumStatusWrites.add(id);
+  }
   if(db){ try{ await db.ref().update(updates); return true; }
-    catch(e){ console.error("saveCase error:",e); toast("⚠ 保存エラー: "+e.message); return false; } }
+    catch(e){ console.error("saveCase error:",e); toast((statusChanged?"案件とステータス履歴を保存できませんでした。":"⚠ 保存エラー: ")+e.message); return false; } finally{if(statusChanged)momentumStatusWrites.delete(id);} }
   return true;
 }
 
@@ -2046,9 +2572,12 @@ async function delAct(key,id){
 }
 async function updateCaseStatus(id,st){
   const p=[...getAllCases(),...getAllBankCases()].find(x=>x.id===id);if(!p)return;
-  const prev=p.status;p.status=st;
-  await saveCase(p);
-  if(prev!==st)await setDb("crm/status_history/"+id+"/"+Date.now().toString(36),{from:prev,to:st,date:today(),ts:Date.now()});
+  if(st!==p.status){
+    const prior=p.status;
+    const ok=await saveCase({...p,status:st},prior,true);
+    if(!ok){render();return;}
+    if(p.status===prior)p.status=st;
+  }
   toast("ステータス:「"+st+"」");render();
 }
 async function addCaseTag(id,t){
@@ -2095,92 +2624,97 @@ function gsSearch(q){
 // ═══════════════════ ACTIVITY PANEL ═══════════════════
 function actPanel(key){
   const list=acts[key]||[];
-  const sk=key.replace(/'/g,"\\'");
   const nextRem=(list.filter(a=>a.nextDate)[0])||null;
   return`
   <div class="divider"></div>
-  ${nextRem?`<div class="${remClass(nextRem.nextDate)}" style="padding:10px 14px;border-radius:var(--radius);margin-bottom:12px;font-size:12px;display:flex;align-items:center;gap:8px">
-    <i class="ti ti-bell" style="font-size:14px"></i>
-    <span>次回アクション: <b>${nextRem.nextDate}</b> ${remLabel(nextRem.nextDate)}</span>
+  ${nextRem?`<div class="case-next-summary ${remClass(nextRem.nextDate)}">
+    <i class="ti ti-bell" aria-hidden="true"></i>
+    <span>次回アクション　<b>${crmEsc(nextRem.nextDate)}</b> ${remLabel(nextRem.nextDate)}</span>
   </div>`:""}
 
-  <div class="form-area" style="margin-bottom:14px">
-    <div style="font-size:12px;font-weight:600;color:var(--sub);margin-bottom:12px;display:flex;align-items:center;gap:6px">
-      <i class="ti ti-plus" style="color:var(--blue);font-size:15px"></i>活動を記録する
-      <span style="margin-left:auto;font-size:10px;color:var(--teal);font-weight:600">${db?"☁ チームに即時同期":"💾 ローカル保存"}</span>
+  <div class="form-area case-entry-form">
+    <div class="case-form-heading"><i class="ti ti-plus" aria-hidden="true"></i>活動を記録する
+      <span class="case-sync-label">${db?"チームに即時同期":"ローカル保存"}</span>
     </div>
     <div class="fgrid3">
       <div>
-        <div class="flabel">日付</div>
+        <label class="flabel" for="ap-date">日付</label>
         <input id="ap-date" type="date" value="${today()}">
       </div>
       <div>
-        <div class="flabel">アクション種別</div>
+        <label class="flabel" for="ap-action">アクション種別</label>
         <select id="ap-action" onchange="const w=document.getElementById('ap-count-wrap');if(w)w.style.display=this.value==='見積提出'?'block':'none'">
           ${ATYPES.map(t=>`<option>${t}</option>`).join("")}
         </select>
       </div>
       <div>
-        <div class="flabel">次回アクション日</div>
+        <label class="flabel" for="ap-nextdate">次回アクション日</label>
         <input id="ap-nextdate" type="date">
       </div>
     </div>
     <div style="margin-bottom:10px">
-      <div class="flabel">活動内容 <span style="color:var(--red)">*</span></div>
-      <textarea id="ap-detail" placeholder="面談・提案・合意事項などを入力してください…" style="min-height:80px;line-height:1.6"></textarea>
+      <label class="flabel" for="ap-detail">活動内容 <span style="color:var(--red)">*</span></label>
+      <textarea id="ap-detail" aria-required="true" placeholder="面談・提案・合意事項などを入力してください…" style="min-height:80px;line-height:1.6"></textarea>
     </div>
     <div class="fgrid3" style="margin-bottom:10px">
       <div>
-        <div class="flabel">担当者</div>
+        <label class="flabel" for="ap-assignee">担当者</label>
         <input id="ap-assignee" placeholder="例：田中、平山">
       </div>
       <div>
-        <div class="flabel">タグ（Enterで追加）</div>
+        <label class="flabel" for="ap-tag">タグ（Enterで追加）</label>
         <input id="ap-tag" placeholder="例：営農型" onkeydown="if(event.key==='Enter'){const v=this.value.trim();if(v){addTagDOM(v);this.value=''}}">
       </div>
       <div id="ap-count-wrap" style="display:none">
-        <div class="flabel" style="color:var(--amber)">見積件数 <span style="font-weight:400">（この活動で何件？）</span></div>
+        <label class="flabel" for="ap-count">見積件数 <span style="font-weight:400">（この活動で何件？）</span></label>
         <input id="ap-count" type="number" min="1" value="1" placeholder="件数">
       </div>
     </div>
 
     <div id="ap-tags" style="margin-bottom:10px;min-height:4px"></div>
-    <button class="btn btn-p" style="width:100%;padding:11px;font-size:13px;border-radius:var(--radius)" id="ap-save" onclick="addActDOM('${sk}')">
+    <button class="btn btn-p" style="width:100%;padding:11px;font-size:13px;border-radius:var(--radius)" id="ap-save" onclick="addActDOM(${crmArg(key)})">
       <i class="ti ti-device-floppy" style="font-size:14px;vertical-align:-2px;margin-right:5px"></i>保存する
     </button>
   </div>
 
-  <div style="font-size:12px;font-weight:600;margin-bottom:12px;display:flex;align-items:center;gap:6px">
-    <i class="ti ti-history" style="font-size:15px;color:var(--blue)"></i>活動履歴
-    ${list.length?`<span class="badge bb">${list.length}件</span>`:""}
-  </div>
-  ${list.length===0
-    ?`<div style="padding:20px;text-align:center;color:var(--sub2);font-size:13px">まだ活動履歴がありません</div>`
-    :list.map(a=>`<div class="act-card ${remClass(a.nextDate)}">
-      <div class="act-head">
-        <div class="act-ico"><i class="ti ${AICON[a.action]||"ti-notes"}"></i></div>
-        <span class="badge bgy">${a.action}</span>
-        ${a.action==='見積提出'&&(a.count||1)>1?`<span class="badge ba" style="font-size:10px">${a.count}件</span>`:''}
-        <span style="font-size:12px;font-weight:600">${a.date}</span>
-        ${a.assignee?`<span style="font-size:11px;color:var(--sub)"><i class="ti ti-user" style="font-size:11px;vertical-align:-1px;margin-right:2px"></i>${a.assignee}</span>`:""}
-        ${a.nextDate?`<span style="font-size:11px;display:flex;align-items:center;gap:5px">📅 ${a.nextDate} ${remLabel(a.nextDate)}<button onclick="clearReminder('${sk}','${a.id}')" style="padding:2px 8px;background:var(--green);color:#fff;border:none;border-radius:5px;font-size:10px;font-weight:600;cursor:pointer;white-space:nowrap">✓ 完了</button></span>`:""}
-        ${a.action==="見積提出"?`<button type="button" class="btn btn-sm" onclick="openQuoteEditor(${crmArg(key)},${crmArg(a.id)})">見積追跡</button>`:""}
-        <button class="btn btn-sm btn-d" style="margin-left:auto" onclick="delAct('${sk}','${a.id}')">削除</button>
-        <button class="btn btn-sm" style="padding:3px 8px;font-size:11px" onclick="editActInline('${sk}','${a.id}',this)">編集</button>
-      </div>
-      <div style="font-size:13px;line-height:1.6;margin-left:36px;margin-top:2px">${crmEsc(a.detail).replace(/\n/g,"<br>")}</div>
-      ${(a.tags||[]).length?`<div style="margin-left:36px;margin-top:6px">${(a.tags||[]).map(t=>`<span class="tag">${t}</span>`).join("")}</div>`:""}
-    </div>`).join("")}`;
+  <section class="case-history" aria-labelledby="case-history-heading">
+    <h3 id="case-history-heading"><i class="ti ti-history" aria-hidden="true"></i>活動履歴
+      ${list.length ? `<span class="case-history-count">${list.length}件</span>` : ""}
+    </h3>
+    ${list.length ? list.map(a => `
+      <article class="act-card case-entry ${remClass(a.nextDate)}">
+        <header class="case-entry-meta">
+          <span class="case-entry-action"><i class="ti ${AICON[a.action] || "ti-notes"}" aria-hidden="true"></i>${crmEsc(a.action || "活動")}</span>
+          ${a.action === "見積提出" && (a.count || 1) > 1 ? `<span class="case-entry-tag">${crmEsc(a.count)}件</span>` : ""}
+          <time datetime="${crmEsc(a.date)}">${crmEsc(a.date || "日付未登録")}</time>
+          ${a.assignee ? `<span class="case-entry-owner">担当　${crmEsc(a.assignee)}</span>` : ""}
+        </header>
+        <div class="case-entry-note">${crmEsc(a.detail)}</div>
+        ${(a.tags || []).length ? `<div class="case-entry-tags">${a.tags.map(t => `<span class="case-entry-tag">${crmEsc(t)}</span>`).join("")}</div>` : ""}
+        ${a.nextDate ? `<div class="case-entry-next">
+          <span>次回アクション　<time datetime="${crmEsc(a.nextDate)}">${crmEsc(a.nextDate)}</time></span>
+          ${remLabel(a.nextDate)}
+          <button type="button" class="btn btn-sm" onclick="clearReminder(${crmArg(key)},${crmArg(a.id)})">完了</button>
+        </div>` : ""}
+        <div class="case-entry-tools">
+          ${a.action === "見積提出" ? `<button type="button" class="btn btn-sm" onclick="openQuoteEditor(${crmArg(key)},${crmArg(a.id)})">見積追跡</button>` : ""}
+          <button type="button" class="btn btn-sm" onclick="editActInline(${crmArg(key)},${crmArg(a.id)},this)">編集</button>
+          <button type="button" class="btn btn-sm btn-d" onclick="delAct(${crmArg(key)},${crmArg(a.id)})">削除</button>
+        </div>
+      </article>`).join("") : `<p class="case-history-empty">まだ活動履歴がありません</p>`}
+  </section>`;
 }
 
-
-function buildHistHtml(id, statusHist){
-  if(!statusHist.length)return"";
-  const rows=statusHist.map(h=>{
-    const del=h._key?'<button onclick="deleteStatusHistory(\''+id+'\',\''+h._key+'\')" style="margin-left:auto;border:none;background:none;cursor:pointer;color:#ccc;font-size:13px;padding:2px" onmouseover="this.style.color=\'#dc2626\'" onmouseout="this.style.color=\'#ccc\'">❌</button>':'';
-    return '<div style="display:flex;align-items:center;gap:8px;font-size:12px;padding:4px 0;border-bottom:0.5px solid var(--border-light)"><span style="color:var(--sub2);white-space:nowrap;min-width:78px">'+(h.date||'')+'</span><span class="badge bgy">'+(h.from||'?')+'</span><i class="ti ti-arrow-right" style="font-size:12px;color:var(--sub2)"></i><span class="badge '+(SC[h.to]||'bgy')+'">'+(h.to||'')+'</span>'+del+'</div>';
-  }).join("");
-  return '<div style="margin-bottom:12px"><div style="font-size:11px;font-weight:700;color:var(--sub);text-transform:uppercase;letter-spacing:.3px;margin-bottom:6px">ステータス変更履歴</div>'+rows+'</div>';
+function buildHistHtml(id, statusHist) {
+  if (!statusHist.length) return "";
+  const rows = statusHist.map(h => `
+    <li>
+      <time datetime="${crmEsc(h.date)}">${crmEsc(h.date)}</time>
+      <span>${crmEsc(h.from || "未設定")}</span><span aria-label="から">→</span><strong>${crmEsc(h.to || "未設定")}</strong>
+      ${h._key ? `<button type="button" class="btn btn-sm" aria-label="このステータス変更履歴を削除" onclick="deleteStatusHistory(${crmArg(id)},${crmArg(h._key)})">削除</button>` : ""}
+    </li>`).join("");
+  return `<section class="case-status-history" aria-label="ステータス変更履歴">
+    <h3>ステータス変更履歴</h3><ul>${rows}</ul></section>`;
 }
 function makeFlowHtml(flowDef, statusList, updateFn){
   const firstKey=flowDef[0].key;
@@ -2216,31 +2750,39 @@ let OPEN_MODAL_SRC=null, OPEN_MODAL_ID=null;
 
 async function updateCorpStatus(id,st){
   const p=getAllCases().find(x=>x.id===id);if(!p)return;
-  const prev=p.status;p.status=st;
-  await saveCase(p);
-  if(prev!==st)await setDb("crm/status_history/"+id+"/"+Date.now().toString(36),{from:prev,to:st,date:today(),ts:Date.now()});
+  if(st!==p.status){
+    const prior=p.status;
+    const ok=await saveCase({...p,status:st},prior,true);
+    if(!ok){render();return;}
+    if(p.status===prior)p.status=st;
+  }
   toast("ステータス:「"+st+"」");openActModal(id);render();
 }
 async function updateBankStatus(id,st){
   const p=getAllBankCases().find(x=>x.id===id);if(!p)return;
-  const prev=p.status;p.status=st;
-  await saveCase(p);
-  if(prev!==st)await setDb("crm/status_history/"+id+"/"+Date.now().toString(36),{from:prev,to:st,date:today(),ts:Date.now()});
+  if(st!==p.status){
+    const prior=p.status;
+    const ok=await saveCase({...p,status:st},prior,true);
+    if(!ok){render();return;}
+    if(p.status===prior)p.status=st;
+  }
   toast("ステータス:「"+st+"」");openActModal(id);render();
 }
 async function updatePPAStatus(id,st){
   const p=getAllPPACases().find(x=>x.id===id);if(!p)return;
-  const prev=p.status;p.status=st;
-  await saveCase(p);
-  if(prev!==st)await setDb("crm/status_history/"+id+"/"+Date.now().toString(36),{from:prev,to:st,date:today(),ts:Date.now()});
+  if(st!==p.status){
+    const prior=p.status;
+    const ok=await saveCase({...p,status:st},prior,true);
+    if(!ok){render();return;}
+    if(p.status===prior)p.status=st;
+  }
   toast("ステータス:「"+st+"」");openActModal(id);render();
 }
-async function deleteStatusHistory(caseId, histKey){
-  if(!db)return;
-  await db.ref("crm/status_history/"+caseId+"/"+histKey).remove().catch(()=>{});
-  toast("履歴を削除しました");openActModal(caseId);
+async function deleteStatusHistory(caseId,histKey){
+  if(!await setDb("crm/status_history/"+caseId+"/"+histKey,null,"履歴を削除できませんでした。再試行してください"))return;
+  toast("履歴を削除しました");
+  if(OPEN_MODAL_ID===caseId)openActModal(caseId);
 }
-
 async function openActModal(id){
   try{
   const src=[...getAllCases(),...getAllBankCases(),...getAllPPACases(),...getAllCities()].find(x=>x.id===id);
@@ -2319,10 +2861,7 @@ async function openActModal(id){
     }
   }
   // Status history HTML
-  const histHtml=statusHist.length?`<div style="margin-bottom:12px">
-    <div style="font-size:11px;font-weight:700;color:var(--sub);text-transform:uppercase;letter-spacing:.3px;margin-bottom:6px">ステータス変更履歴</div>
-    ${statusHist.map(h=>'<div style="display:flex;align-items:center;gap:8px;font-size:12px;padding:4px 0;border-bottom:0.5px solid var(--border-light)"><span style="color:var(--sub2);white-space:nowrap;min-width:78px">'+(h.date||'')+'</span><span class="badge bgy">'+(h.from||'?')+'</span><i class="ti ti-arrow-right" style="font-size:12px;color:var(--sub2)"></i><span class="badge '+(SC[h.to]||'bgy')+'">'+(h.to||'')+'</span>'+(h._key?'<button onclick="deleteStatusHistory(\''+id+'\',\''+h._key+'\')" style="margin-left:auto;border:none;background:none;cursor:pointer;color:#ccc;font-size:13px;padding:2px" onmouseover="this.style.color=\'#dc2626\'" onmouseout="this.style.color=\'#ccc\'">❌</button>':'')+'</div>').join("")}
-  </div>`:"";
+  const histHtml=buildHistHtml(id,statusHist);
     // Linked cases HTML
   const allForLink=[...getAllCases(),...getAllBankCases()].filter(p=>p.id!==id);
   const linkedHtml=`<div style="margin-bottom:12px">
@@ -2416,7 +2955,7 @@ async function saveEditBasic(id, isCH, isBank){
     }
     src.closeDate=gv("edit-closedate",src.closeDate||"");
   }
-  const ok=await saveCase(src);
+  const ok=await saveCase(src,isCH?undefined:current.status);
   if(ok){Object.assign(current,src);toast("✓ 保存しました");openActModal(id);render();}
   }catch(e){console.error("saveEditBasic error:",e);toast("保存エラー: "+e.message);}
 }
@@ -2433,12 +2972,7 @@ async function savePPAField(id, key, rawVal){
 }
 // ═══ 売上 CRUD ═══
 async function deleteSales(id){
-  if(!confirm("この売上記録を削除しますか？"))return;
-  const src=getAllSales().find(x=>x.id===id);
-  const snapshot=src?JSON.parse(JSON.stringify(src)):null;
-  await setDb("crm/user_sales/"+id, null);
-  toastUndo("削除しました",async()=>{await setDb("crm/user_sales/"+id,snapshot);toast("✓ 元に戻しました");render();});
-  render();
+  if(confirm("この売上記録を削除しますか？"))await deleteRecordWithUndo("crm/user_sales/"+id);
 }
 // 締め期間（20日締め、見積と共通）
 function getSalesPeriod(offset){
@@ -2485,10 +3019,11 @@ async function addAttachment(caseId){
   };
   input.click();
 }
-async function deleteAttachment(caseId, fileId){
+async function deleteAttachment(caseId,fileId){
   if(!confirm("この添付ファイルを削除しますか？"))return;
-  await setDb("crm/attachments/"+caseId+"/"+fileId, null);
-  toast("削除しました");openActModal(caseId);
+  if(!await setDb("crm/attachments/"+caseId+"/"+fileId,null,"添付ファイルを削除できませんでした。再試行してください"))return;
+  toast("削除しました");
+  if(OPEN_MODAL_ID===caseId)openActModal(caseId);
 }
 function downloadAttachment(caseId, fileId){
   const f=(attachments[caseId]||{})[fileId];
@@ -2586,18 +3121,9 @@ async function saveNewCity(){
 }
 async function deleteCity(id){
   if(!confirm("この自治体を削除しますか？"))return;
-  const src=[...CH,...userCities].find(x=>x.id===id);
-  const snapshot=src?JSON.parse(JSON.stringify(src)):null;
-  if(src&&src.isUser){
-    await setDb("crm/user_cities/"+id, null);
-    closeActModal();
-    toastUndo("削除しました",async()=>{await setDb("crm/user_cities/"+id,snapshot);toast("✓ 元に戻しました");render();});
-  } else {
-    await setDb("crm/deleted_ids/"+id, true);
-    closeActModal();
-    toastUndo("削除しました",async()=>{await setDb("crm/deleted_ids/"+id,null);toast("✓ 元に戻しました");render();});
-  }
-  render();
+  if(userCities.some(c=>c.id===id))await deleteRecordWithUndo("crm/user_cities/"+id,{modalId:id});
+  else if(CH.some(c=>c.id===id))await deleteRecordWithUndo("crm/deleted_ids/"+id,{marker:true,modalId:id});
+  else toast("自治体が見つかりません");
 }
 function openNewCityModal(){
   document.getElementById('new-city-modal').style.display='flex';
@@ -2625,31 +3151,78 @@ async function saveNewCase(){
   document.body.style.overflow='';
   toast("✓ 案件を追加しました");render();
 }
-async function deleteCase(id){
-  if(!confirm("この案件を削除しますか？"))return;
-  const src=[...GXP,...CORP,...BANKP,...userCases,...userBankCases].find(x=>x.id===id);
-  const snapshot=src?JSON.parse(JSON.stringify(src)):null;
-  const snapActs=acts[id]?JSON.parse(JSON.stringify(acts[id])):null;
-  const snapExtra=caseExtra[id]?JSON.parse(JSON.stringify(caseExtra[id])):null;
-  if(src&&src.isUser){
-    const isBank=userBankCases.some(x=>x.id===id);
-    const path=isBank?"crm/user_bank_cases/":"crm/user_cases/";
-    if(db){try{await db.ref().update({[path+id]:null,["crm/acts/"+id]:null,["crm/case_extra/"+id]:null});}catch(e){toast("削除エラー:"+e.message);return;}}
-    closeActModal();
+// Snapshot original database values, including legacy activity arrays. All locations
+// of one case change in a single Firebase write; Undo restores the owning collection.
+const deletingRecords=new Set();
+async function deleteRecordWithUndo(path,{modalId=null,marker=false,related=[],ppaCopy=null}={}){
+  if(!db){toast("削除にはデータベースへの接続が必要です");return;}
+  if(deletingRecords.has(path))return;
+  deletingRecords.add(path);
+  try{
+    const paths=[path,...related];
+    if(ppaCopy)paths.push(ppaCopy);
+    const snapshots=await Promise.all(paths.map(key=>db.ref(key).once("value")));
+    const previous=Object.fromEntries(paths.map((key,i)=>[key,snapshots[i].val()]));
+    if(marker?previous[path]===true:previous[path]==null){toast("すでに削除されています");return;}
+    const remove={[path]:marker?true:null};
+    const restore={[path]:previous[path]};
+    for(const key of related){
+      if(previous[key]!=null){remove[key]=null;restore[key]=previous[key];}
+    }
+    if(ppaCopy&&previous[ppaCopy]!=null){
+      // Undo in older versions could write the same case into both collections.
+      remove[ppaCopy]=null;
+      restore[path]={...previous[ppaCopy],...previous[path]};
+    }
+    if(Object.keys(remove).length===1){
+      const result=await db.ref(path).transaction(current=>{
+        if(marker?current===true:current==null)return undefined;
+        restore[path]=current;
+        return remove[path];
+      },undefined,false);
+      if(!result.committed){toast("すでに削除されています");return;}
+    }else await db.ref().update(remove);
+    if(modalId&&OPEN_MODAL_ID===modalId)closeActModal();
+    else render();
     toastUndo("削除しました",async()=>{
-      const restore={};restore[path+id]=snapshot;
-      if(snapActs)restore["crm/acts/"+id]=snapActs;
-      if(snapExtra)restore["crm/case_extra/"+id]=snapExtra;
-      await db.ref().update(restore);toast("✓ 元に戻しました");render();
+      try{
+        const keys=Object.keys(restore);
+        if(keys.length===1&&!(ppaCopy&&previous[ppaCopy]!=null)){
+          const ref=db.ref(path);
+          await ref.once("value");
+          const result=await ref.transaction(current=>(marker?current===true:current==null)?restore[path]:undefined,undefined,false);
+          if(!result.committed){toast("データが更新されたため、元に戻せませんでした");return;}
+        }else{
+          if(ppaCopy&&previous[ppaCopy]!=null)keys.push(ppaCopy);
+          const current=await Promise.all(keys.map(key=>db.ref(key).once("value")));
+          if(current.some(s=>s.val()!=null)){toast("データが更新されたため、元に戻せませんでした");return;}
+          await db.ref().update(restore);
+        }
+        toast("元に戻しました");render();
+      }catch(error){
+        console.error("restore error",error);
+        return false;
+      }
     });
-  } else {
-    await setDb("crm/deleted_ids/"+id, true);
-    closeActModal();
-    toastUndo("削除しました",async()=>{
-      await setDb("crm/deleted_ids/"+id, null);toast("✓ 元に戻しました");render();
-    });
-  }
-  render();
+  }catch(error){
+    console.error("delete error",error);
+    toast("削除できませんでした。再試行してください");
+  }finally{deletingRecords.delete(path);}
+}
+async function deleteCase(id,message="この案件を削除しますか？"){
+  if(!confirm(message))return;
+  const isBank=userBankCases.some(p=>p.id===id);
+  const isOriginal=isBank||userCases.some(p=>p.id===id);
+  const ppaPath="crm/user_ppa_cases/"+id;
+  if(isOriginal){
+    const path=(isBank?"crm/user_bank_cases/":"crm/user_cases/")+id;
+    await deleteRecordWithUndo(path,{modalId:id,related:["crm/acts/"+id,"crm/case_extra/"+id],
+      ppaCopy:userPPACases.some(p=>p.id===id)?ppaPath:null});
+  }else if(userPPACases.some(p=>p.id===id)){
+    await deleteRecordWithUndo(ppaPath,{modalId:id});
+  }else if([...GXP,...CORP,...BANKP].some(p=>p.id===id)){
+    await deleteRecordWithUndo("crm/deleted_ids/"+id,{marker:true,modalId:id});
+  }else toast("案件が見つかりません");
 }
 function openNewCaseModal(){
   updateNewCaseKind("企業");
@@ -2693,18 +3266,17 @@ function editActInline(key,id,btn){
 
   const div=document.createElement('div');div.className='act-edit-body';
   div.activityBase={...a};div.activityDraft={...a};
-  div.style.cssText='margin-top:8px;background:#f0f7ff;border-radius:8px;padding:10px;';
   div.innerHTML=`
-    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin-bottom:6px">
-      <div><div style="font-size:11px;font-weight:600;color:var(--sub);margin-bottom:3px">日付</div><input type="date" value="${crmEsc(a.date)}" onchange="this.closest('.act-edit-body').activityDraft.date=this.value" style="font-size:12px;padding:5px 8px"></div>
-      <div><div style="font-size:11px;font-weight:600;color:var(--sub);margin-bottom:3px">アクション</div><select onchange="this.closest('.act-edit-body').activityDraft.action=this.value" style="font-size:12px;padding:5px 8px">${['訪問','電話','メール','オンライン会議','打ち合わせ','資料送付','見積提出','その他'].map(t=>`<option${t===a.action?' selected':''}>${t}</option>`).join('')}</select></div>
-      <div><div style="font-size:11px;font-weight:600;color:var(--sub);margin-bottom:3px">次回アクション日</div><input type="date" value="${crmEsc(a.nextDate||'')}" onchange="this.closest('.act-edit-body').activityDraft.nextDate=this.value" style="font-size:12px;padding:5px 8px"></div>
+    <div class="case-edit-dates">
+      <label>日付<input type="date" value="${crmEsc(a.date)}" onchange="this.closest('.act-edit-body').activityDraft.date=this.value"></label>
+      <label>アクション<select onchange="this.closest('.act-edit-body').activityDraft.action=this.value">${[...new Set([a.action,...ATYPES].filter(Boolean))].map(t=>`<option${t===a.action?' selected':''}>${crmEsc(t)}</option>`).join('')}</select></label>
+      <label>次回アクション日<input type="date" value="${crmEsc(a.nextDate)}" onchange="this.closest('.act-edit-body').activityDraft.nextDate=this.value"></label>
     </div>
-    <div style="margin-bottom:6px"><div style="font-size:11px;font-weight:600;color:var(--sub);margin-bottom:3px">内容</div><textarea style="font-size:12px;padding:6px 8px;min-height:56px;line-height:1.5" onchange="this.closest('.act-edit-body').activityDraft.detail=this.value">${crmEsc(a.detail)}</textarea></div>
-    <div style="margin-bottom:8px"><div style="font-size:11px;font-weight:600;color:var(--sub);margin-bottom:3px">担当者</div><input value="${crmEsc(a.assignee||'')}" onchange="this.closest('.act-edit-body').activityDraft.assignee=this.value" style="font-size:12px;padding:5px 8px"></div>
-    <div style="display:flex;gap:6px;justify-content:flex-end">
-      <button class="btn" style="font-size:12px;padding:5px 12px" onclick="this.closest('.act-edit-body').remove()">キャンセル</button>
-      <button class="btn btn-p" style="font-size:12px;padding:5px 12px" onclick="saveInlineAct('${key}','${id}',this)">保存</button>
+    <label>活動内容<textarea onchange="this.closest('.act-edit-body').activityDraft.detail=this.value">${crmEsc(a.detail)}</textarea></label>
+    <label>担当者<input value="${crmEsc(a.assignee)}" onchange="this.closest('.act-edit-body').activityDraft.assignee=this.value"></label>
+    <div class="case-entry-tools">
+      <button type="button" class="btn" onclick="this.closest('.act-edit-body').remove()">キャンセル</button>
+      <button type="button" class="btn btn-p" onclick="saveInlineAct(${crmArg(key)},${crmArg(id)},this)">保存</button>
     </div>`;
   card.appendChild(div);
 }
@@ -2740,6 +3312,143 @@ function renderActModalTags(id){
 
 // ═══════════════════ RENDER ═══════════════════
 // ═══════════════════ DASHBOARD ═══════════════════
+let momentumDashboardMode = "focus";
+
+function momentumProgressText(data) {
+  if (data.state === "ready") return [String(data.rows.length), "件", "20日締め · 案件別の内訳"];
+  if (data.state === "loading") return ["—", "", "変更履歴を集計中"];
+  if (data.reason === "unrecorded") return ["—", "", "ステータス履歴未登録"];
+  return ["—", "", "変更履歴を参照できません"];
+}
+
+function momentumCoverageText(data) {
+  if (data.state === "loading") return ["—", "", "案件と行動予定を集計中"];
+  if (data.state !== "ready") return ["—", "", "行動予定を参照できません"];
+  if (!data.openCount) return ["—", "", "進行中の対象案件なし"];
+  return [String(Math.round(100 * data.plannedCount / data.openCount)), "%", "設定済 " + data.plannedCount + " / " + data.openCount + "件"];
+}
+
+function momentumKpiCard(key, label, values) {
+  return '<div class="dx-kpi mm-kpi"><button type="button" data-momentum-kpi="' + key +
+    '" onclick="showBd(\'momentum-' + key + '\')"><span>' + label +
+    '</span><strong><b data-mm-value>' + crmEsc(values[0]) + '</b><small data-mm-unit>' + crmEsc(values[1]) +
+    '</small></strong><small data-mm-caption>' + crmEsc(values[2]) + '</small></button></div>';
+}
+
+function momentumUpdateCard(key, values) {
+  const button = document.querySelector('[data-momentum-kpi="' + key + '"]');
+  if (!button) return;
+  ["value", "unit", "caption"].forEach((name, i) => {
+    const part = button.querySelector("[data-mm-" + name + "]");
+    if (part && part.textContent !== values[i]) part.textContent = values[i];
+  });
+}
+
+function momentumStatus(data, subject) {
+  if (data.state === "loading") return subject + "を読み込み中…";
+  if (subject === "変更履歴" && data.reason === "unrecorded") return "対象案件のステータス変更履歴はまだ登録されていません。";
+  return subject + "を読み込めません。接続と閲覧権限を確認してください。";
+}
+
+function momentumFocusList(data) {
+  if (data.state !== "ready") return '<p class="mm-empty" role="status">' + momentumStatus(data, "案件と行動予定") + '</p>';
+  if (!data.rows.length) return '<p class="mm-empty">' + (data.openCount ? '今日、優先して対応する条件に該当する案件はありません。' : '進行中の対象案件はありません。') + '</p>';
+  return '<ol class="mm-priorities">' + data.rows.map(row => {
+    const label = row.suggestionSource === "plan" ? "登録した行動" : row.suggestionSource === "reminder" ? "活動履歴の予定" : "行動案";
+    const hasExistingAction = row.hasWeeklyAction;
+    const actionLabel = hasExistingAction ? "予定を編集" : "この案で予定を作る";
+    return '<li><div class="mm-case-head"><button type="button" data-momentum-detail class="mm-case-name" onclick="openActModal(' + crmArg(row.id) +
+      ')">' + crmEsc(row.name) + '</button><span class="mm-owner">' + crmEsc(row.owner || "担当未設定") +
+      '</span></div><div class="mm-reason' + (row.priority === 0 ? " mm-overdue" : "") + '">' + crmEsc(row.reason) + '</div><div class="mm-action"><p><span>' + label +
+      '</span>' + crmEsc(row.suggestion) + '</p><button type="button" class="mm-plan" data-momentum-plan data-mm-suggestion="' + crmEsc(hasExistingAction ? "" : row.suggestion) + '" onclick="momentumEditSuggested(' + crmArg(row.id) +
+      ',this)">' + actionLabel + '</button></div></li>';
+  }).join("") + '</ol>';
+}
+
+function momentumEditSuggested(id, button) {
+  // Keep a draft intact if another control opens the weekly editor first.
+  if (document.getElementById("weekly-editor")?.open) return;
+  openWeeklyEditor(id);
+  const field = document.getElementById("weekly-form")?.elements.nextAction;
+  const suggestion = button.getAttribute("data-mm-suggestion");
+  if (field && suggestion && !field.value.trim()) field.value = suggestion.slice(0, 500);
+}
+
+function momentumSetDashboardMode(mode) {
+  momentumDashboardMode = mode === "reminders" ? mode : "focus";
+  const panel = document.getElementById("momentum-focus-panel");
+  if (!panel) return;
+  const focus = momentumDashboardMode === "focus";
+  panel.querySelector("h2").textContent = focus ? "今日の優先案件" : "次の対応予定";
+  document.getElementById("momentum-focus-view").hidden = !focus;
+  document.getElementById("momentum-reminders-view").hidden = focus;
+  panel.querySelectorAll("[data-momentum-mode]").forEach(button => {
+    button.setAttribute("aria-pressed",String(button.dataset.momentumMode === momentumDashboardMode));
+  });
+}
+
+function momentumPriorityPanel(data, reminderList) {
+  const focus = momentumDashboardMode === "focus";
+  return '<section class="dx-panel dx-reminders" id="momentum-focus-panel"><div class="dx-section-head"><h2>' +
+    (focus ? '今日の優先案件' : '次の対応予定') + '</h2><button type="button" class="dx-text" onclick="switchTabById(\'week\')">週次一覧</button></div>' +
+    '<div class="mm-switch" role="group" aria-label="対応案件の表示を切り替える">' +
+    '<button type="button" data-momentum-mode="focus" aria-controls="momentum-focus-view" aria-pressed="' + focus + '" onclick="momentumSetDashboardMode(\'focus\')">優先案件</button>' +
+    '<button type="button" data-momentum-mode="reminders" aria-controls="momentum-reminders-view" aria-pressed="' + !focus + '" onclick="momentumSetDashboardMode(\'reminders\')">対応予定</button></div>' +
+    '<div id="momentum-focus-view"' + (focus ? '' : ' hidden') + '><p class="dx-sub">期限と商談状況から、チームで先に動きたい最大3件</p>' +
+    '<div id="momentum-priority-list">' + momentumFocusList(data) + '</div></div>' +
+    '<div id="momentum-reminders-view"' + (focus ? ' hidden' : '') + '><p class="dx-sub">活動履歴の期限超過・7日以内</p>' + reminderList + '</div></section>';
+}
+
+function momentumCaseButton(row, type, label) {
+  const edit = type === "plan";
+  return '<button type="button" class="' + (edit ? 'mm-plan' : 'mm-case-name') + '" data-momentum-' + (edit ? 'plan' : 'detail') +
+    ' onclick="closeBd();' + (edit ? 'openWeeklyEditor' : 'openActModal') + '(' + crmArg(row.id) + ')">' + crmEsc(label) + '</button>';
+}
+
+function momentumProgressBody(data) {
+  let result = '<section data-momentum-breakdown="progress"><p class="mm-definition">企業・GX、銀行、PPAの商談で、ステータスが先へ進んだ案件を月に1件ずつ集計。PPAは契約締結までを対象とします。</p>' +
+    '<p class="mm-period">' + crmEsc(data.start) + ' 〜 ' + crmEsc(data.end) + '（20日締め）</p>';
+  if (data.state !== "ready") return result + '<p class="mm-empty" role="status">' + momentumStatus(data, "変更履歴") + '</p></section>';
+  if (!data.rows.length) return result + '<p class="mm-empty">この期間に前進した記録はありません。</p></section>';
+  return result + '<p class="mm-summary">前進 ' + data.rows.length + '件<span>期間内で最後に進んだ段階</span></p><ul class="mm-detail-list">' + data.rows.map(row =>
+    '<li><div class="mm-case-head">' + momentumCaseButton(row, "detail", row.name) + '<time>' + crmEsc(row.date) +
+    '</time></div><div class="mm-timeline"><span>' + crmEsc(row.from) + '</span><span aria-hidden="true"> → </span><b>' + crmEsc(row.to) +
+    '</b></div><small>' + crmEsc(row.kind) + ' · ' + crmEsc(row.owner || "担当未設定") + '</small></li>'
+  ).join("") + '</ul></section>';
+}
+
+function momentumCoverageBody(data) {
+  let result = '<section data-momentum-breakdown="coverage"><p class="mm-definition">進行中の企業・GX、銀行、PPA、自治体案件のうち、今日以降の日付と具体的な次の行動がそろっている割合です。週次計画と活動履歴の予定を使います。</p>';
+  if (data.state !== "ready") return result + '<p class="mm-empty" role="status">' + momentumStatus(data,"案件と行動予定") + '</p></section>';
+  if (!data.openCount) return result + '<p class="mm-empty">進行中の対象案件はありません。</p></section>';
+  result += '<p class="mm-summary">設定済 ' + data.plannedCount + ' / ' + data.openCount + '件</p>';
+  if (!data.unplanned.length) return result + '<p class="mm-empty">すべての対象案件に次回予定があります。</p></section>';
+  const rowHtml = row => '<li><div class="mm-case-head">' + momentumCaseButton(row, "detail", row.name) + momentumCaseButton(row, "plan", "予定を設定") +
+    '</div><small>' + crmEsc(row.kind) + ' · ' + crmEsc(row.owner || "担当未設定") + '</small></li>';
+  const list = entries => '<ul class="mm-detail-list">' + entries.map(rowHtml).join("") + '</ul>';
+  result += '<h3 class="mm-subhead">予定を設定する案件（' + data.unplanned.length + '件）</h3>' + list(data.unplanned.slice(0,12));
+  if (data.unplanned.length > 12) result += '<details><summary>残り' + (data.unplanned.length-12) + '件を表示</summary>' + list(data.unplanned.slice(12)) + '</details>';
+  return result + '</section>';
+}
+
+function refreshMomentumKpi() {
+  if (typeof curTab === "undefined" || curTab !== "d") return;
+  const progress = momentumProgress();
+  momentumUpdateCard("progress", momentumProgressText(progress));
+  const view = document.querySelector('#bd-body [data-momentum-breakdown="progress"]');
+  if (view && document.getElementById("bd-modal").style.display === "flex") document.getElementById("bd-body").innerHTML = momentumProgressBody(progress);
+}
+
+function refreshMomentumFocus() {
+  if (typeof curTab === "undefined" || curTab !== "d") return;
+  const focus = momentumFocus();
+  momentumUpdateCard("coverage", momentumCoverageText(focus));
+  const list = document.getElementById("momentum-priority-list");
+  if (list) list.innerHTML = momentumFocusList(focus);
+  const view = document.querySelector('#bd-body [data-momentum-breakdown="coverage"]');
+  if (view && document.getElementById("bd-modal").style.display === "flex") document.getElementById("bd-body").innerHTML = momentumCoverageBody(focus);
+}
+
 function renderD(){
   const hot=getAllCities().filter(c=>c.heat>=8).length;
   const actTotal=Object.values(acts).reduce((s,a)=>s+a.length,0);
@@ -2753,20 +3462,13 @@ function renderD(){
   const ppaKi=ppaPeriodCases(dashKi);
   const ppaInvest=ppaKi.reduce((s,p)=>s+(reportAmount(p.investAmount)??0),0);
 
-  // 見積KPI (20日締め)
   const now=new Date();
-  let pStart,pEnd;
-  if(now.getDate()<=20){pEnd=new Date(now.getFullYear(),now.getMonth(),20,23,59,59);pStart=new Date(now.getFullYear(),now.getMonth()-1,21);}
-  else{pEnd=new Date(now.getFullYear(),now.getMonth()+1,20,23,59,59);pStart=new Date(now.getFullYear(),now.getMonth(),21);}
-  let mitsumoriCnt=0;
-  Object.values(acts).flat().forEach(a=>{if(a.action==="見積提出"){const d=new Date(a.date);if(d>=pStart&&d<=pEnd)mitsumoriCnt+=(a.count||1);}});
-  const mitPct=Math.min(mitsumoriCnt/(mitsumoriGoal||20)*100,100);
+  const progress=momentumProgress();
+  const focus=momentumFocus();
   // 今月売上（20日締め）
   let salesStart,salesEnd;
   { const st=new Date(); let aY=st.getFullYear(),aM=st.getMonth(); if(st.getDate()>20)aM+=1; salesStart=new Date(aY,aM-1,21); salesEnd=new Date(aY,aM,20,23,59,59); }
   const curSalesTotal=getAllSales().filter(s=>{const d=new Date(s.date);return d>=salesStart&&d<=salesEnd;}).reduce((sum,s)=>sum+(s.amount||0),0);
-  const psStr=`${pStart.getMonth()+1}/${pStart.getDate()}`;
-  const peStr=`${pEnd.getMonth()+1}/${pEnd.getDate()}`;
 
   // Reminders
   const reminders=[];
@@ -2775,7 +3477,7 @@ function renderD(){
     if(src)reminders.push({name:src.name||src.customer,date:a.nextDate,action:a.action,diff:daysDiff(a.nextDate),caseId:k,actId:a.id});
   }));
   reminders.sort((a,b)=>a.diff-b.diff);
-  const upcoming=reminders.filter(r=>r.diff!=null&&r.diff<=7).slice(0,5);
+  const upcoming=reminders.filter(r=>r.diff!=null&&r.diff<=7);
 
   const target = Number(annualGoalOrder) || 0;
   const combined = wonRev + ppaInvest;
@@ -2796,6 +3498,16 @@ function renderD(){
     }
   });
 
+  function dashboardYen(amount, showExact = false) {
+    const exact = reportYen(amount);
+    if (amount < 10000) return exact;
+    const thousands = Math.round(amount / 1000);
+    const rounded = thousands * 1000 !== amount;
+    const compact = (rounded ? "約" : "") + (thousands / 10).toLocaleString("ja-JP") + "万円";
+    const note = showExact || rounded ? `<small class="read-exact">（${exact}）</small>` : "";
+    return `<span class="read-price" title="${exact}">${compact}</span>${note}`;
+  }
+
   function bars(items, format, empty){
     if(!items.length) return `<p class="dx-empty">${empty}</p>`;
     const max = items[0][1] || 1;
@@ -2806,14 +3518,28 @@ function renderD(){
     const period = getFiscalPeriod(ki);
     const order = orderReport(ki);
     const investment = ppaPeriodCases(ki).reduce((sum,p) => sum+(reportAmount(p.investAmount)??0),0);
-    return `<tr class="${ki===dashKi?"dx-period-on":""}"><td><button type="button" class="dx-period-choice" onclick="dashKi=${ki};render()">${period.label}</button>${ki===getCurrentKi()?' <small>今期</small>':''}</td><td>${order.label}</td><td>${order.rows.length}件</td><td>${investment>0?yen(investment):"−"}</td><td>${period.range}</td></tr>`;
+    return `<tr class="${ki===dashKi?"dx-period-on":""}"><td><button type="button" class="dx-period-choice" onclick="dashKi=${ki};render()">${period.label}</button>${ki===getCurrentKi()?' <small>今期</small>':''}</td><td>${order.label==="金額未入力"?order.label:dashboardYen(order.total)}</td><td>${order.rows.length}件</td><td>${investment>0?dashboardYen(investment):"−"}</td><td>${period.range}</td></tr>`;
   }).join("");
   const counts = [
     {key:"cases",label:"企業・GX案件",value:getAllCases().length,suffix:"件",foot:"銀行案件 "+getAllBankCases().length+"件"},
     {key:"cities",label:"地方創生",value:getAllCities().length,suffix:"件",foot:"熱さ8以上 "+hot+"件"},
     {key:"acts",label:"活動記録",value:actTotal,suffix:"件",foot:"全期間の累計"}
   ];
-  return `<div class="dx-dashboard rd-dashboard">
+  const reminderList = list => `<ul class="dx-due">${list.map(r => `<li><div class="dx-date ${r.diff<0?'dx-late':r.diff===0?'read-today':''}">
+          <b><time datetime="${crmEsc(r.date)}">${crmEsc(String(r.date).slice(String(r.date).slice(0,4)===String(now.getFullYear())?5:0).replace(/-/g,'/'))}</time></b><span>${r.diff<0?'期限超過':r.diff===0?'今日':r.diff+'日後'}</span></div>
+          <div class="dx-due-case"><button type="button" onclick="openActModal(${crmArg(r.caseId)})">${crmEsc(r.name)}</button><small>${crmEsc(r.action)}</small></div>
+          <button type="button" class="dx-done" onclick="clearReminder(${crmArg(r.caseId)},${crmArg(r.actId)})">完了</button></li>`).join("")}</ul>`;
+  let reminderHtml = upcoming.length ? reminderList(upcoming.slice(0,5)) : '<p class="dx-empty">対象の対応予定はありません。</p>';
+  if (upcoming.length > 5) reminderHtml += `<details class="mm-more"><summary>残り${upcoming.length-5}件を表示</summary>${reminderList(upcoming.slice(5))}</details>`;
+  return `<div class="dx-dashboard rd-dashboard read-dashboard">
+    <div class="dx-kpis mm-kpis" aria-label="営業指標">
+      ${momentumKpiCard("progress","今月の前進案件",momentumProgressText(progress))}
+      ${momentumKpiCard("coverage","次回予定の設定率",momentumCoverageText(focus))}
+      <div class="dx-kpi"><button type="button" onclick="showBd('sales')"><span>今月の売上</span><strong>${curSalesTotal>0?dashboardYen(curSalesTotal):"−"}</strong><small>20日締め</small></button></div>
+    </div>
+    <div class="read-overview">
+      ${momentumPriorityPanel(focus, reminderHtml)}
+      <div class="read-period-panel">
     <div class="dx-toolbar"><div class="dx-period">
       <button type="button" aria-label="前の期" onclick="dashKi=Math.max(67,dashKi-1);render()" ${dashKi<=67?"disabled":""}>‹</button>
       <strong>${fp.label}</strong><button type="button" aria-label="次の期" onclick="dashKi=dashKi+1;render()">›</button>
@@ -2823,47 +3549,34 @@ function renderD(){
     <section class="dx-panel dx-annual rd-annual rd-annual-compact"><div class="rd-annual-data">
         <div class="dx-section-head"><h2>年間目標の進捗</h2>
           <label class="dx-target">目標<input type="number" aria-label="年間目標（億円）" min="0" step="any"
-            value="${target/1e8}" onchange="if(this.checkValidity()){annualGoalOrder=Number(this.value||0)*1e8;saveSettings();render()}else{this.reportValidity()}" />億円</label>
+            value="${target/1e8}" onchange="saveAnnualOrderGoal(this)" />億円</label>
         </div>
-        <div class="dx-annual-total"><span>受注金額＋PPA投資（入力済み分）</span><strong>${reportYen(combined)}</strong></div>
-        ${target>0?`<div class="dx-progress-label"><span>達成率 <b>${completion.toFixed(1)}%</b></span><span>${remaining>0?"目標まで "+yen(remaining):"目標達成"}</span></div>
+        <div class="dx-annual-total"><span>受注金額＋PPA投資（入力済み分）</span><strong>${dashboardYen(combined, true)}</strong></div>
+        ${target>0?`<div class="dx-progress-label"><span>達成率 <b>${completion.toFixed(1)}%</b></span><span>${remaining>0?"目標まで "+dashboardYen(remaining):"目標達成"}</span></div>
           <div class="dx-progress" role="progressbar" aria-label="年間目標の達成率" aria-valuenow="${completion.toFixed(1)}" aria-valuemin="0" aria-valuemax="100">
             <i style="width:${orderShare}%"></i><i style="width:${investShare}%"></i></div>`:'<p class="dx-remaining">年間目標を入力すると達成率を表示する。</p>'}
     </div>
     <div class="dx-annual-parts rd-breakdown">
-          <button type="button" onclick="showBd('revenue')"><span><i></i>受注金額</span><b>${orders.label}</b>
+          <button type="button" onclick="showBd('revenue')"><span><i></i>受注金額</span><b>${orders.label==="金額未入力"?orders.label:dashboardYen(wonRev)}</b>
             <small>対象期 ${orders.rows.length}件 ・ 金額未入力 ${orders.missing}件</small><small>受注日未確定 ${orders.undated.length}件（全期）</small>
             ${target>0?`<small>目標比 ${(wonRev/target*100).toFixed(1)}%</small>`:""}</button>
-          <button type="button" onclick="showBd('ppaInvest')"><span><i></i>PPA投資</span><b>${ppaInvest>0?yen(ppaInvest):"−"}</b>
+          <button type="button" onclick="showBd('ppaInvest')"><span><i></i>PPA投資</span><b>${ppaInvest>0?dashboardYen(ppaInvest):"−"}</b>
             <small>投資金額入力済み ${ppaKi.filter(p=>p.investAmount>0).length}件</small>${target>0?`<small>目標比 ${(ppaInvest/target*100).toFixed(1)}%</small>`:""}</button>
         </div>
     </section>
-    <div class="dx-kpis">
-      <div class="dx-kpi"><button type="button" onclick="showBd('mitsumori')"><span>見積提出</span>
-        <strong>${mitsumoriCnt}<small> / ${mitsumoriGoal||20}件</small></strong>
-        <i class="dx-mini-track"><i style="width:${mitPct}%"></i></i><small>${psStr}〜${peStr}締め</small></button>
-        <button type="button" class="dx-goal" onclick="editMitsumoriGoal()">目標変更</button></div>
-      <div class="dx-kpi"><button type="button" onclick="showBd('sales')"><span>今月の売上</span><strong>${curSalesTotal>0?yen(curSalesTotal):"−"}</strong><small>20日締め</small></button></div>
-      ${counts.map(item=>`<div class="dx-kpi"><button type="button" onclick="showBd(${crmArg(item.key)})"><span>${item.label}</span><strong>${item.value}<small>${item.suffix}</small></strong><small>${item.foot}</small></button></div>`).join("")}
+      </div>
     </div>
-    <div class="rd-reading-grid">
-      <section class="dx-panel dx-reminders">
-        <div class="dx-section-head"><h2>次の対応予定</h2><button type="button" class="dx-text" onclick="switchTabById('week')">週次一覧</button></div>
-        <p class="dx-sub">活動履歴の期限超過・7日以内</p>
-        ${upcoming.length?`<ul class="dx-due">${upcoming.map(r => `<li><div class="dx-date ${r.diff<0?'dx-late':''}">
-          <b>${crmEsc(String(r.date).slice(5).replace('-','/'))}</b><span>${r.diff<0?'期限超過':r.diff===0?'今日':r.diff+'日後'}</span></div>
-          <div class="dx-due-case"><button type="button" onclick="openActModal(${crmArg(r.caseId)})">${crmEsc(r.name)}</button><small>${crmEsc(r.action)}</small></div>
-          <button type="button" class="dx-done" onclick="clearReminder(${crmArg(r.caseId)},${crmArg(r.actId)})">完了</button></li>`).join("")}</ul>`:'<p class="dx-empty">対象の対応予定はない。</p>'}
-      </section>
+    <div class="rd-trends-grid read-details">
       <section class="dx-panel rd-status"><div class="dx-section-head"><h2>案件ステータス</h2></div>
         <ul class="dx-stages">${Object.entries(scCnt).map(([stage,count])=>`<li><span class="badge ${SC[stage]||'bgy'}">${crmEsc(stage)}</span><strong>${count}<small>件</small></strong></li>`).join("")}</ul></section>
-    </div>
-    <div class="rd-trends-grid">
       <section class="dx-panel"><div class="dx-section-head"><h2>熱量の高い自治体</h2></div>
         <ul class="dx-cities">${topCh.map(c=>`<li><span>${hb(c.heat||0)}</span><div><button type="button" onclick="openActModal(${crmArg(c.id)})">${crmEsc(c.name)}</button><small>${crmEsc((c.tags||[]).slice(0,2).join('・')||'検討中')}</small></div></li>`).join("")}</ul></section>
-      <section class="dx-panel"><div class="dx-section-head"><h2>ステータス別の受注金額</h2></div>${bars(Object.entries(pipeline).sort(byValue).slice(0,6),yen,"受注金額の入力はない。")}</section>
+      <section class="dx-panel"><div class="dx-section-head"><h2>ステータス別の受注金額</h2></div>${bars(Object.entries(pipeline).sort(byValue).slice(0,6),dashboardYen,"受注金額の入力はない。")}</section>
       <section class="dx-panel"><div class="dx-section-head"><h2>今月の担当者別活動数</h2></div>${bars(Object.entries(activityByOwner).sort(byValue),c=>c+'件',"今月の活動記録はない。")}</section>
     </div>
+    <details class="mm-inventory"><summary>案件・活動の登録件数</summary><div>
+      ${counts.map(item=>`<button type="button" onclick="showBd(${crmArg(item.key)})">${crmEsc(item.label)}<b>${item.value}${crmEsc(item.suffix)}</b><small>${crmEsc(item.foot)}</small></button>`).join("")}
+    </div></details>
     <section class="dx-panel"><div class="dx-section-head"><h2>期別実績比較</h2></div>
       <div class="dx-scroll"><table class="dx-period-table"><thead><tr><th>期</th><th>受注金額</th><th>件数</th><th>PPA投資</th><th>対象期間</th></tr></thead><tbody>${periodRows}</tbody></table></div>
     </section>
@@ -2879,30 +3592,30 @@ function renderC(){
     const next=(acts[p.id]||[]).filter(a=>a.nextDate)[0];
     const rc=next?remClass(next.nextDate):"";
     return`<tr class="row ${rc}" onclick="openActModal('${p.id}')">
-      <td><span class="badge ${"bp"}">${p.kind}</span></td>
-      <td style="font-weight:500;max-width:180px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${p.name}</td>
-      <td style="color:var(--sub);max-width:110px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${p.customer}</td>
-      <td>${p.assignee}</td>
-      <td><span class="badge ${SC[p.status]||'bgy'}">${p.status}</span></td>
-      <td style="text-align:right">${(p.revenue||0)>0?yen(p.revenue):"−"}</td>
-      <td>${(p.tags||[]).slice(0,2).map(t=>`<span class="tag" style="font-size:10px">${t}</span>`).join("")}</td>
-      <td style="text-align:center">${actCount(p.id)>0?`<span class="badge bb">${actCount(p.id)}</span>`:"−"}</td>
-      <td>${next?`<span style="font-size:11px">${next.nextDate} ${remLabel(next.nextDate)}</span>`:"−"}</td>
-    </tr>`;
+      <td class="rs-secondary" data-label="種別"><span class="badge ${"bp"}">${p.kind}</span></td>
+      <td class="rs-name" data-label="案件名" style="font-weight:500;max-width:180px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap"><button type="button" class="rs-record-link">${crmEsc(p.name)}</button></td>
+      <td class="rs-main" data-label="顧客名" style="color:var(--sub);max-width:110px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${p.customer}</td>
+      <td class="rs-main" data-label="担当">${p.assignee}</td>
+      <td class="rs-main" data-label="ステータス"><span class="badge ${SC[p.status]||'bgy'}">${p.status}</span></td>
+      <td class="rs-secondary" data-label="収益" style="text-align:right">${(p.revenue||0)>0?yen(p.revenue):"−"}</td>
+      <td class="rs-secondary" data-label="タグ">${(p.tags||[]).slice(0,2).map(t=>`<span class="tag" style="font-size:10px">${t}</span>`).join("")}</td>
+      <td class="rs-secondary" data-label="活動" style="text-align:center">${actCount(p.id)>0?`<span class="badge bb">${actCount(p.id)}</span>`:"−"}</td>
+      <td class="rs-main" data-label="次回アクション">${next?`<span style="font-size:11px">${next.nextDate} ${remLabel(next.nextDate)}</span>`:"−"}</td>
+    <td class="rs-extra"><button type="button" class="rs-row-toggle" aria-expanded="false" onclick="rsToggleRow(event,this)">その他の項目</button></td></tr>`;
   }).join("");
   const assignees_c=["すべて",...new Set(getAllCases().map(p=>p.assignee).filter(Boolean))];
   return`<div class="sb ux-filters">
     <div class="sw-w"><i class="si ti ti-search"></i><input placeholder="案件名・顧客名…" value="${caseQ}" oninput="caseQ=this.value;render()"></div>
-    <select onchange="caseKind=this.value;render()"><option>すべて</option><option>企業</option></select>
-    <select onchange="caseSt=this.value;render()">${sts.map(s=>`<option${s===caseSt?" selected":""}>${s}</option>`).join("")}</select>
-    <select onchange="caseAssignee=this.value;render()">${assignees_c.map(a=>`<option${a===caseAssignee?" selected":""}>${a}</option>`).join("")}</select>
-    <select onchange="caseTag=this.value;render()"><option value="">タグ絞込</option>${allT.map(t=>`<option${t===caseTag?" selected":""}>${t}</option>`).join("")}</select>
+    <label class="rs-filter"><span>種別</span><select onchange="caseKind=this.value;render()"><option>すべて</option><option>企業</option></select></label>
+    <label class="rs-filter"><span>ステータス</span><select onchange="caseSt=this.value;render()">${sts.map(s=>`<option${s===caseSt?" selected":""}>${s}</option>`).join("")}</select></label>
+    <label class="rs-filter"><span>担当者</span><select onchange="caseAssignee=this.value;render()">${assignees_c.map(a=>`<option${a===caseAssignee?" selected":""}>${a}</option>`).join("")}</select></label>
+    <label class="rs-filter"><span>タグ</span><select onchange="caseTag=this.value;render()"><option value="">タグ絞込</option>${allT.map(t=>`<option${t===caseTag?" selected":""}>${t}</option>`).join("")}</select></label>
     <button class="btn btn-p" onclick="openNewCaseModal()" style="white-space:nowrap;padding:7px 14px"><i class="ti ti-plus" style="font-size:13px;vertical-align:-2px;margin-right:3px"></i>新規案件</button>
-    <button class="btn" onclick="openAssigneeManager()" style="padding:7px 12px" title="担当者を管理"><i class="ti ti-users" style="font-size:14px"></i></button>
-    <button class="btn" onclick="exportCases()" style="white-space:nowrap;padding:7px 12px" title="CSVダウンロード"><i class="ti ti-download" style="font-size:14px"></i></button>
+    <button class="btn" onclick="openAssigneeManager()" style="padding:7px 12px" title="担当者を管理">担当者管理</button>
+    <button class="btn" onclick="exportCases()" style="white-space:nowrap;padding:7px 12px" title="CSVダウンロード">CSV</button>
   </div>
-  <div class="scr ux-table-frame"><table>
-    <thead><tr><th>種別</th><th>案件名</th><th>顧客名</th><th>担当</th><th>ステータス</th><th style="text-align:right">収益</th><th>タグ</th><th style="text-align:center">活動</th><th>次回アクション</th></tr></thead>
+  <div class="scr ux-table-frame rs-ledger"><table>
+    <thead><tr><th>種別</th><th>案件名</th><th>顧客名</th><th>担当</th><th>ステータス</th><th style="text-align:right">収益</th><th>タグ</th><th style="text-align:center">活動</th><th>次回アクション</th><th class="rs-extra" scope="col">その他の項目</th></tr></thead>
     <tbody>${rows||`<tr><td colspan="9" style="padding:24px;text-align:center;color:var(--sub2)">該当なし</td></tr>`}</tbody>
   </table></div>`;
 }
@@ -2922,26 +3635,26 @@ function renderM(){
   const rows=fc.map(d=>{
     const next=(acts[d.id]||[]).filter(a=>a.nextDate)[0];
     return`<tr class="row" onclick="openActModal('${d.id}')">
-      <td style="font-weight:500;white-space:nowrap">${d.name}</td>
-      <td>${hb(d.heat)}</td>
-      <td style="font-size:12px">${d.assignee}</td>
-      <td><div style="display:flex;gap:3px;flex-wrap:wrap">${[["光",d.solar],["HW",d.house],["AQ",d.aqua]].filter(([,v])=>v).map(([k,v])=>`<span style="font-size:10px">${k}${sp(v)}</span>`).join("")||"−"}</div></td>
-      <td>${(d.tags||[]).slice(0,2).map(t=>`<span class="tag" style="font-size:10px">${t}</span>`).join("")}</td>
-      <td style="text-align:center">${actCount(d.id)>0?`<span class="badge bb">${actCount(d.id)}</span>`:"−"}</td>
-      <td>${next?`<span style="font-size:11px">${next.nextDate} ${remLabel(next.nextDate)}</span>`:"−"}</td>
-    </tr>`;
+      <td class="rs-name" data-label="自治体" style="font-weight:500;white-space:nowrap"><button type="button" class="rs-record-link">${crmEsc(d.name)}</button></td>
+      <td class="rs-main" data-label="熱さ">${hb(d.heat)}</td>
+      <td class="rs-main" data-label="担当" style="font-size:12px">${d.assignee}</td>
+      <td class="rs-secondary" data-label="製品"><div style="display:flex;gap:3px;flex-wrap:wrap">${[["光",d.solar],["HW",d.house],["AQ",d.aqua]].filter(([,v])=>v).map(([k,v])=>`<span style="font-size:10px">${k}${sp(v)}</span>`).join("")||"−"}</div></td>
+      <td class="rs-secondary" data-label="タグ">${(d.tags||[]).slice(0,2).map(t=>`<span class="tag" style="font-size:10px">${t}</span>`).join("")}</td>
+      <td class="rs-secondary" data-label="活動" style="text-align:center">${actCount(d.id)>0?`<span class="badge bb">${actCount(d.id)}</span>`:"−"}</td>
+      <td class="rs-main" data-label="次回アクション">${next?`<span style="font-size:11px">${next.nextDate} ${remLabel(next.nextDate)}</span>`:"−"}</td>
+    <td class="rs-extra"><button type="button" class="rs-row-toggle" aria-expanded="false" onclick="rsToggleRow(event,this)">その他の項目</button></td></tr>`;
   }).join("");
   const assignees_m=["すべて",...new Set(getAllCities().map(c=>c.assignee).filter(Boolean))];
   return`<div class="sb ux-filters">
     <div class="sw-w"><i class="si ti ti-search"></i><input placeholder="自治体名・地域課題…" value="${cityQ}" oninput="cityQ=this.value;render()"></div>
-    <select onchange="cityH=this.value;render()">${hs.map(h=>`<option${h===cityH?" selected":""}>${h}</option>`).join("")}</select>
-    <select onchange="cityAssignee=this.value;render()">${assignees_m.map(a=>`<option${a===cityAssignee?" selected":""}>${a}</option>`).join("")}</select>
+    <label class="rs-filter"><span>熱さ</span><select onchange="cityH=this.value;render()">${hs.map(h=>`<option${h===cityH?" selected":""}>${h}</option>`).join("")}</select></label>
+    <label class="rs-filter"><span>担当者</span><select onchange="cityAssignee=this.value;render()">${assignees_m.map(a=>`<option${a===cityAssignee?" selected":""}>${a}</option>`).join("")}</select></label>
     <button class="btn btn-p" onclick="openNewCityModal()" style="white-space:nowrap;padding:7px 14px"><i class="ti ti-plus" style="font-size:13px;vertical-align:-2px;margin-right:3px"></i>新規自治体</button>
-    <button class="btn" onclick="openAssigneeManager()" style="padding:7px 12px" title="担当者を管理"><i class="ti ti-users" style="font-size:14px"></i></button>
-    <button class="btn" onclick="exportCities()" style="white-space:nowrap;padding:7px 12px" title="CSVダウンロード"><i class="ti ti-download" style="font-size:14px"></i></button>
+    <button class="btn" onclick="openAssigneeManager()" style="padding:7px 12px" title="担当者を管理">担当者管理</button>
+    <button class="btn" onclick="exportCities()" style="white-space:nowrap;padding:7px 12px" title="CSVダウンロード">CSV</button>
   </div>
-  <div class="scr ux-table-frame"><table>
-    <thead><tr><th>自治体</th><th>熱さ</th><th>担当</th><th>製品</th><th>タグ</th><th style="text-align:center">活動</th><th>次回アクション</th></tr></thead>
+  <div class="scr ux-table-frame rs-ledger"><table>
+    <thead><tr><th>自治体</th><th>熱さ</th><th>担当</th><th>製品</th><th>タグ</th><th style="text-align:center">活動</th><th>次回アクション</th><th class="rs-extra" scope="col">その他の項目</th></tr></thead>
     <tbody>${rows||`<tr><td colspan="7" style="padding:24px;text-align:center;color:var(--sub2)">該当なし</td></tr>`}</tbody>
   </table></div>`;
 }
@@ -2964,35 +3677,35 @@ function renderB(){
     const next=(acts[p.id]||[]).filter(a=>a.nextDate)[0];
     const rc=next?remClass(next.nextDate):"";
     return`<tr class="row ${rc}" onclick="openActModal('${p.id}')">
-      <td style="font-weight:500;max-width:180px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${p.name}</td>
-      <td style="color:var(--sub);max-width:110px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${p.customer}</td>
-      <td>${p.assignee||"−"}</td>
-      <td><span class="badge ${SC[p.status]||'bgy'}">${p.status}</span></td>
-      <td style="text-align:right">${(p.revenue||0)>0?yen(p.revenue):"−"}</td>
-      <td>${(p.tags||[]).slice(0,2).map(t=>`<span class="tag" style="font-size:10px">${t}</span>`).join("")}</td>
-      <td style="text-align:center">${actCount(p.id)>0?`<span class="badge bb">${actCount(p.id)}</span>`:"−"}</td>
-      <td>${next?`<span style="font-size:11px">${next.nextDate} ${remLabel(next.nextDate)}</span>`:"−"}</td>
-    </tr>`;
+      <td class="rs-name" data-label="案件名" style="font-weight:500;max-width:180px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap"><button type="button" class="rs-record-link">${crmEsc(p.name)}</button></td>
+      <td class="rs-main" data-label="顧客名" style="color:var(--sub);max-width:110px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${p.customer}</td>
+      <td class="rs-main" data-label="担当">${p.assignee||"−"}</td>
+      <td class="rs-main" data-label="ステータス"><span class="badge ${SC[p.status]||'bgy'}">${p.status}</span></td>
+      <td class="rs-secondary" data-label="収益" style="text-align:right">${(p.revenue||0)>0?yen(p.revenue):"−"}</td>
+      <td class="rs-secondary" data-label="タグ">${(p.tags||[]).slice(0,2).map(t=>`<span class="tag" style="font-size:10px">${t}</span>`).join("")}</td>
+      <td class="rs-secondary" data-label="活動" style="text-align:center">${actCount(p.id)>0?`<span class="badge bb">${actCount(p.id)}</span>`:"−"}</td>
+      <td class="rs-main" data-label="次回アクション">${next?`<span style="font-size:11px">${next.nextDate} ${remLabel(next.nextDate)}</span>`:"−"}</td>
+    <td class="rs-extra"><button type="button" class="rs-row-toggle" aria-expanded="false" onclick="rsToggleRow(event,this)">その他の項目</button></td></tr>`;
   }).join("");
 
   const assignees_b=["すべて",...new Set(getAllBankCases().map(p=>p.assignee).filter(Boolean))];
   return`<div class="sb ux-filters">
     <div class="sw-w"><i class="si ti ti-search"></i><input placeholder="案件名・顧客名…" value="${bankQ}" oninput="bankQ=this.value;render()"></div>
-    <select onchange="bankSt=this.value;render()">${sts.map(s=>`<option${s===bankSt?" selected":""}>${s}</option>`).join("")}</select>
-    <select onchange="bankAssignee=this.value;render()">${assignees_b.map(a=>`<option${a===bankAssignee?" selected":""}>${a}</option>`).join("")}</select>
-    <select onchange="bankTag=this.value;render()"><option value="">タグ絞込</option>${allT.map(t=>`<option${t===bankTag?" selected":""}>${t}</option>`).join("")}</select>
+    <label class="rs-filter"><span>ステータス</span><select onchange="bankSt=this.value;render()">${sts.map(s=>`<option${s===bankSt?" selected":""}>${s}</option>`).join("")}</select></label>
+    <label class="rs-filter"><span>担当者</span><select onchange="bankAssignee=this.value;render()">${assignees_b.map(a=>`<option${a===bankAssignee?" selected":""}>${a}</option>`).join("")}</select></label>
+    <label class="rs-filter"><span>タグ</span><select onchange="bankTag=this.value;render()"><option value="">タグ絞込</option>${allT.map(t=>`<option${t===bankTag?" selected":""}>${t}</option>`).join("")}</select></label>
     <button class="btn btn-p" onclick="openNewBankCaseModal()" style="white-space:nowrap;padding:7px 14px">
       <i class="ti ti-plus" style="font-size:13px;vertical-align:-2px;margin-right:3px"></i>新規銀行案件
     </button>
-    <button class="btn" onclick="openAssigneeManager()" style="padding:7px 12px" title="担当者を管理"><i class="ti ti-users" style="font-size:14px"></i></button>
-    <button class="btn" onclick="exportBankCases()" style="white-space:nowrap;padding:7px 12px" title="CSVダウンロード"><i class="ti ti-download" style="font-size:14px"></i></button>
+    <button class="btn" onclick="openAssigneeManager()" style="padding:7px 12px" title="担当者を管理">担当者管理</button>
+    <button class="btn" onclick="exportBankCases()" style="white-space:nowrap;padding:7px 12px" title="CSVダウンロード">CSV</button>
   </div>
   ${fp.length===0?`<div style="padding:40px;text-align:center;color:var(--sub2)">
     <i class="ti ti-building-bank" style="font-size:36px;display:block;margin-bottom:10px;opacity:.3"></i>
     <div style="font-size:14px;font-weight:500;margin-bottom:6px">銀行案件がありません</div>
     <div style="font-size:13px">「新規銀行案件」ボタンから追加してください</div>
-  </div>`:`<div class="scr ux-table-frame"><table>
-    <thead><tr><th>案件名</th><th>顧客名</th><th>担当</th><th>ステータス</th><th style="text-align:right">収益</th><th>タグ</th><th style="text-align:center">活動</th><th>次回アクション</th></tr></thead>
+  </div>`:`<div class="scr ux-table-frame rs-ledger"><table>
+    <thead><tr><th>案件名</th><th>顧客名</th><th>担当</th><th>ステータス</th><th style="text-align:right">収益</th><th>タグ</th><th style="text-align:center">活動</th><th>次回アクション</th><th class="rs-extra" scope="col">その他の項目</th></tr></thead>
     <tbody>${rows}</tbody>
   </table></div>`}`;
 }
@@ -3007,95 +3720,87 @@ function openNewBankCaseModal(){
 
 // ═══════════════════ 活動履歴一覧 ═══════════════════
 function renderA(){
-  // Collect all activities
-  const allActs=[];
-  Object.entries(acts).forEach(([key,list])=>{
-    const src=[...getAllCases(),...getAllBankCases(),...getAllPPACases(),...getAllCities()].find(x=>x.id===key);
-    if(!src)return;
-    const isCH=getAllCities().some(x=>x.id===key);
-    const isBank=getAllBankCases().some(x=>x.id===key);
-    const kind=isCH?"自治体":isBank?"銀行":src.kind||"企業";
-    list.forEach(a=>allActs.push({...a,srcId:key,srcName:src.name||src.customer,kind,isCH,isBank}));
+  const sources = new Map();
+  for (const [kind, records] of [
+    ["企業", getAllCases()], ["銀行", getAllBankCases()],
+    ["PPA", getAllPPACases()], ["自治体", getAllCities()]
+  ]) {
+    for (const record of records) {
+      if (!sources.has(record.id)) {
+        sources.set(record.id, {
+          srcId:record.id, srcName:record.name || record.customer || "案件名未登録",
+          kind:kind === "企業" ? record.kind || kind : kind
+        });
+      }
+    }
+  }
+
+  const allActs = [];
+  for (const [key, list] of Object.entries(acts)) {
+    const source = sources.get(key);
+    if (!source || !Array.isArray(list)) continue;
+    for (const activity of list) {
+      if (activity) allActs.push({...activity, ...source});
+    }
+  }
+  allActs.sort((a,b) => String(b.date || "").localeCompare(String(a.date || "")) ||
+    String(b.id || "").localeCompare(String(a.id || "")));
+
+  const months = [...new Set(allActs.map(a=>String(a.date || "").slice(0,7)).filter(Boolean))].sort().reverse();
+  const assignees = ["すべて", ...new Set(allActs.map(a=>a.assignee).filter(Boolean))];
+  const actions = ["すべて", ...new Set(allActs.map(a=>a.action).filter(Boolean))];
+  const kinds = ["すべて", ...new Set(["企業","銀行","自治体",...allActs.map(a=>a.kind)])];
+  function options(values, selected) {
+    return values.map(value=>`<option${value===selected?" selected":""}>${crmEsc(value)}</option>`).join("");
+  }
+
+  const q = actSearchQ.toLowerCase();
+  const filtered = allActs.filter(a=>{
+    if(actMonthQ && !String(a.date || "").startsWith(actMonthQ)) return false;
+    if(actAssigneeQ!=="すべて" && a.assignee!==actAssigneeQ) return false;
+    if(actKindQ!=="すべて" && a.kind!==actKindQ) return false;
+    if(actActionQ!=="すべて" && a.action!==actActionQ) return false;
+    return !q || [a.srcName, a.detail, a.assignee].some(v=>String(v || "").toLowerCase().includes(q));
   });
 
-  // Sort newest first
-  allActs.sort((a,b)=>{
-    const dd=new Date(b.date)-new Date(a.date);
-    return dd!==0?dd:(b.id||"").localeCompare(a.id||"");
-  });
+  const visible = filtered.slice(0,actShowLimit);
+  const rows = visible.map(a=>{
+    const action = (a.action || "活動") + (a.action==="見積提出" && a.count>1 ? `（${a.count}件）` : "");
+    const tags = Array.isArray(a.tags) ? a.tags.filter(Boolean) : [];
+    return `<tr class="row" onclick="if(!window.getSelection?.()?.toString())openActModal(${crmArg(a.srcId)})">
+      <td class="ah-when" data-label="日付・担当者">
+        <time class="ah-date" datetime="${crmEsc(a.date)}">${crmEsc(a.date || "日付未登録")}</time>
+        <span class="ah-who">担当　${crmEsc(a.assignee || "未設定")}</span>
+      </td>
+      <td class="ah-body" data-label="案件・活動内容">
+        <div class="ah-title"><button type="button" class="rs-record-link" onclick="event.stopPropagation();openActModal(${crmArg(a.srcId)})">${crmEsc(a.srcName)}</button><span class="ah-action">${crmEsc(action)}</span></div>
+        <p class="ah-note">${crmEsc(a.detail || "内容未記入")}</p>
+      </td>
+      <td class="ah-labels rs-secondary" data-label="種別・タグ">
+        ${crmEsc(a.kind)}${tags.length?`<div class="ah-tags">${tags.map(t=>`<span class="ah-tag">${crmEsc(t)}</span>`).join("")}</div>`:""}
+      </td>
+      <td class="ah-next${a.nextDate?"":" ah-next-empty"}" data-label="次回アクション">
+        ${a.nextDate?`<div class="ah-reminder"><time class="ah-date" datetime="${crmEsc(a.nextDate)}">${crmEsc(a.nextDate)}</time><span class="ah-due">${remLabel(a.nextDate)}</span><button type="button" class="ah-done" aria-label="次回アクションを完了" onclick="event.stopPropagation();clearReminder(${crmArg(a.srcId)},${crmArg(a.id)})">完了</button></div>`:"―"}
+      </td>
+      <td class="rs-extra"><button type="button" class="rs-row-toggle" aria-expanded="false" onclick="rsToggleRow(event,this)">その他の項目</button></td>
+    </tr>`;
+  }).join("");
 
-  // Filters
-  const months=[...new Set(allActs.map(a=>a.date.slice(0,7)))].sort().reverse();
-  const assignees=["すべて",...new Set(allActs.map(a=>a.assignee).filter(Boolean))];
-  const kinds=["すべて","企業","銀行","自治体"];
-  const actions=["すべて",...new Set(allActs.map(a=>a.action))];
-
-  const q=actSearchQ.toLowerCase();
-  const filtered=allActs.filter(a=>{
-    if(actMonthQ&&!a.date.startsWith(actMonthQ))return false;
-    if(actAssigneeQ!=="すべて"&&a.assignee!==actAssigneeQ)return false;
-    if(actKindQ!=="すべて"&&a.kind!==actKindQ)return false;
-    if(actActionQ!=="すべて"&&a.action!==actActionQ)return false;
-    if(q&&!a.srcName.toLowerCase().includes(q)&&!a.detail.toLowerCase().includes(q)&&!(a.assignee||"").toLowerCase().includes(q))return false;
-    return true;
-  });
-
-  const kindColor={企業:"var(--blue)",銀行:"var(--teal)",自治体:"var(--amber)",PPA:"#0ea5e9"};
-  const kindBg={企業:"var(--blue-light)",銀行:"var(--teal-light)",自治体:"var(--amber-light)",PPA:"#e0f2fe"};
-
-  const rows=filtered.slice(0,actShowLimit).map(a=>`<tr class="row" onclick="openActModal('${a.srcId}')" style="cursor:pointer">
-    <td style="white-space:nowrap;font-size:12px;color:var(--sub2)">${a.date}</td>
-    <td><span style="display:inline-flex;align-items:center;font-size:10px;padding:1px 7px;border-radius:5px;font-weight:600;background:${kindBg[a.kind]||"var(--bg)"};color:${kindColor[a.kind]||"var(--sub)"}">${a.kind}</span></td>
-    <td style="font-weight:500;max-width:120px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${a.srcName}</td>
-    <td><span class="badge bgy" style="font-size:10px">${a.action}${a.action==="見積提出"&&(a.count||1)>1?` (${a.count}件)`:""}</span></td>
-    <td style="font-size:12px;color:var(--sub2)">${a.assignee||"−"}</td>
-    <td style="max-width:280px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px" title="${a.detail.replace(/"/g,"&quot;")}">${a.detail.replace(/\n/g," ")}</td>
-    <td style="white-space:nowrap;font-size:11px">${a.nextDate?`<span style="display:flex;align-items:center;gap:4px">📅${a.nextDate}${remLabel(a.nextDate)}<button onclick="event.stopPropagation();clearReminder('${a.srcId}','${a.id}')" style="padding:1px 6px;background:var(--green);color:#fff;border:none;border-radius:4px;font-size:10px;cursor:pointer">✓</button></span>`:"−"}</td>
-    <td>${(a.tags||[]).slice(0,2).map(t=>`<span class="tag" style="font-size:10px">${t}</span>`).join("")}</td>
-  </tr>`).join("");
-
-  return`
-  <div style="display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap;align-items:center">
-    <div class="sw-w" style="flex:1;min-width:160px"><i class="si ti ti-search"></i><input placeholder="案件名・内容・担当者…" value="${actSearchQ}" oninput="actSearchQ=this.value;render()" style="padding-left:30px"></div>
-    <select onchange="actMonthQ=this.value;render()" style="font-size:12px">
-      <option value="">月：すべて</option>
-      ${months.map(m=>`<option${m===actMonthQ?" selected":""}>${m}</option>`).join("")}
-    </select>
-    <select onchange="actAssigneeQ=this.value;render()" style="font-size:12px">
-      ${assignees.map(a=>`<option${a===actAssigneeQ?" selected":""}>${a}</option>`).join("")}
-    </select>
-    <select onchange="actKindQ=this.value;render()" style="font-size:12px">
-      ${kinds.map(k=>`<option${k===actKindQ?" selected":""}>${k}</option>`).join("")}
-    </select>
-    <select onchange="actActionQ=this.value;render()" style="font-size:12px">
-      ${actions.map(a=>`<option${a===actActionQ?" selected":""}>${a}</option>`).join("")}
-    </select>
-    <button class="btn" onclick="exportActs()" style="padding:7px 12px" title="CSVダウンロード"><i class="ti ti-download" style="font-size:14px"></i></button>
-  </div>
-  <div style="font-size:12px;color:var(--sub2);margin-bottom:8px">
-    ${filtered.length}件表示中（全${allActs.length}件）
-    ${filtered.length>actShowLimit?`<span style="color:var(--blue)"> ／ 上位${actShowLimit}件表示</span>`:""}
-  </div>
-  <div class="scr ux-table-frame">
-    <table style="font-size:13px">
-      <thead><tr>
-        <th style="white-space:nowrap">日付</th>
-        <th>種別</th>
-        <th>案件名</th>
-        <th>アクション</th>
-        <th>担当者</th>
-        <th>内容</th>
-        <th>次回アクション</th>
-        <th>タグ</th>
-      </tr></thead>
-      <tbody>${rows||`<tr><td colspan="8" style="padding:24px;text-align:center;color:var(--sub2)">該当なし</td></tr>`}</tbody>
-    </table>
-  </div>
-  ${filtered.length>actShowLimit?`<div style="text-align:center;margin-top:12px">
-    <button class="btn" onclick="actShowLimit+=50;render()" style="padding:8px 24px;font-size:13px">
-      さらに50件表示（残り${filtered.length-actShowLimit}件）
-    </button>
-  </div>`:""}`;
+  return `
+    <div class="sb ux-filters activity-filters">
+      <div class="sw-w"><i class="si ti ti-search" aria-hidden="true"></i><input aria-label="案件名・内容・担当者で検索" placeholder="案件名・内容・担当者で検索" value="${crmEsc(actSearchQ)}" oninput="actSearchQ=this.value;render()"></div>
+      <label class="rs-filter"><span>月</span><select onchange="actMonthQ=this.value;render()"><option value="">すべて</option>${options(months,actMonthQ)}</select></label>
+      <label class="rs-filter"><span>担当者</span><select onchange="actAssigneeQ=this.value;render()">${options(assignees,actAssigneeQ)}</select></label>
+      <label class="rs-filter"><span>種別</span><select onchange="actKindQ=this.value;render()">${options(kinds,actKindQ)}</select></label>
+      <label class="rs-filter"><span>アクション</span><select onchange="actActionQ=this.value;render()">${options(actions,actActionQ)}</select></label>
+      <button class="btn" type="button" onclick="exportActs()" title="CSVダウンロード">CSV</button>
+    </div>
+    <p class="activity-count">${q || actMonthQ || [actAssigneeQ,actKindQ,actActionQ].some(v=>v!=="すべて") ? `全${allActs.length}件中、${filtered.length}件該当` : `全${allActs.length}件`}${visible.length<filtered.length?`（${visible.length}件表示）`:""}</p>
+    <div class="scr ux-table-frame rs-ledger activity-ledger"><table aria-label="活動履歴">
+      <thead><tr><th class="ah-when-col" scope="col">日付・担当者</th><th scope="col">案件・活動内容</th><th class="ah-labels-col" scope="col">種別・タグ</th><th class="ah-next-col" scope="col">次回アクション</th><th class="rs-extra" scope="col">その他の項目</th></tr></thead>
+      <tbody>${rows || '<tr><td class="ah-empty" colspan="5">該当する活動履歴はありません</td></tr>'}</tbody>
+    </table></div>
+    ${visible.length<filtered.length?`<div class="ah-more"><button type="button" class="btn" onclick="actShowLimit+=50;render()">さらに${Math.min(50,filtered.length-visible.length)}件表示（残り${filtered.length-visible.length}件）</button></div>`:""}`;
 }
 
 
@@ -3124,16 +3829,16 @@ function renderPPA(){
     const origin=p.isUser&&p.kind==="PPA"?"PPA":p.kind||"企業";
     const ob=origin==="PPA"?`<span style="font-size:10px;padding:1px 6px;border-radius:4px;background:#e0f2fe;color:#0ea5e9;font-weight:600">PPA</span>`:`<span class="badge bp" style="font-size:10px">${origin}</span>`;
     return`<tr class="row ${rc}" onclick="openActModal('${p.id}')">
-      <td><div style="display:flex;align-items:center;gap:5px">${ob}<span style="font-weight:500;max-width:130px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${p.name}</span></div></td>
-      <td style="color:var(--sub);max-width:100px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${p.customer}</td>
-      <td>${p.assignee||"−"}</td>
-      <td>${(()=>{const sf=PPA_STATUS_FLOW.find(x=>x.key===p.status);return sf?`<span style="display:inline-flex;align-items:center;gap:3px;background:${sf.color}18;color:${sf.color};border:1px solid ${sf.color}40;border-radius:6px;font-size:11px;font-weight:600;padding:2px 8px;white-space:nowrap"><i class="ti ${sf.icon}" style="font-size:11px"></i>${sf.label}</span>`:`<span class="badge bgy">${p.status}</span>`;})()}</td>
-      <td style="text-align:center">${p.sites||1}</td>
-      <td style="text-align:right">${(p.capacityKw||0)>0?p.capacityKw+"kW":"−"}</td>
-      <td style="text-align:right;font-size:11px;color:var(--sub2)">${(p.annualRevenue||0)>0?yen(p.annualRevenue)+"/年":"−"}</td>
-      <td style="text-align:right;font-weight:600;color:${total>0?"var(--green)":"var(--sub2)"}">${signedPpaStages.has(p.status)?reportYen(total):"対象外"}</td>
-      <td style="text-align:center">${actCount(p.id)>0?`<span class="badge bb">${actCount(p.id)}</span>`:"−"}</td>
-    </tr>`;
+      <td class="rs-name" data-label="案件名"><div style="display:flex;align-items:center;gap:5px">${ob}<span style="font-weight:500;max-width:130px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap"><button type="button" class="rs-record-link">${crmEsc(p.name)}</button></span></div></td>
+      <td class="rs-main" data-label="顧客名" style="color:var(--sub);max-width:100px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${p.customer}</td>
+      <td class="rs-main" data-label="担当">${p.assignee||"−"}</td>
+      <td class="rs-main" data-label="ステータス">${(()=>{const sf=PPA_STATUS_FLOW.find(x=>x.key===p.status);return sf?`<span style="display:inline-flex;align-items:center;gap:3px;background:${sf.color}18;color:${sf.color};border:1px solid ${sf.color}40;border-radius:6px;font-size:11px;font-weight:600;padding:2px 8px;white-space:nowrap"><i class="ti ${sf.icon}" style="font-size:11px"></i>${sf.label}</span>`:`<span class="badge bgy">${p.status}</span>`;})()}</td>
+      <td class="rs-secondary" data-label="サイト数" style="text-align:center">${p.sites||1}</td>
+      <td class="rs-secondary" data-label="容量" style="text-align:right">${(p.capacityKw||0)>0?p.capacityKw+"kW":"−"}</td>
+      <td class="rs-secondary" data-label="年間収入" style="text-align:right;font-size:11px;color:var(--sub2)">${(p.annualRevenue||0)>0?yen(p.annualRevenue)+"/年":"−"}</td>
+      <td class="rs-main" data-label="契約総額" style="text-align:right;font-weight:600;color:${total>0?"var(--green)":"var(--sub2)"}">${signedPpaStages.has(p.status)?reportYen(total):"対象外"}</td>
+      <td class="rs-secondary" data-label="活動" style="text-align:center">${actCount(p.id)>0?`<span class="badge bb">${actCount(p.id)}</span>`:"−"}</td>
+    <td class="rs-extra"><button type="button" class="rs-row-toggle" aria-expanded="false" onclick="rsToggleRow(event,this)">その他の項目</button></td></tr>`;
   }).join("");
   return`
   ${taggedCount>0?`<div style="background:#e0f2fe;border:1px solid #bae6fd;border-radius:8px;padding:8px 14px;margin-bottom:12px;font-size:12px;color:#0369a1;display:flex;align-items:center;gap:8px">
@@ -3156,12 +3861,12 @@ function renderPPA(){
   </div>
   <div class="sb ux-filters">
     <div class="sw-w"><i class="si ti ti-search"></i><input placeholder="案件名・顧客名…" value="${ppaQ}" oninput="ppaQ=this.value;render()"></div>
-    <select onchange="ppaSt=this.value;render()">${sts.map(s=>`<option${s===ppaSt?" selected":""}>${s}</option>`).join("")}</select>
-    <select onchange="ppaAssignee=this.value;render()" title="担当者"><option value="すべて">担当者：すべて</option>${getAllAssignees().map(a=>`<option${a===ppaAssignee?" selected":""}>${a}</option>`).join("")}</select>
+    <label class="rs-filter"><span>ステータス</span><select onchange="ppaSt=this.value;render()">${sts.map(s=>`<option${s===ppaSt?" selected":""}>${s}</option>`).join("")}</select></label>
+    <label class="rs-filter"><span>担当者</span><select onchange="ppaAssignee=this.value;render()" title="担当者"><option value="すべて">担当者：すべて</option>${getAllAssignees().map(a=>`<option${a===ppaAssignee?" selected":""}>${a}</option>`).join("")}</select></label>
     <button class="btn btn-p" onclick="openNewPPAModal()" style="white-space:nowrap;padding:7px 14px"><i class="ti ti-plus" style="font-size:13px;vertical-align:-2px;margin-right:3px"></i>新規PPA</button>
   </div>
-  ${fp.length===0?`<div style="padding:40px;text-align:center;color:var(--sub2)"><i class="ti ti-solar-panel" style="font-size:36px;display:block;margin:0 auto 10px;opacity:.3"></i><div style="font-size:14px;font-weight:500;margin-bottom:6px">PPA案件がありません</div></div>`:`<div class="scr ux-table-frame"><table>
-    <thead><tr><th>案件名</th><th>顧客名</th><th>担当</th><th>ステータス</th><th style="text-align:center">サイト数</th><th style="text-align:right">容量</th><th style="text-align:right">年間収入</th><th style="text-align:right">契約総額</th><th style="text-align:center">活動</th></tr></thead>
+  ${fp.length===0?`<div style="padding:40px;text-align:center;color:var(--sub2)"><i class="ti ti-solar-panel" style="font-size:36px;display:block;margin:0 auto 10px;opacity:.3"></i><div style="font-size:14px;font-weight:500;margin-bottom:6px">PPA案件がありません</div></div>`:`<div class="scr ux-table-frame rs-ledger"><table>
+    <thead><tr><th>案件名</th><th>顧客名</th><th>担当</th><th>ステータス</th><th style="text-align:center">サイト数</th><th style="text-align:right">容量</th><th style="text-align:right">年間収入</th><th style="text-align:right">契約総額</th><th style="text-align:center">活動</th><th class="rs-extra" scope="col">その他の項目</th></tr></thead>
     <tbody>${rows}</tbody>
   </table></div>`}`;
 }
@@ -3181,23 +3886,8 @@ async function saveNewPPACase(){
   document.getElementById("new-ppa-modal").style.display="none";document.body.style.overflow="";
   toast("✓ PPA案件を追加しました");render();
 }
-async function deletePPACase(id){
-  if(!confirm("このPPA案件を削除しますか？"))return;
-  const src=getAllPPACases().find(x=>x.id===id);
-  const snapshot=src?JSON.parse(JSON.stringify(src)):null;
-  if(src&&src.isUser){
-    await setDb("crm/user_ppa_cases/"+id, null);
-    closeActModal();
-    toastUndo("削除しました",async()=>{
-      await setDb("crm/user_ppa_cases/"+id,snapshot);
-      toast("✓ 元に戻しました");render();
-    });
-  } else {
-    await setDb("crm/deleted_ids/"+id, true);
-    closeActModal();
-    toastUndo("削除しました",async()=>{await setDb("crm/deleted_ids/"+id,null);toast("✓ 元に戻しました");render();});
-  }
-  render();
+function deletePPACase(id){
+  return deleteCase(id,"このPPA案件を削除しますか？");
 }
 function openNewPPAModal(){document.getElementById("new-ppa-modal").style.display="flex";document.body.style.overflow="hidden";}
 function closeNewPPAModal(){document.getElementById("new-ppa-modal").style.display="none";document.body.style.overflow="";}
@@ -3272,12 +3962,6 @@ function renderS(){
       <div style="font-size:18px;font-weight:700">${yen(all.reduce((s,x)=>s+(x.amount||0),0))}</div>
       <div style="font-size:10px;color:var(--sub2)">全${all.length}件</div>
     </div>
-  </div>
-
-  <div style="display:flex;align-items:center;gap:8px;margin-bottom:12px;flex-wrap:wrap">
-    <span style="font-size:11px;color:var(--sub2)">月次目標:</span>
-    <input type="number" placeholder="目標(万円)" value="${salesGoal?salesGoal/1e4:''}" oninput="salesGoal=parseFloat(this.value||0)*1e4;render()" onchange="saveSettings()" style="width:110px;font-size:12px;padding:5px 8px;border:1px solid var(--border);border-radius:6px">
-    <span style="font-size:11px;color:var(--sub2)">万円</span>
   </div>
 
   <div style="font-size:11px;font-weight:700;color:var(--sub);margin-bottom:8px;text-transform:uppercase;letter-spacing:.3px">締め期間ごとの売上推移（過去12ヶ月）</div>
@@ -3377,7 +4061,13 @@ function showBd(type, arg){
   const body=document.getElementById('bd-body');
   let html='', titleText='';
 
-  if(type==='cases'){
+  if (type === 'momentum-progress') {
+    titleText='今月の前進案件';
+    html=momentumProgressBody(momentumProgress());
+  } else if (type === 'momentum-coverage') {
+    titleText='次回予定の設定率';
+    html=momentumCoverageBody(momentumFocus());
+  } else if(type==='cases'){
     titleText='案件一覧（全'+getAllCases().length+'件）';
     const scCnt={};getAllCases().forEach(p=>scCnt[p.status]=(scCnt[p.status]||0)+1);
     html=`<div style="margin-bottom:14px">${Object.entries(scCnt).map(([s,c])=>`<div style="display:flex;align-items:center;justify-content:space-between;padding:8px 12px;border-radius:var(--radius);margin-bottom:4px;background:var(--bg);cursor:pointer" onclick="caseSt='${s}';closeBd();switchTab('c',document.querySelector('.tb:nth-child(2)'))">
@@ -3620,7 +4310,16 @@ function switchTab(id){
   render();
 }
 function switchTabById(id){switchTab(id);}
+function rsToggleRow(event, button){
+  event.stopPropagation();
+  const expanded=button.getAttribute('aria-expanded')==='true';
+  button.setAttribute('aria-expanded',String(!expanded));
+  button.closest('tr').classList.toggle('rs-expanded',!expanded);
+  button.textContent=expanded?'その他の項目':'その他の項目を閉じる';
+}
+
 function updateCrmShell(){
+  document.getElementById('content').setAttribute('data-view', curTab);
   const active=document.querySelector('.tab-bar [data-tab="'+curTab+'"]');
   if(!active)return;
   document.querySelectorAll('.tab-bar [data-tab]').forEach(button=>{
@@ -3647,6 +4346,13 @@ function heatBadge(h){return hb(h);}
 
 function render(){
   updateCrmShell();
+  const goalForm=document.getElementById("monthly-sales-goal");
+  goalForm.hidden=curTab!=="s";
+  const goalInput=goalForm.elements.goal;
+  if(curTab==="s"&&!goalInput.dataset.edited){
+    const value=salesGoal?String(salesGoal/10000):"";
+    if(goalInput.value!==value)goalInput.value=value;
+  }
   // フォーカス中の検索入力の状態を保存（再描画でカーソルが飛ぶのを防ぐ）
   const ae=document.activeElement;
   let focusInfo=null;
@@ -3878,13 +4584,211 @@ function crmArg(value){
 const crmSourceReads=new Map();
 const crmRequiredSources=["acts","deleted_ids","case_extra","city_extra","user_cases","user_cities","user_ppa_cases","user_bank_cases"];
 
+// Reuse the same stage order that the three case editors expose.
+function momentumCases() {
+  const cases = new Map();
+  function add(rows, kind, stages) {
+    for (const source of rows) {
+      if (!source || !source.id) continue;
+      let entry = cases.get(source.id);
+      if (!entry) {
+        entry = {source, flows:[]};
+        cases.set(source.id, entry);
+      }
+      entry.flows.push({kind, stages});
+    }
+  }
+  add(getAllCases(), "企業・GX", CORP_STATUS_FLOW);
+  add(getAllBankCases(), "銀行", BANK_STATUS_FLOW);
+  const signing = PPA_STATUS_FLOW.findIndex(stage => stage.key === "契約締結");
+  add(getAllPPACases(), "PPA", PPA_STATUS_FLOW.slice(0, signing + 1));
+  return cases;
+}
+
+function momentumPeriod(now) {
+  const asOf = weeklyToday(now);
+  const [year, month, day] = asOf.split("-").map(Number);
+  const closingMonth = month - 1 + (day > 20 ? 1 : 0);
+  const boundary = (offset, date) => new Date(Date.UTC(year, closingMonth + offset, date)).toISOString().slice(0, 10);
+  return {start:boundary(-1, 21), end:boundary(0, 20), asOf};
+}
+
+function momentumEventDate(event) {
+  // The recorded business date is authoritative. Older timestamp-only records
+  // are dated in Tokyo, irrespective of the browser's timezone.
+  if (event.date == null || event.date === "") {
+    const stamp = event.ts;
+    return Number.isFinite(stamp) && stamp > 0 && stamp <= 8640000000000000 ? weeklyToday(new Date(stamp)) : "";
+  }
+  if (typeof event.date !== "string" || !/^\d{4}-\d\d-\d\d$/.test(event.date)) return "";
+  const date = new Date(event.date + "T00:00:00Z");
+  return Number.isFinite(date.getTime()) && date.toISOString().slice(0, 10) === event.date ? event.date : "";
+}
+
+function momentumEvidence(cases, histories, period) {
+  const rows = [];
+  let recorded = false;
+  for (const [id, entry] of cases) {
+    const history = histories[id];
+    if (!history || typeof history !== "object") continue;
+    let latest = null;
+    for (const [key, event] of Object.entries(history)) {
+      if (!event || typeof event !== "object" || typeof event.from !== "string" || typeof event.to !== "string") continue;
+      const date = momentumEventDate(event);
+      if (!date || !event.from || !event.to) continue;
+      recorded = true;
+      if (date < period.start || date > period.asOf) continue;
+      // A PPA-tagged corporate or bank case may have been edited through either
+      // of its actual workflows. Both endpoints must belong to the same flow.
+      const flow = entry.flows.find(({stages}) => {
+        const from = stages.findIndex(stage => stage.key === event.from);
+        const to = stages.findIndex(stage => stage.key === event.to);
+        return from >= 0 && to > from;
+      });
+      if (!flow) continue;
+      const ts = Number.isFinite(event.ts) ? event.ts : 0;
+      if (!latest || date > latest.date || (date === latest.date && (ts > latest.ts || (ts === latest.ts && key > latest.key)))) {
+        latest = {key, ts, date, kind:flow.kind, from:event.from, to:event.to};
+      }
+    }
+    if (latest) {
+      const {kind, from, to, date} = latest;
+      rows.push({id, name:entry.source.name || entry.source.customer || id, owner:entry.source.assignee || "未設定", kind, from, to, date});
+    }
+  }
+  rows.sort((a,b) => b.date.localeCompare(a.date) || String(a.name).localeCompare(String(b.name), "ja") || String(a.id).localeCompare(String(b.id)));
+  return {recorded, rows};
+}
+
+const momentumCaseSources = ["deleted_ids", "case_extra", "user_cases", "user_bank_cases", "user_ppa_cases"];
+const momentumStatusWrites = new Set();
+let momentumSession = null;
+
+function momentumRosterState() {
+  if (momentumCaseSources.some(key => crmSourceReads.get(key) === "error")) return "denied";
+  return momentumCaseSources.every(key => crmSourceReads.get(key) === "ready") ? "ready" : "loading";
+}
+
+function momentumProgress(now = new Date()) {
+  const period = momentumPeriod(now);
+  const result = (reason, rows = []) => ({...period, state:reason === "ready" ? "ready" : reason === "loading" ? "loading" : "unavailable", reason, rows});
+  if (!db || !momentumSession) return result(localMode ? "local" : "loading");
+  const rosterState = momentumRosterState();
+  if (rosterState !== "ready") return result(rosterState);
+  const session = momentumSession;
+  if (session.mode === "loading" || session.mode === "denied") return result(session.mode);
+  const cases = momentumCases();
+  if (session.mode === "children") {
+    const states = Array.from(cases.keys(), id => session.children.get(id)?.state);
+    if (states.includes("denied")) return result("denied");
+    if (states.some(state => state !== "ready")) return result("loading");
+  }
+  const {recorded, rows} = momentumEvidence(cases, session.histories, period);
+  return recorded ? result("ready", rows) : result("unrecorded");
+}
+
+function notifyMomentum() {
+  if (typeof refreshMomentumKpi === "function") refreshMomentumKpi();
+}
+
+function stopMomentumListeners() {
+  const session = momentumSession;
+  momentumSession = null;
+  if (!session) return;
+  clearTimeout(session.midnightTimer);
+  session.parent.off("value", session.onValue);
+  for (const child of session.children.values()) child.ref.off("value", child.receive);
+}
+
+// Child reads are only used for installations that deny the collection read.
+// Limit simultaneous initial reads; a single unreadable case precludes a team total.
+function syncMomentumChildren(session) {
+  if (momentumSession !== session || session.mode !== "children" || momentumRosterState() !== "ready") return;
+  const cases = momentumCases();
+  for (const [id, child] of session.children) {
+    if (!cases.has(id)) {
+      child.ref.off("value", child.receive);
+      session.children.delete(id);
+      delete session.histories[id];
+    }
+  }
+  const subscriptions = [...session.children.values()];
+  if (subscriptions.some(child => child.state === "denied")) return;
+  let pending = subscriptions.filter(child => child.state === "loading").length;
+  for (const id of cases.keys()) {
+    if (pending >= session.parallel) break;
+    if (session.children.has(id)) continue;
+    pending++;
+    const ref = session.parent.child(id);
+    const child = {ref, state:"loading", receive:null};
+    session.children.set(id, child);
+    const active = () => momentumSession === session && session.children.get(id) === child;
+    child.receive = snapshot => {
+      if (!active()) return;
+      child.state = "ready";
+      session.parallel = 4;
+      session.histories[id] = snapshot.val();
+      syncMomentumChildren(session);
+      notifyMomentum();
+    };
+    ref.on("value", child.receive, () => {
+      if (!active()) return;
+      child.state = "denied";
+      delete session.histories[id];
+      notifyMomentum();
+    });
+  }
+}
+
+function momentumRosterChanged() {
+  if (!momentumSession) return;
+  syncMomentumChildren(momentumSession);
+  notifyMomentum();
+}
+
+function startMomentumListeners() {
+  stopMomentumListeners();
+  const parent = db.ref("crm/status_history");
+  const session = {parent, mode:"loading", histories:Object.create(null), children:new Map(), parallel:1};
+  momentumSession = session;
+  session.onValue = snapshot => {
+    if (momentumSession !== session) return;
+    session.mode = "parent";
+    session.histories = snapshot.val() || Object.create(null);
+    notifyMomentum();
+  };
+  parent.on("value", session.onValue, error => {
+    if (momentumSession !== session) return;
+    session.histories = Object.create(null);
+    const message = String(error?.code || "") + " " + String(error?.message || "");
+    session.mode = /permission|denied|unauthori/i.test(message) ? "children" : "denied";
+    syncMomentumChildren(session);
+    notifyMomentum();
+  });
+  function scheduleMidnight() {
+    const tomorrow = Date.parse(weeklyToday() + "T00:00:00+09:00") + 86400000;
+    session.midnightTimer = setTimeout(() => {
+      if (momentumSession !== session) return;
+      notifyMomentum();
+      scheduleMidnight();
+    }, Math.max(1, tomorrow - Date.now() + 100));
+  }
+  scheduleMidnight();
+}
+
 function watchCrmSource(key,receive){
   db.ref("crm/"+key).on("value",snapshot=>{
     crmSourceReads.set(key,"ready");
     receive(snapshot);
+    if(momentumCaseSources.includes(key))momentumRosterChanged();
   },()=>{
     crmSourceReads.set(key,"error");
-    if(curTab==="week" || curTab==="quotes")render();
+    if(momentumCaseSources.includes(key))momentumRosterChanged();
+    if (curTab === "d") {
+    if (typeof refreshMomentumFocus === "function") refreshMomentumFocus();
+    else render();
+  }
+    else if(curTab==="week" || curTab==="quotes")render();
   });
 }
 function crmSourceState(){
@@ -3911,7 +4815,11 @@ let weeklyEdit = null;
 const weeklyLocalPrefix = "crm_work_plan_v1:";
 
 function weeklyRefresh() {
-  if (curTab === "week") render();
+  if (curTab === "d") {
+    if (typeof refreshMomentumFocus === "function") refreshMomentumFocus();
+    else render();
+  }
+  else if (curTab === "week") render();
   const form = document.getElementById("weekly-form");
   if (form && weeklyEdit && !weeklyEdit.busy && weeklyDataState !== "ready") {
     form.querySelectorAll("[data-weekly-write]").forEach(button => { button.disabled = true; });
@@ -4031,6 +4939,138 @@ function weeklyMatches(row, filter, day, end) {
   if (filter === "unset") return unset;
   if (filter === "future") return !!row.due && row.due > end;
   return overdue || thisWeek || unset;
+}
+
+// Derive today's follow-ups from recorded facts; recommendations never write to the CRM.
+const momentumDecisionStages = new Set([
+  '見積提出', '価格交渉', '稟議申請', '条件交渉', '最終確認', '最終交渉中'
+]);
+const momentumInactiveStages = new Set([
+  ...signedPpaStages, '受注済', '受注', '失注', '保留', '保留中', '見送り', '中止', '終了', '完了'
+]);
+
+function momentumDate(value) {
+  if (typeof value !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return '';
+  const date = new Date(value + 'T00:00:00Z');
+  return Number.isFinite(date.getTime()) && date.toISOString().slice(0,10) === value ? value : '';
+}
+
+function momentumText(value) {
+  if (typeof value !== 'string') return '';
+  const text = value.trim();
+  return /^(?:[-ー―—－…・\s]+|なし|無し|未定|未設定|未入力|未確定|未記入|特になし|検討中|様子見|保留|調整中|確認中|対応中|TBD|未)$/i.test(text) ? '' : text;
+}
+
+function momentumReminderAction(activity) {
+  // action and detail normally describe an event that has ALREADY occurred.
+  // Count only an explicitly written next action, never its historical category.
+  const field = momentumText(activity.nextAction);
+  if (field) return field;
+  const marked = String(activity.detail || '').match(/(?:^|[\s。；;])(?:次回(?:の)?(?:アクション|対応|予定)?|次の(?:行動|対応)|次にやること)\s*[：:]\s*([^。\n；;]+)/);
+  return marked ? momentumText(marked[1]) : '';
+}
+
+function momentumStageSuggestion(status, kind) {
+  if (status === '見積提出') return '先方に見積の確認状況を聞き、次に連絡する日を決める';
+  if (status === '稟議申請') return '稟議の進み具合と、追加で必要な資料を担当者に確認する';
+  if (momentumDecisionStages.has(status)) return '合意に残っている条件と、回答を確認する日を先方に聞く';
+  if (kind === '自治体') return '担当課に検討状況を聞き、次の協議日を決める';
+  if (kind === '銀行') return '窓口に検討状況を聞き、次の連絡日を決める';
+  return '先方に検討状況を聞き、次に連絡する日を決める';
+}
+
+function momentumCase(id, entry, day, dayMs) {
+  const source = entry.source;
+  const status = String(source.status || '').trim();
+  if (momentumInactiveStages.has(status)) return null;
+  const plan = weeklyPlans[id] || {};
+  const planText = momentumText(plan.nextAction);
+  const planDate = momentumDate(plan.ownDueDate);
+  const handled = new Set(Array.isArray(plan.handledReminders) ? plan.handledReminders : []);
+  const decision = momentumDate(plan.decisionDate);
+  const wait = momentumText(plan.waitFor);
+  let lastActivityDate = '';
+  let legacyDate = '', legacyText = '';
+  let scheduled = planText && planDate >= day ? planDate : '';
+  for (const a of (acts[id] || [])) {
+    if (!a) continue;
+    const contact = momentumDate(a.date);
+    if (contact && contact <= day && contact > lastActivityDate) lastActivityDate = contact;
+    const next = momentumDate(a.nextDate);
+    if (!a.id || !next || handled.has(JSON.stringify([String(a.id), next]))) continue;
+    const task = momentumReminderAction(a);
+    if (task && next >= day && (!scheduled || next < scheduled)) scheduled = next;
+    if (!legacyDate || next < legacyDate || (next === legacyDate && task && !legacyText)) {
+      legacyDate = next;
+      legacyText = task;
+    }
+  }
+  // An explicit weekly plan is the currently edited task. Its action and date belong together.
+  const useWeekly = !!(planText || planDate);
+  const due = useWeekly ? planDate : legacyDate;
+  const actual = useWeekly ? planText : legacyText;
+  const lastDone = momentumDate(plan.lastDone?.date);
+  const touch = lastDone && lastDone <= day && lastDone > lastActivityDate ? lastDone : lastActivityDate;
+  const age = touch ? (dayMs - Date.parse(touch + 'T00:00:00Z')) / 86400000 : 0;
+  const near = momentumDecisionStages.has(status);
+  const decisionInDays = decision ? (Date.parse(decision + 'T00:00:00Z') - dayMs) / 86400000 : Infinity;
+  const pendingDecision = wait && decisionInDays <= 3 &&
+    !(decision <= day && touch >= decision) && (!scheduled || scheduled > (decision < day ? day : decision));
+  const name = String(source.name || source.customer || '名称未設定');
+  const owner = String(weeklyEffectiveOwner({source, plan}) || '担当未設定');
+  const result = {id, name, owner, kind:entry.kind, status, due, lastActivityDate, hasPlan:!!scheduled,
+    hasWeeklyAction:!!String(plan.nextAction || "").trim(),
+    priority:6, sortDate:'', reason:'次の行動と日付がそろっていない',
+    suggestion:actual || momentumStageSuggestion(status, entry.kind),
+    suggestionSource:actual ? (useWeekly ? 'plan' : 'reminder') : 'suggestion'};
+  const format = value => Number(value.slice(5,7)) + '/' + Number(value.slice(8,10));
+  const statusNote = near ? '（' + status + '）' : '';
+  if (due && due <= day) {
+    result.priority = due < day ? 0 : 1;
+    result.sortDate = due;
+    result.reason = due < day ? format(due) + 'の対応予定日を超過' + statusNote : '今日が対応予定日' + statusNote;
+  } else if (pendingDecision) {
+    result.priority = 2;
+    result.sortDate = decision;
+    result.reason = '登録した判断予定日 ' + format(decision) + (decision < day ? 'を経過' : decision === day ? 'は今日' : 'が近い') + '。確認待ちあり';
+    result.suggestion = '「' + wait + '」の状況を確認し、次の連絡日を決める';
+    result.suggestionSource = 'suggestion';
+  } else if (!(due > day || scheduled)) {
+    if (near) {
+      result.priority = 3;
+      result.reason = status + 'の段階で、次の対応日が未設定';
+    } else if (touch && age >= 14) {
+      result.priority = 4;
+      result.sortDate = touch;
+      result.reason = (touch === lastActivityDate ? '最後の活動記録' : '最後の行動完了記録') + 'から' + age + '日。次の対応日が未設定';
+    } else if (planText) {
+      result.priority = 5;
+      result.reason = '行動は登録済み。次の対応日が未設定';
+    }
+  }
+  if (result.priority === 6 && !scheduled && due > day) result.reason = '対応日は' + format(due) + '。次の行動が未設定';
+  return result;
+}
+
+function momentumFocus(now = new Date()) {
+  const sources = crmSourceState();
+  const unavailable = sources === 'error' || weeklyDataState === 'denied';
+  if (unavailable || sources !== 'ready' || weeklyDataState !== 'ready') {
+    return {state:unavailable ? 'unavailable' : 'loading', rows:[], unplanned:[], openCount:null, plannedCount:null};
+  }
+  const day = typeof now === 'string' && momentumDate(now) ? now : weeklyToday(now);
+  const dayMs = Date.parse(day + 'T00:00:00Z');
+  const cases = [];
+  for (const [id, entry] of weeklyCases()) {
+    const item = momentumCase(id, entry, day, dayMs);
+    if (item) cases.push(item);
+  }
+  cases.sort((a,b) => a.priority - b.priority || a.sortDate.localeCompare(b.sortDate) ||
+    Number(momentumDecisionStages.has(b.status)) - Number(momentumDecisionStages.has(a.status)) ||
+    a.name.localeCompare(b.name, 'ja') || String(a.id).localeCompare(String(b.id)));
+  const unplanned = cases.filter(item => !item.hasPlan);
+  return {state:'ready', rows:cases.filter(item => item.priority < 6).slice(0,3),
+    unplanned, openCount:cases.length, plannedCount:cases.length - unplanned.length};
 }
 
 function renderWeekly() {
@@ -4431,6 +5471,10 @@ function renderQuoteTracking() {
      <div class="qt-pages"><span>${from+1}〜${until}件 / ${total.toLocaleString()}件</span>
       ${total > quotePageSize ? `<button type="button" class="btn btn-sm" onclick="quoteTurnPage(-1)" ${from === 0 ? 'disabled' : ''}>前へ</button>
       <button type="button" class="btn btn-sm" onclick="quoteTurnPage(1)" ${until === total ? 'disabled' : ''}>次へ</button>` : ''}</div>`}
+   <details class="mm-quote-history"><summary>月別の見積提出件数と目標</summary><div>
+       <button type="button" onclick="showBd('mitsumori')">月別の件数・内訳</button>
+       <button type="button" onclick="editMitsumoriGoal()">見積件数の目標を変更</button>
+     </div></details>
    <p class="qt-note">過去の提出分は「状況未確認」から確認できます。複数件をまとめて提出した活動も、金額・受注・失注は見積1件ずつ記録します。案件全体の受注状況と受注金額は案件詳細で管理します。</p>`;
 }
 
@@ -4598,6 +5642,7 @@ async function doLogout(){
     } else {
       // 未ログイン → ゲート表示
       currentUser=null;
+      stopMomentumListeners();
       gate.style.display="flex";
     }
   });
