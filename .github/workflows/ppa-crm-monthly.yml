@@ -1,0 +1,29 @@
+name: PPA月次発電実績
+on:
+  schedule:
+    - cron: '0 21 19 * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+  id-token: write
+concurrency:
+  group: ppa-crm-monthly
+  cancel-in-progress: false
+jobs:
+  import:
+    if: github.event_name == 'workflow_dispatch' || vars.CRM_PPA_SYNC_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: ${{ vars.PPA_GOOGLE_PROVIDER }}
+          service_account: ${{ vars.PPA_IMPORT_ACCOUNT }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install google-auth requests
+      - run: python ppa-import/monthly.py
+        env:
+          CRM_PPA_SHEET_ID: ${{ vars.CRM_PPA_SHEET_ID }}
+          CRM_PPA_PDF_FOLDER_ID: ${{ vars.CRM_PPA_PDF_FOLDER_ID }}
