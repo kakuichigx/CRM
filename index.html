@@ -2888,7 +2888,7 @@ setInterval(checkNotifications, 30*60*1000);
 
 
 // ═══════════════════ Googleカレンダー連携 ═══════════════════
-// 「次回アクション日」を入力すると、保存した人のGoogleカレンダーに予定を自動作成する。
+// 活動の担当者本人が「次回アクション日」を保存したときだけ、本人のGoogleカレンダーに予定を作成する。
 // 編集すれば予定も更新、次回アクション日を消すか活動を削除すれば予定も削除する。
 const GCAL_CLIENT_ID="219616569928-7ol7huvoc9n9hvtmii5r62fmnnf3ej1m.apps.googleusercontent.com"; // ← Google Cloud の OAuth 2.0 クライアントID（〜.apps.googleusercontent.com）を設定すると有効化
 const GCAL_SCOPE="https://www.googleapis.com/auth/calendar.events";
@@ -2898,13 +2898,21 @@ const GCAL_REMIND=[0,1440]; // 通知：開始時刻と前日同時刻（分）
 const GCAL_API="https://www.googleapis.com/calendar/v3/calendars/primary/events";
 // 当面は以下のアカウントのみで有効（試行運用）。チームに広げる際はここにメールアドレスを追加する
 const GCAL_ALLOWED_USERS=["r.hirayama@kaku-ichi.co.jp"];
-const GCAL_BULK_ASSIGNEE="平山"; // 一括登録の対象にする担当者名
+// メンバー追加時は許可リストと下記の担当者名（別表記を含む）を両方設定する。
+const GCAL_USER_ASSIGNEE={
+  "r.hirayama@kaku-ichi.co.jp":["平山","平山隆介"]
+};
 function gcalAllowed(){return !!GCAL_CLIENT_ID&&GCAL_ALLOWED_USERS.includes(gcalMe());}
 let _gcalToken=null,_gcalExp=0;
 
 function gcalReady(){return gcalAllowed()&&!!(window.google&&google.accounts&&google.accounts.oauth2);}
 function gcalMe(){return (currentUser&&currentUser.email||"").toLowerCase();}
-function gcalWants(a){return !!(a&&a.nextDate&&gcalAllowed()&&(a.calEventId||a.nextDate>=today()));}
+function gcalIsMine(a){
+  const names=GCAL_USER_ASSIGNEE[gcalMe()]||[];
+  const who=String(a&&a.assignee||"").replace(/[\s　]+/g,"");
+  return !!who&&names.some(n=>n.replace(/[\s　]+/g,"")===who);
+}
+function gcalWants(a){return !!(a&&a.nextDate&&gcalAllowed()&&gcalIsMine(a)&&(a.calEventId||a.nextDate>=today()));}
 function gcalOwns(a){return !!(a&&a.calEventId&&gcalAllowed()&&(a.calOwner||"").toLowerCase()===gcalMe());}
 
 function gcalEnsureToken(force){
@@ -2974,8 +2982,9 @@ async function gcalSync(key,a,tokenP){
       const r=await gcalFetch("PATCH",GCAL_API+"/"+encodeURIComponent(a.calEventId),token,body);
       if(r.ok){toast("🗓 カレンダーの予定を更新しました");return false;}
       if(r.status!==404&&r.status!==410)throw new Error("HTTP "+r.status);
-      // 予定が手動で削除されていた場合は作り直す
     }
+    // 手動削除された予定を作り直す場合も、現在の担当者本人に限る。
+    if(!gcalWants(a))return false;
     const r=await gcalFetch("POST",GCAL_API,token,body);
     if(!r.ok)throw new Error("HTTP "+r.status);
     const ev=await r.json();
@@ -3024,10 +3033,13 @@ async function gcalMenu(){
   const t=today();
   const pending=[];
   Object.entries(acts).forEach(([key,list])=>{
-    (list||[]).forEach(a=>{const src=gcalFindSrc(key);if(a.nextDate&&a.nextDate>=t&&!a.calEventId&&src&&((a.assignee||"").includes(GCAL_BULK_ASSIGNEE)||(src.assignee||"").includes(GCAL_BULK_ASSIGNEE)))pending.push([key,a]);});
+    if(!gcalFindSrc(key))return;
+    (list||[]).forEach(a=>{
+      if(a&&a.nextDate&&a.nextDate>=t&&!a.calEventId&&gcalIsMine(a))pending.push([key,a]);
+    });
   });
   if(!pending.length){toast("🗓 カレンダーと連携しました（未登録の予定はありません）");return;}
-  if(!confirm(`担当「${GCAL_BULK_ASSIGNEE}」の今日以降の次回アクションのうち、カレンダー未登録が ${pending.length} 件あります。\nあなたのGoogleカレンダーに登録しますか？`)){toast("🗓 カレンダーと連携しました");return;}
+  if(!confirm(`あなたが担当する今日以降の次回アクションのうち、カレンダー未登録が ${pending.length} 件あります。\nあなたのGoogleカレンダーに登録しますか？`)){toast("🗓 カレンダーと連携しました");return;}
   const touched=new Set();let n=0;
   for(const [key,a] of pending){
     if(await gcalSync(key,a,Promise.resolve(token))){touched.add(key);n++;}
