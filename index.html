@@ -3000,7 +3000,19 @@ async function gcalSync(key,a,tokenP){
 
 async function gcalSyncAndSave(key,a,tokenP){
   const changed=await gcalSync(key,a,tokenP);
-  if(changed&&acts[key])await setDb("crm/acts/"+key,acts[key]);
+  if(!changed)return;
+  // 活動の保存直後に一覧が再取得されるため、最新の同一活動に予定の紐付けだけを反映する。
+  const list=acts[key];
+  const current=list&&list.find(row=>row.id===a.id);
+  if(!current)return;
+  if(a.calEventId){
+    current.calEventId=a.calEventId;
+    current.calOwner=a.calOwner;
+  }else{
+    delete current.calEventId;
+    delete current.calOwner;
+  }
+  await setDb("crm/acts/"+key,list);
 }
 
 async function gcalDeleteEvent(a,tokenP){
